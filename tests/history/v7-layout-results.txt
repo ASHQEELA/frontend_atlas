@@ -1,0 +1,11 @@
+test_alias_config (__main__.Layout.test_alias_config) ... ok
+test_all_original_files_retained (__main__.Layout.test_all_original_files_retained) ... ok
+test_internal_paths (__main__.Layout.test_internal_paths) ... Resolved 2940 relative file references
+ok
+test_page_count_and_root (__main__.Layout.test_page_count_and_root) ... ok
+test_script_syntax (__main__.Layout.test_script_syntax) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.612s
+
+OK

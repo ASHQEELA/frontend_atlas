@@ -1,0 +1,13 @@
+test_challenge (__main__.DefensivePolicyTests.test_challenge) ... ok
+test_identifier (__main__.DefensivePolicyTests.test_identifier) ... ok
+test_parser (__main__.DefensivePolicyTests.test_parser) ... ok
+test_proxy (__main__.DefensivePolicyTests.test_proxy) ... ok
+test_query (__main__.DefensivePolicyTests.test_query) ... ok
+test_socket (__main__.DefensivePolicyTests.test_socket) ... ok
+test_tenant (__main__.DefensivePolicyTests.test_tenant) ... ok
+test_token (__main__.DefensivePolicyTests.test_token) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

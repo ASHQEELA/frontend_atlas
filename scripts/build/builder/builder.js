@@ -43,4 +43,6 @@ function pendingDesign(){try{const x=JSON.parse(sessionStorage.getItem('atlas.v6
 function showDesign(){const on=!!pendingDesign();$('apply-design').hidden=!on;$('design-note').hidden=!on;}
 $('apply-design').onclick=()=>{const theme=pendingDesign();if(!theme){showDesign();status('No valid pending design theme.');return;}commit(()=>{project.theme=theme;},'Design system theme applied. Save your website to keep it.');try{sessionStorage.removeItem('atlas.v6.builder');}catch{}showDesign();};
 read();renderSaved();render();showDesign();if(!storageOK)status('Browser storage unavailable. Export JSON to keep your work.');
+
+$('inspect-quality').onclick=()=>{try{const x={version:1,name:project.name,html:B.documentFor(project),css:"",js:""};if(new TextEncoder().encode(x.html+x.css+x.js).length>400000){status('Inspector limit is 400 KB. Export a smaller sample.');return;}sessionStorage.setItem('atlas.v7.inspector',JSON.stringify(x));location.href=AtlasRoutes.url('inspector.html');}catch{status('Transfer unavailable. Copy or export HTML for inspection.');}};
 })();

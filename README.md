@@ -1,6 +1,6 @@
-# Frontend Atlas — v6.5.1 (Folder Refactor)
+# Frontend Atlas — v7.0 (Frontend Quality Inspector)
 
-An illustrated, interactive encyclopedia of frontend design and engineering. This maintenance release reorganizes the uploaded v6.5 project without adding Phase 7 or changing its educational content, existing feature set, or storage formats.
+An illustrated, interactive encyclopedia of frontend design and engineering. v7.0 introduces the browser-local Frontend Quality Inspector on top of the v6.5.1 folder refactor. Existing curriculum, tools and storage formats are retained.
 
 ## Run locally (Windows / VS Code)
 
@@ -32,7 +32,7 @@ frontend-design-encyclopedia/
 │   ├── design/                 # components, principles, review, tokens
 │   ├── build/                  # builder and code playground
 │   │   └── motion/             # gallery and motion engineering studio
-│   └── quality/                # defensive security curriculum and labs
+│   └── quality/                # inspector, defensive security curriculum and labs
 ├── scripts/
 │   ├── core/                   # shared storage, navigation, route map
 │   ├── home/                   # atlas, guides and learning hub
@@ -41,11 +41,12 @@ frontend-design-encyclopedia/
 │   ├── design/
 │   │   ├── components/         # 120 components and preview assets
 │   │   └── tokens/             # design-system engine and UI
-│   └── build/
-│       ├── builder/
-│       ├── playground/
-│       └── motion/
-├── styles/                     # core, home, learn, design, build
+│   ├── build/
+│   │   ├── builder/
+│   │   ├── playground/
+│   │   └── motion/
+│   └── quality/                # inspector engine, preview and controller
+├── styles/                     # core, home, learn, design, build, quality
 ├── assets/icons/               # favicon and future visual assets
 ├── data/                       # structured curriculum and reference data
 ├── labs/                       # local defensive policy models
@@ -71,6 +72,7 @@ frontend-design-encyclopedia/
 | Playground | `/pages/build/playground.html` |
 | Motion gallery | `/pages/build/motion/motion.html` |
 | Motion studio | `/pages/build/motion/motion-studio.html` |
+| Quality inspector | `/pages/quality/inspector.html` |
 | Security | `/pages/quality/security.html` |
 | Security labs | `/pages/quality/security-labs.html` |
 
@@ -99,16 +101,38 @@ py -m pip install playwright
 py -m playwright install chromium
 py tests/navigation_test.py
 py tests/nested_browser_test.py
+py tests/inspector_test.py
 ```
 
 `navigation_test.py` tests actual HTTP browser navigation; `nested_browser_test.py` uses isolated Chromium with real nested source paths and inlined assets. The optional `--intercept` flag on the navigation test attempts route interception. Read `docs/releases/PHASE6.5.1.md` and `tests/history/v651-*` for recorded results and limitations.
 
 ## Deploy to Vercel
 
-Use the repository root, Framework Preset **Other**, no build or install command, and no output-directory override. Keep `vercel.json` in the root. The configuration includes 154 temporary redirects covering the old `.html` and extensionless routes. `cleanUrls` is disabled to make the new explicit `.html` routes canonical. Vercel deployment has not been performed in this release. For other hosts, configure equivalent redirects if legacy URLs need to work.
+Use the repository root, Framework Preset **Other**, no build or install command, and no output-directory override. Keep `vercel.json` in the root. The configuration includes 156 temporary redirects covering the old `.html` and extensionless routes. `cleanUrls` is disabled to make the new explicit `.html` routes canonical. Vercel deployment has not been performed in this release. For other hosts, configure equivalent redirects if legacy URLs need to work.
 
 ## Upgrade safely
 
 Extract to a new directory; do not overwrite the old project in place, because outdated root-level files would remain. Copy any personal changes manually after reviewing `tools/layout-map.json`. Browser progress is stored by origin; use the same protocol, hostname and port as before to retain localStorage. Existing IDs, keys and saved-project formats are unchanged. If you previously used `localhost`, keep using `localhost` rather than switching to `127.0.0.1` in the browser.
 
-See [migration details](docs/releases/PHASE6.5.1.md) and the [previous README](docs/releases/README-v6.5.md) for historical functionality. The next feature release remains Phase 7 — Frontend Quality Inspector.
+See [migration details](docs/releases/PHASE6.5.1.md) and the [previous README](docs/releases/README-v6.5.md) for historical functionality. See [v7.0 release notes](docs/releases/PHASE7.0.md) for new features and scope. The next feature release is Phase 8 — Advanced Learning Management.
+
+
+## Upgrade the existing deployed Git checkout
+
+Back up or commit personal changes first. Extract the v7 changed-files overlay at the existing repository root, or copy the contents of the cumulative project folder into the checkout (not an extra nested folder). Keep `.git` untouched. Review changes, then run:
+
+```powershell
+py tools/serve.py --port 8000
+```
+
+Open http://localhost:8000/pages/quality/inspector.html. After local testing:
+
+```powershell
+git status
+git diff --stat
+git add .
+git commit -m "Release v7.0 - Frontend Quality Inspector"
+git push origin main
+```
+
+If Vercel is linked to `main` with automatic deployments enabled, the push should trigger deployment. Verify the new route on the deployed site. No new environment variables or dependencies are required.

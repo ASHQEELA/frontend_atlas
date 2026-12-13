@@ -1,0 +1,55 @@
+PASS: Inspector loads
+PASS: Empty source rejected
+PASS: Static rule duplicate-id
+PASS: Static rule heading-order
+PASS: Static rule alt
+PASS: Static rule label
+PASS: Static rule password-get
+PASS: Static rule title
+PASS: Static rule description
+PASS: Static rule viewport
+PASS: Static rule fixed-width
+PASS: Static rule focus-style
+PASS: Static rule main
+MEASURE: Viewport 375px · content width 948px · document height 400px · 10 projected elements · sampling 6.8 ms. Font sizes: 32px, 18.72px, 13.3333px. Gap values: none sampled. Text colors: rgb(0, 0, 0), rgb(187, 187, 187). 18 findings · 18 open · 9 high priority
+PASS: Measured overflow
+PASS: Measured low contrast
+PASS: Measured small target
+PASS: Measured viewport width
+PASS: Category filter
+PASS: Priority filter
+PASS: Search findings
+PASS: Status and note
+PASS: JSON export includes reviewed finding
+PASS: Report omits raw source and token
+PASS: Report contains measured width
+PASS: Markdown export
+PASS: Preview width 320
+PASS: Preview width 768
+PASS: Preview width 1024
+PASS: Preview width 1440
+PASS: Improved example has no findings from implemented checks
+PASS: Host reflow 320
+PASS: Host reflow 390
+PASS: Host reflow 768
+PASS: Host reflow 1440
+PASS: Edit invalidates stale audit
+PASS: Local file import
+PASS: Script never runs
+PASS: External iframe removed
+PASS: Image source and handler removed
+PASS: Form and navigation destinations removed
+NETWORK: ['https://atlas-blocked.invalid/css'] [] [('https://atlas-blocked.invalid/css', 'csp')]
+PASS: No external requests completed
+PASS: External attempts blocked
+PASS: Security heuristics detected
+PASS: Opaque sandbox
+PASS: Oversized source rejected
+PASS: Transfer restores all editors
+PASS: Transfer consumed once
+PASS: Transfer sender pages/build/builder.html
+PASS: Transfer sender pages/build/playground.html
+PASS: Start hub search
+PASS: Global search
+PASS: No uncaught browser errors
+52 checks passed.

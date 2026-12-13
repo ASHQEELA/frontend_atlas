@@ -220,5 +220,6 @@
   "data/specialist-v65.txt": "data/specialist-v65.txt",
   "data/master-references-v62.json": "data/master-references-v62.json",
   "labs/defensive_policy.py": "labs/defensive_policy.py",
-  "docs/Frontend_Atlas_Curriculum_Blueprint_v2_Motion_Playground.docx": "docs/Frontend_Atlas_Curriculum_Blueprint_v2_Motion_Playground.docx"
+  "docs/Frontend_Atlas_Curriculum_Blueprint_v2_Motion_Playground.docx": "docs/Frontend_Atlas_Curriculum_Blueprint_v2_Motion_Playground.docx",
+  "inspector.html": "pages/quality/inspector.html"
 }

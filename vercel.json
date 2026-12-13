@@ -771,6 +771,16 @@
       "source": "/lesson-component-anatomy-and-variants",
       "destination": "/pages/learn/lessons/lesson-component-anatomy-and-variants.html",
       "permanent": false
+    },
+    {
+      "source": "/inspector.html",
+      "destination": "/pages/quality/inspector.html",
+      "permanent": false
+    },
+    {
+      "source": "/inspector",
+      "destination": "/pages/quality/inspector.html",
+      "permanent": false
     }
   ]
 }
