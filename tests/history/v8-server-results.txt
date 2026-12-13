@@ -1,0 +1,11 @@
+test_all_legacy_aliases (__main__.ServerTests.test_all_legacy_aliases) ... ok
+test_directory_listing_disabled (__main__.ServerTests.test_directory_listing_disabled) ... ok
+test_nested_asset (__main__.ServerTests.test_nested_asset) ... ok
+test_nested_page (__main__.ServerTests.test_nested_page) ... ok
+test_root (__main__.ServerTests.test_root) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.756s
+
+OK
+Validated 166 HTTP redirect aliases

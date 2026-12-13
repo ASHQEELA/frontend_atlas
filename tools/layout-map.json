@@ -221,5 +221,10 @@
   "data/master-references-v62.json": "data/master-references-v62.json",
   "labs/defensive_policy.py": "labs/defensive_policy.py",
   "docs/Frontend_Atlas_Curriculum_Blueprint_v2_Motion_Playground.docx": "docs/Frontend_Atlas_Curriculum_Blueprint_v2_Motion_Playground.docx",
-  "inspector.html": "pages/quality/inspector.html"
+  "inspector.html": "pages/quality/inspector.html",
+  "academy.html": "pages/learn/academy.html",
+  "lesson-responsive-images-and-art-direction.html": "pages/learn/lessons/lesson-responsive-images-and-art-direction.html",
+  "lesson-test-fixtures-and-negative-cases.html": "pages/learn/lessons/lesson-test-fixtures-and-negative-cases.html",
+  "lesson-url-state-and-shareable-filters.html": "pages/learn/lessons/lesson-url-state-and-shareable-filters.html",
+  "lesson-accessible-live-status-feedback.html": "pages/learn/lessons/lesson-accessible-live-status-feedback.html"
 }

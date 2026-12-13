@@ -1,0 +1,17 @@
+PASS: Bezier endpoints
+PASS: Linear curve inversion
+PASS: Ease-out progress ahead of linear
+PASS: Overshoot allowed
+PASS: Timeline stagger positions
+PASS: Progress clamped before and after
+PASS: Underdamped spring overshoots
+PASS: Overdamped spring does not overshoot
+PASS: Default spring settles
+PASS: Invalid mass rejected
+PASS: Frame stats
+PASS: No fake measurement
+PASS: Old storage keys and shape retained
+PASS: Corrupt and invalid stored values fall back
+PASS: Storage failures are nonfatal
+PASS: Search matches words independently
+16 checks passed.

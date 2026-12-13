@@ -1,0 +1,14 @@
+PASS: All cache manifest paths exist
+PASS: Manifest includes all 45 lesson pages
+PASS: No docs, test files or Git metadata cached
+PASS: Complete manifest staged
+PASS: Old versions removed but unrelated caches preserved
+PASS: Network preferred when available
+PASS: Offline dashboard from cache
+PASS: Offline root resolves to index
+PASS: Offline query fallback
+PASS: Cross-origin requests untouched
+PASS: Non-GET requests untouched
+PASS: Unknown URLs untouched
+PASS: Failed install does not retain partial cache
+13 checks passed.

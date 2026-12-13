@@ -79,7 +79,12 @@ const pages=Object.freeze({
   "lesson-product-analytics-and-experiments.html": "pages/learn/lessons/lesson-product-analytics-and-experiments.html",
   "module-05.html": "pages/learn/modules/module-05.html",
   "lesson-component-anatomy-and-variants.html": "pages/learn/lessons/lesson-component-anatomy-and-variants.html",
-  "inspector.html": "pages/quality/inspector.html"
+  "inspector.html": "pages/quality/inspector.html",
+  "academy.html": "pages/learn/academy.html",
+  "lesson-responsive-images-and-art-direction.html": "pages/learn/lessons/lesson-responsive-images-and-art-direction.html",
+  "lesson-test-fixtures-and-negative-cases.html": "pages/learn/lessons/lesson-test-fixtures-and-negative-cases.html",
+  "lesson-url-state-and-shareable-filters.html": "pages/learn/lessons/lesson-url-state-and-shareable-filters.html",
+  "lesson-accessible-live-status-feedback.html": "pages/learn/lessons/lesson-accessible-live-status-feedback.html"
 });
 function url(value){const input=String(value);const m=/^([^?#]+)([?#].*)?$/.exec(input);const prefix=root.document?.querySelector('meta[name="atlas-root"]')?.content;if(!prefix||!m||!Object.hasOwn(pages,m[1]))return input;return prefix+pages[m[1]]+(m[2]||'');}
 root.AtlasRoutes=Object.freeze({url,pages});

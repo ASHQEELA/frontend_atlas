@@ -1,0 +1,12 @@
+PASS: 45 unique lesson IDs and valid module relationships
+PASS: 44 unique questions with valid answer indexes
+PASS: All module scopes contain two questions
+PASS: Course lessons ordered by module sequence
+PASS: Grade correct, wrong and missing responses
+PASS: Assignment evidence and all criteria required
+PASS: Invalid and prototype keys discarded
+PASS: Oversized notes and invalid rubric state discarded
+PASS: Import rejects unrelated formats
+PASS: Merge preserves old progress and incoming notes take precedence
+PASS: Deduplicates attempts on reimport
+11 checks passed.

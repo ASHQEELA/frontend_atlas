@@ -1,6 +1,6 @@
-# Frontend Atlas — v7.0 (Frontend Quality Inspector)
+# Frontend Atlas — v8.0 (Advanced Learning Management)
 
-An illustrated, interactive encyclopedia of frontend design and engineering. v7.0 introduces the browser-local Frontend Quality Inspector on top of the v6.5.1 folder refactor. Existing curriculum, tools and storage formats are retained.
+An illustrated, interactive encyclopedia of frontend design and engineering. v8.0 adds a browser-local learning dashboard, six course paths, 44 assessment questions, six rubric-based assignments, study notes, backup and an opt-in offline pack. The v7.0 Quality Inspector remains available. Existing curriculum, tools and storage formats are retained.
 
 ## Run locally (Windows / VS Code)
 
@@ -24,11 +24,12 @@ frontend-design-encyclopedia/
 ├── pages/
 │   ├── start.html              # learning hub, search and progress
 │   ├── learn/
+│   │   ├── academy.html        # personal learning dashboard
 │   │   ├── curriculum.html
 │   │   ├── lessons.html
 │   │   ├── architecture.html
 │   │   ├── modules/            # 22 module pages
-│   │   └── lessons/            # 41 lesson pages
+│   │   └── lessons/            # 45 lesson pages
 │   ├── design/                 # components, principles, review, tokens
 │   ├── build/                  # builder and code playground
 │   │   └── motion/             # gallery and motion engineering studio
@@ -61,6 +62,7 @@ frontend-design-encyclopedia/
 |---|---|
 | Home | `/` |
 | Start here | `/pages/start.html` |
+| Learning dashboard | `/pages/learn/academy.html` |
 | Curriculum | `/pages/learn/curriculum.html` |
 | Lessons | `/pages/learn/lessons.html` |
 | Architecture | `/pages/learn/architecture.html` |
@@ -108,13 +110,13 @@ py tests/inspector_test.py
 
 ## Deploy to Vercel
 
-Use the repository root, Framework Preset **Other**, no build or install command, and no output-directory override. Keep `vercel.json` in the root. The configuration includes 156 temporary redirects covering the old `.html` and extensionless routes. `cleanUrls` is disabled to make the new explicit `.html` routes canonical. Vercel deployment has not been performed in this release. For other hosts, configure equivalent redirects if legacy URLs need to work.
+Use the repository root, Framework Preset **Other**, no build or install command, and no output-directory override. Keep `vercel.json` in the root. The configuration includes 166 temporary redirects covering the old `.html` and extensionless routes. `cleanUrls` is disabled to make the new explicit `.html` routes canonical. Vercel deployment has not been performed in this release. For other hosts, configure equivalent redirects if legacy URLs need to work.
 
 ## Upgrade safely
 
 Extract to a new directory; do not overwrite the old project in place, because outdated root-level files would remain. Copy any personal changes manually after reviewing `tools/layout-map.json`. Browser progress is stored by origin; use the same protocol, hostname and port as before to retain localStorage. Existing IDs, keys and saved-project formats are unchanged. If you previously used `localhost`, keep using `localhost` rather than switching to `127.0.0.1` in the browser.
 
-See [migration details](docs/releases/PHASE6.5.1.md) and the [previous README](docs/releases/README-v6.5.md) for historical functionality. See [v7.0 release notes](docs/releases/PHASE7.0.md) for new features and scope. The next feature release is Phase 8 — Advanced Learning Management.
+See [migration details](docs/releases/PHASE6.5.1.md) and the [previous README](docs/releases/README-v6.5.md) for historical functionality. See [v7.0 release notes](docs/releases/PHASE7.0.md) for new features and scope. See [v8.0 release notes](docs/releases/PHASE8.0.md) for the current release. Next: v9.0 — AI-powered Frontend Assistant.
 
 
 ## Upgrade the existing deployed Git checkout
@@ -131,8 +133,18 @@ Open http://localhost:8000/pages/quality/inspector.html. After local testing:
 git status
 git diff --stat
 git add .
-git commit -m "Release v7.0 - Frontend Quality Inspector"
+git commit -m "Release v8.0 - Advanced Learning Management"
 git push origin main
 ```
 
 If Vercel is linked to `main` with automatic deployments enabled, the push should trigger deployment. Verify the new route on the deployed site. No new environment variables or dependencies are required.
+
+## Learning dashboard (v8.0)
+
+Open `/pages/learn/academy.html`. Select a course, mark lessons studied on their individual pages, take a module/course/full assessment, complete assignment rubrics and save notes. Existing lesson bookmarks and completion use `atlas.lessons.v62`. New notes, assignment evidence, course choice, language choice and up to 100 recent attempts use `atlas.academy.v8`. The backup merges those two keys only; it does not back up builder, playground, components or all other tool data. Keep the same origin to preserve browser storage.
+
+The dashboard includes Bangla section navigation and headings; lesson content and most controls remain English. No account or cloud sync is implemented.
+
+Offline pack: choose Download offline pack over HTTPS or localhost. The versioned manifest is generated by `python tools/build_offline_pack.py` and caches public static files only. When releasing a new version, update the cache version in the generator and `scripts/learn/academy-offline.js`, then regenerate the pack. The offline pack uses network-first requests and the bundled fallback; remove/reinstall if storage is evicted. Test actual offline installation and navigation locally before relying on it.
+
+Run tests: `node tests/academy_engine_test.cjs`, `node tests/offline_pack_test.cjs`, `python tests/academy_isolated_test.py`, `python tests/academy_test.py` (requires Playwright and Chromium), `python tests/layout_test.py`, `python tests/server_test.py`.

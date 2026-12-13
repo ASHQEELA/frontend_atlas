@@ -781,6 +781,56 @@
       "source": "/inspector",
       "destination": "/pages/quality/inspector.html",
       "permanent": false
+    },
+    {
+      "source": "/academy.html",
+      "destination": "/pages/learn/academy.html",
+      "permanent": false
+    },
+    {
+      "source": "/academy",
+      "destination": "/pages/learn/academy.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-responsive-images-and-art-direction.html",
+      "destination": "/pages/learn/lessons/lesson-responsive-images-and-art-direction.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-responsive-images-and-art-direction",
+      "destination": "/pages/learn/lessons/lesson-responsive-images-and-art-direction.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-test-fixtures-and-negative-cases.html",
+      "destination": "/pages/learn/lessons/lesson-test-fixtures-and-negative-cases.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-test-fixtures-and-negative-cases",
+      "destination": "/pages/learn/lessons/lesson-test-fixtures-and-negative-cases.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-url-state-and-shareable-filters.html",
+      "destination": "/pages/learn/lessons/lesson-url-state-and-shareable-filters.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-url-state-and-shareable-filters",
+      "destination": "/pages/learn/lessons/lesson-url-state-and-shareable-filters.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-accessible-live-status-feedback.html",
+      "destination": "/pages/learn/lessons/lesson-accessible-live-status-feedback.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-accessible-live-status-feedback",
+      "destination": "/pages/learn/lessons/lesson-accessible-live-status-feedback.html",
+      "permanent": false
     }
   ]
 }

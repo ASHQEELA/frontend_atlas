@@ -1,0 +1,39 @@
+PASS: Dashboard rendered
+PASS: Six paths
+PASS: Existing progress reused
+PASS: QA course selected
+PASS: Course restored
+PASS: Bangla heading
+PASS: Two questions per module
+PASS: Score feedback
+PASS: Attempt history
+PASS: 44 question exam
+PASS: QA course exam
+PASS: Six assignment rubrics
+PASS: Evidence required
+PASS: Assignment completion
+PASS: Assignment stats
+PASS: Notes escaped
+PASS: Lesson note restored
+PASS: Note returned to dashboard
+PASS: Backup payload
+PASS: Backup merged
+PASS: Bad backup rejected
+PASS: No overflow at 320
+PASS: No overflow at 375
+PASS: No overflow at 768
+PASS: No overflow at 1440
+PASS: New lesson Responsive images and art direction
+PASS: Knowledge check Responsive images and art direction
+PASS: Mobile lesson Responsive images and art direction
+PASS: New lesson Test fixtures and negative cases
+PASS: Knowledge check Test fixtures and negative cases
+PASS: Mobile lesson Test fixtures and negative cases
+PASS: New lesson URL state and shareable filters
+PASS: Knowledge check URL state and shareable filters
+PASS: Mobile lesson URL state and shareable filters
+PASS: New lesson Accessible live status feedback
+PASS: Knowledge check Accessible live status feedback
+PASS: Mobile lesson Accessible live status feedback
+PASS: No uncaught browser errors: []
+38 checks passed.
