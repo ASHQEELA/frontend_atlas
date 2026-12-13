@@ -1,0 +1,58 @@
+PASS: 120 patterns with unique guidance
+PASS: Legacy progress restored
+PASS: Anatomy rendered
+PASS: Derived HTML API
+PASS: React copy
+PASS: Tailwind copy
+PASS: Dark preview
+PASS: Accent preview
+PASS: Density preview
+PASS: Export matches settings
+PASS: Reset appearance
+PASS: Documentation route tabs
+PASS: Documentation route text-field
+PASS: Documentation route modal-dialog
+PASS: Documentation route data-table
+PASS: Documentation route toast
+PASS: Documentation route hero
+PASS: Documentation route sign-in-form
+PASS: Documentation route product-card
+PASS: Documentation route kanban-board
+PASS: Documentation route theme-switch
+PASS: Component detail width 320
+PASS: Component detail width 390
+PASS: Component detail width 768
+PASS: Component detail width 1440
+PASS: Mobile category selector
+PASS: Mobile reset
+PASS: Mobile catalogue width
+PASS: Hub progress and resume
+PASS: Hub specialist search
+PASS: Hub no matches
+PASS: Hub type filter
+PASS: Hub show more
+PASS: Keyboard disclosure
+PASS: Hub width 320
+PASS: Hub width 390
+PASS: Hub width 768
+PASS: Hub width 1440
+PASS: Quiz Content hierarchy and localization-ready copy
+PASS: Study Content hierarchy and localization-ready copy
+PASS: Quiz Passkeys and account recovery
+PASS: Study Passkeys and account recovery
+PASS: Quiz Locale-aware formatting and RTL layouts
+PASS: Study Locale-aware formatting and RTL layouts
+PASS: Quiz Service worker cache strategy and stale data
+PASS: Study Service worker cache strategy and stale data
+PASS: Quiz Presence and real-time reconnect behavior
+PASS: Study Presence and real-time reconnect behavior
+PASS: Quiz Event taxonomy and privacy-aware experimentation
+PASS: Study Event taxonomy and privacy-aware experimentation
+PASS: Quiz Consent preference centers and deletion UX
+PASS: Study Consent preference centers and deletion UX
+PASS: Quiz Bulk actions and export scope
+PASS: Study Bulk actions and export scope
+PASS: 41 lesson entries
+PASS: Specialist searchable
+PASS: No uncaught errors
+57 checks passed.

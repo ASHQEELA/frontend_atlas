@@ -1,0 +1,6 @@
+from pathlib import Path
+import re
+from playwright.sync_api import sync_playwright
+r=Path(__file__).resolve().parents[1];s=(r/'index.html').read_text();s=re.sub(r'<link[^>]*https://fonts[^>]*>','',s);s=re.sub(r'<link[^>]*favicon[^>]*>','',s);s=re.sub(r'<link rel="stylesheet" href="([^"]+)"[^>]*>',lambda m:'<style>'+(r/m[1]).read_text()+'</style>',s);s=re.sub(r'<script src="([^"]+)"[^>]*></script>',lambda m:'<script>'+(r/m[1]).read_text()+'</script>',s)
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);pg=b.new_page();pg.set_default_timeout(3000);pg.evaluate('Object.defineProperty(window,"localStorage",{value:{getItem:()=>null,setItem:()=>{}}})');pg.set_content(s,wait_until='domcontentloaded',timeout=5000);pg.keyboard.press('Control+k');pg.locator('#globalQuery').fill('performance waterfall');assert pg.locator('.search-result[href="architecture.html#waterfall"]').count()==1;print('PASS: Global search finds architecture waterfall lab');pg.locator('#globalQuery').fill('spring physics');assert pg.locator('.search-result[href="motion-studio.html#spring"]').count()==1;print('PASS: Global search finds motion studio spring lab');b.close()

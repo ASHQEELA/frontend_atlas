@@ -1,0 +1,46 @@
+PASS: 123 selectable templates
+PASS: Default counter rendered
+PASS: Counter interaction
+PASS: Console bridge captures logs
+PASS: Sandbox excludes same-origin privileges
+PASS: Keyboard tab navigation
+PASS: HTML edited
+PASS: CSS edited
+PASS: JS edited
+PASS: Warning reported
+PASS: Console severity filter
+PASS: Runtime error captured
+PASS: Syntax error captured
+PASS: Unhandled promise captured
+PASS: Parent DOM access blocked
+PASS: External fetch blocked
+PASS: Unrelated messages ignored
+PASS: Exact viewport 375
+PASS: Exact viewport 768
+PASS: Exact viewport 1280
+PASS: Custom viewport
+PASS: Debounced auto-run
+PASS: Stop preview
+PASS: Console clear
+PASS: Save experiment
+PASS: Copy active source
+PASS: Saved experiment restored
+PASS: JSON export payload (mocked)
+PASS: HTML export payload (mocked)
+PASS: Exported HTML renders
+PASS: Import project roundtrip
+PASS: Malformed import rejected
+PASS: Reset restores baseline
+PASS: Delete saved project
+PASS: Focus mode
+PASS: Tailwind reference
+PASS: Runnable equivalent
+PASS: Responsive grid mobile
+Traceback (most recent call last):
+  File "/mnt/data/atlas-phase6/frontend-design-encyclopedia/tests/playground_test.py", line 78, in <module>
+    page.locator('#viewport').select_option('375');ok('Responsive grid mobile',frame().locator('.grid').evaluate('e=>getComputedStyle(e).gridTemplateColumns.split(" ").length')==1);page.locator('#viewport').select_option('1280');ok('Responsive grid desktop',frame().locator('.grid').evaluate('e=>getComputedStyle(e).gridTemplateColumns.split(" ").length')==3)
+                                                                                                                                                                                                                                     ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/atlas-phase6/frontend-design-encyclopedia/tests/playground_test.py", line 16, in ok
+    assert result,label
+           ^^^^^^
+AssertionError: Responsive grid desktop

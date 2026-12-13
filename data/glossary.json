@@ -1,0 +1,207 @@
+[
+  {
+    "term": "Progressive enhancement",
+    "definition": "Start with usable core functionality and add optional capabilities when supported.",
+    "module": 1
+  },
+  {
+    "term": "Information architecture",
+    "definition": "Organization, hierarchy and navigation of information around user needs.",
+    "module": 2
+  },
+  {
+    "term": "Task flow",
+    "definition": "Sequence of actions to achieve a specific goal.",
+    "module": 2
+  },
+  {
+    "term": "Visual hierarchy",
+    "definition": "Arrangement of content to guide attention and reading order.",
+    "module": 3
+  },
+  {
+    "term": "Landmark",
+    "definition": "Semantic region that helps users navigate a page.",
+    "module": 4
+  },
+  {
+    "term": "Component",
+    "definition": "Reusable interface unit with a defined behavior and presentation contract.",
+    "module": 5
+  },
+  {
+    "term": "State machine",
+    "definition": "Model of allowed states and transitions.",
+    "module": 6
+  },
+  {
+    "term": "Optimistic UI",
+    "definition": "Display an anticipated successful change while a request is pending; reconcile failure.",
+    "module": 6
+  },
+  {
+    "term": "Design token",
+    "definition": "Named reusable design decision, such as a color role or spacing value.",
+    "module": 7
+  },
+  {
+    "term": "Semantic token",
+    "definition": "Token named for its purpose rather than its underlying value.",
+    "module": 7
+  },
+  {
+    "term": "Cascade",
+    "definition": "Rules for resolving competing CSS declarations.",
+    "module": 8
+  },
+  {
+    "term": "Container query",
+    "definition": "Apply styles based on a qualifying ancestor container.",
+    "module": 8
+  },
+  {
+    "term": "CSSOM",
+    "definition": "Browser representation of CSS rules and styles.",
+    "module": 9
+  },
+  {
+    "term": "Compositing",
+    "definition": "Combine rendered layers into the displayed image.",
+    "module": 9
+  },
+  {
+    "term": "Microtask",
+    "definition": "A queued job such as a promise reaction, processed at a microtask checkpoint.",
+    "module": 9
+  },
+  {
+    "term": "Hydration",
+    "definition": "Attach client behavior to markup produced before client rendering.",
+    "module": 9
+  },
+  {
+    "term": "Server state",
+    "definition": "Data whose authoritative source is a remote service.",
+    "module": 10
+  },
+  {
+    "term": "REST",
+    "definition": "Architectural style for distributed systems based on constraints such as a uniform interface.",
+    "module": 11
+  },
+  {
+    "term": "Idempotence",
+    "definition": "Repeating an operation has the same intended effect as performing it once.",
+    "module": 11
+  },
+  {
+    "term": "AbortController",
+    "definition": "API for signaling cancellation to supported asynchronous operations.",
+    "module": 11
+  },
+  {
+    "term": "Progressive disclosure",
+    "definition": "Reveal additional information or controls when relevant.",
+    "module": 12
+  },
+  {
+    "term": "Accessible name",
+    "definition": "Name exposed to assistive technology for an element.",
+    "module": 13
+  },
+  {
+    "term": "Focus restoration",
+    "definition": "Return focus to an appropriate element after a temporary interaction.",
+    "module": 13
+  },
+  {
+    "term": "LCP",
+    "definition": "Largest Contentful Paint, a loading experience metric.",
+    "module": 14
+  },
+  {
+    "term": "INP",
+    "definition": "Interaction to Next Paint, a responsiveness metric.",
+    "module": 14
+  },
+  {
+    "term": "CLS",
+    "definition": "Cumulative Layout Shift, a visual stability metric.",
+    "module": 14
+  },
+  {
+    "term": "XSS",
+    "definition": "Injection that allows attacker-controlled script to execute in a web context.",
+    "module": 15
+  },
+  {
+    "term": "CSP",
+    "definition": "Content Security Policy, a mechanism to constrain resource and script execution.",
+    "module": 15
+  },
+  {
+    "term": "Canonical URL",
+    "definition": "Preferred representative URL for duplicate or similar pages.",
+    "module": 16
+  },
+  {
+    "term": "Fixture",
+    "definition": "Controlled input or setup for a reproducible test.",
+    "module": 17
+  },
+  {
+    "term": "Visual regression",
+    "definition": "Compare rendered output against expected visual baselines.",
+    "module": 17
+  },
+  {
+    "term": "Rollback",
+    "definition": "Restore a previous deployment or release state.",
+    "module": 18
+  },
+  {
+    "term": "CDN",
+    "definition": "Distributed infrastructure for serving content closer to users.",
+    "module": 18
+  },
+  {
+    "term": "Virtualization",
+    "definition": "Render a subset of items near the viewport instead of every item.",
+    "module": 19
+  },
+  {
+    "term": "PWA",
+    "definition": "Web application using capabilities such as installation and resilient loading where supported.",
+    "module": 19
+  },
+  {
+    "term": "RTL",
+    "definition": "Right-to-left writing direction.",
+    "module": 19
+  },
+  {
+    "term": "Consent",
+    "definition": "User permission for a defined purpose; requirements depend on context and law.",
+    "module": 20
+  },
+  {
+    "term": "Acceptance criteria",
+    "definition": "Conditions used to evaluate whether a requirement is met.",
+    "module": 21
+  },
+  {
+    "term": "Easing",
+    "definition": "Function describing how animation progress changes over time.",
+    "module": 22
+  },
+  {
+    "term": "FLIP",
+    "definition": "First, Last, Invert, Play: technique for animating layout changes.",
+    "module": 22
+  },
+  {
+    "term": "Reduced motion",
+    "definition": "Adapt movement to user preference while preserving meaning and function.",
+    "module": 22
+  }
+]

@@ -1,0 +1,2 @@
+PASS: Global search finds architecture waterfall lab
+PASS: Global search finds motion studio spring lab

@@ -1,0 +1,420 @@
+[
+  {
+    "id": "module-01",
+    "title": "01. Frontend foundations",
+    "topics": "What the frontend is; client/server responsibilities; web platform overview; HTML/CSS/JavaScript roles; browser and network basics; progressive enhancement; rendering modes; frontend terminology.",
+    "url": "module-01.html",
+    "example": {
+      "title": "Native form",
+      "code": "<form action=\"/search\" method=\"get\">\n  <label for=\"q\">Search</label>\n  <input id=\"q\" name=\"q\" required>\n  <button>Search</button>\n</form>",
+      "explanation": "The server endpoint must be implemented separately. The form remains usable without JavaScript."
+    },
+    "quiz": {
+      "question": "Which layer must enforce admin permission?",
+      "options": [
+        "Server",
+        "Browser CSS"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-02",
+    "title": "02. UX and information architecture",
+    "topics": "User research; audience and personas; user goals; user journeys; task flows; sitemap design; navigation architecture; content hierarchy; wireframing; interaction design; usability heuristics; conversion flows; usability testing.",
+    "url": "module-02.html",
+    "example": {
+      "title": "Task-flow sketch",
+      "code": "Home → Services → Service detail → Booking → Confirmation",
+      "explanation": "Check alternate paths for cancellation and recovery."
+    },
+    "quiz": {
+      "question": "What describes the steps of a user task?",
+      "options": [
+        "Color palette",
+        "Task flow"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-03",
+    "title": "03. Visual design principles",
+    "topics": "Visual hierarchy; Gestalt principles; composition; alignment; proximity; balance; contrast; visual weight; negative space; typography anatomy; color theory; grid theory; art direction; imagery and visual consistency.",
+    "url": "module-03.html",
+    "example": {
+      "title": "Hierarchy and grouping",
+      "code": ".card { display: grid; gap: 12px; }\n.card h2 { font-size: 1.5rem; }\n.card p { line-height: 1.6; }",
+      "explanation": "Make the heading visually stronger and separate unrelated groups with larger gaps."
+    },
+    "quiz": {
+      "question": "What helps communicate a relationship?",
+      "options": [
+        "Proximity",
+        "Random decoration"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-04",
+    "title": "04. Website anatomy and page sections",
+    "topics": "Global site structure; header and navigation; hero patterns; marketing sections; commerce sections; dashboard sections; account and authentication pages; forms; footer; specialized page types; page templates and section selection.",
+    "url": "module-04.html",
+    "example": {
+      "title": "Semantic page structure",
+      "code": "<header>…</header>\n<nav aria-label=\"Main\">…</nav>\n<main><h1>Product details</h1><section>…</section></main>\n<footer>…</footer>",
+      "explanation": "Use one main content landmark and headings that describe sections."
+    },
+    "quiz": {
+      "question": "Which landmark contains the primary content?",
+      "options": [
+        "footer",
+        "main"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-05",
+    "title": "05. UI component encyclopedia",
+    "topics": "Buttons; links; navigation; inputs; selection controls; tables; cards; dialogs; drawers; popovers; tabs; accordions; charts; media; notifications; component anatomy; variants; composition and reuse.",
+    "url": "module-05.html",
+    "example": {
+      "title": "Native action and navigation",
+      "code": "<button type=\"button\">Save</button>\n<a href=\"/account\">Account</a>",
+      "explanation": "The button needs behavior from the application; the link navigates natively."
+    },
+    "quiz": {
+      "question": "Which is appropriate for navigation?",
+      "options": [
+        "Link",
+        "Button with no navigation semantics"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-06",
+    "title": "06. Interaction and state design",
+    "topics": "Interaction patterns; component states; event handling; keyboard interactions; focus behavior; asynchronous states; optimistic UI; undo; confirmation; drag and drop; gestures; state transitions; micro-interactions.",
+    "url": "module-06.html",
+    "example": {
+      "title": "Explicit state",
+      "code": "let state = \"idle\";\nfunction begin() {\n  if (state === \"pending\") return false;\n  state = \"pending\"; return true;\n}\nfunction finish(ok) { state = ok ? \"success\" : \"error\"; }",
+      "explanation": "Only one state can be active at a time. Render and expose status after transitions."
+    },
+    "quiz": {
+      "question": "What prevents a second submit during a request?",
+      "options": [
+        "Ignore loading state",
+        "Guard against pending state"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-07",
+    "title": "07. Design systems",
+    "topics": "Design principles; foundations; design tokens; primitive and semantic tokens; typography and spacing scales; component libraries; variants; compound components; theming; dark mode; governance; versioning; documentation; Figma-to-code workflows.",
+    "url": "module-07.html",
+    "example": {
+      "title": "Semantic token mapping",
+      "code": ":root { --green-700: #344b2c;\n  --action-bg: var(--green-700); }\n.primary { background: var(--action-bg); color: white; }",
+      "explanation": "Test foreground/background contrast when changing token values."
+    },
+    "quiz": {
+      "question": "What describes a purpose rather than a fixed hue?",
+      "options": [
+        "Semantic token",
+        "Raw hex value"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-08",
+    "title": "08. CSS layout and responsive engineering",
+    "topics": "Cascade and specificity; inheritance; box model; normal flow; positioning; Flexbox; Grid; multi-column; container queries; media queries; fluid typography; responsive images; intrinsic sizing; overflow; stacking contexts; logical properties; architecture and maintainability.",
+    "url": "module-08.html",
+    "example": {
+      "title": "Fluid CSS grid",
+      "code": ".grid { display: grid; gap: 1rem;\n  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); }",
+      "explanation": "The minimum cannot exceed the container width. Inspect long content as well."
+    },
+    "quiz": {
+      "question": "Which layout coordinates rows and columns?",
+      "options": [
+        "Float-only layout",
+        "Grid"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-09",
+    "title": "09. Browser internals",
+    "topics": "Browser architecture; navigation lifecycle; DOM and CSSOM; style calculation; layout; paint; compositing; JavaScript event loop; tasks and microtasks; rendering and frames; storage; cache; cookies; service workers; HTTP basics; hydration and rendering strategies.",
+    "url": "module-09.html",
+    "example": {
+      "title": "Task ordering",
+      "code": "console.log(\"start\");\nPromise.resolve().then(() => console.log(\"microtask\"));\nsetTimeout(() => console.log(\"task\"), 0);\nconsole.log(\"end\");",
+      "explanation": "In this example: start, end, microtask, task. Rendering is scheduled separately."
+    },
+    "quiz": {
+      "question": "What runs after this synchronous script before the timer callback?",
+      "options": [
+        "Promise microtask",
+        "The timer callback"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-10",
+    "title": "10. Frontend architecture",
+    "topics": "Application structure; component boundaries; feature-based architecture; shared layouts; routing; nested routes; server/client state; state management; data fetching; caching; API clients; error boundaries; dependency management; modularity; monorepos; architecture trade-offs.",
+    "url": "module-10.html",
+    "example": {
+      "title": "Feature boundaries",
+      "code": "features/search/\n  view.js\n  state.js\n  api.js\nshared/\n  button.js",
+      "explanation": "Separate API details from rendering; avoid importing a feature from a shared primitive."
+    },
+    "quiz": {
+      "question": "Where should ephemeral input state normally live?",
+      "options": [
+        "Always in global storage",
+        "Near its consumers"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-11",
+    "title": "11. Data and API integration",
+    "topics": "HTTP methods and status codes; REST; GraphQL overview; request lifecycle; fetch and cancellation; loading/error/empty states; pagination; filtering and sorting; mutations; optimistic updates; retries; rate limits; WebSockets; Server-Sent Events; file transfer; schema validation.",
+    "url": "module-11.html",
+    "example": {
+      "title": "Request cancellation",
+      "code": "const controller = new AbortController();\nasync function load() {\n  const r = await fetch(\"/api/items\", { signal: controller.signal });\n  if (!r.ok) throw new Error(`HTTP ${r.status}`);\n  return r.json();\n}\n// controller.abort() when the request becomes obsolete.",
+      "explanation": "This illustrative endpoint must exist. Validate the returned schema and catch errors in the UI."
+    },
+    "quiz": {
+      "question": "Which property checks HTTP success?",
+      "options": [
+        "response.ok",
+        "response.url"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-12",
+    "title": "12. Forms and complex workflows",
+    "topics": "Input types; validation; schema-based validation; inline and server errors; multi-step forms; conditional fields; repeatable groups; autosave; drafts; file uploads; accessibility; progressive disclosure; checkout and onboarding workflows; secure handling.",
+    "url": "module-12.html",
+    "example": {
+      "title": "Labeled field and error",
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" required aria-describedby=\"hint\">\n<p id=\"hint\">Use an address you can access.</p>",
+      "explanation": "Add a specific error and aria-invalid when validation fails; validate server-side too."
+    },
+    "quiz": {
+      "question": "Does browser validation replace server validation?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-13",
+    "title": "13. Accessibility engineering",
+    "topics": "Semantic HTML; WCAG principles; keyboard support; focus order; focus management; screen readers; accessible names; ARIA patterns; dialogs; menus; tabs; tables; forms; color contrast; motion preferences; captions; testing with assistive technology.",
+    "url": "module-13.html",
+    "example": {
+      "title": "Accessible dialog",
+      "code": "<button id=\"open\">Open dialog</button>\n<dialog id=\"d\" aria-labelledby=\"title\">\n  <h2 id=\"title\">Confirm</h2><form method=\"dialog\"><button>Close</button></form>\n</dialog>\n<script>document.querySelector(\"#open\").onclick=()=>document.querySelector(\"#d\").showModal()</script>",
+      "explanation": "Test keyboard operation, dialog name, initial focus and restoration on close."
+    },
+    "quiz": {
+      "question": "What should happen to focus on close?",
+      "options": [
+        "Return to the trigger when appropriate",
+        "Disappear into the page"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-14",
+    "title": "14. Performance engineering",
+    "topics": "Core Web Vitals; LCP, INP and CLS; critical rendering path; bundle analysis; code splitting; tree shaking; lazy loading; image and font optimization; caching; preloading; hydration cost; long tasks; profiling; memory leaks; performance budgets.",
+    "url": "module-14.html",
+    "example": {
+      "title": "Reserve image geometry",
+      "code": "<img src=\"photo.webp\" width=\"800\" height=\"450\" alt=\"Product detail\">\n<style>img { max-width:100%; height:auto; }</style>",
+      "explanation": "The intrinsic ratio reserves space before loading. Measure CLS in a real session."
+    },
+    "quiz": {
+      "question": "What does CLS describe?",
+      "options": [
+        "Server authorization",
+        "Unexpected layout shifts"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-15",
+    "title": "15. Frontend security",
+    "topics": "Threat modeling; XSS; CSRF; clickjacking; CSP; secure cookies; session lifecycle; authentication and authorization; OAuth/OIDC concepts; passkeys; input validation; output encoding; dependency and supply-chain risks; safe file uploads; privacy and data minimization.",
+    "url": "module-15.html",
+    "example": {
+      "title": "Safe text rendering",
+      "code": "const message = document.createElement(\"p\");\nmessage.textContent = userSuppliedString;\ndocument.body.append(message);",
+      "explanation": "Use textContent for untrusted plain text. Validate URLs and other contexts independently."
+    },
+    "quiz": {
+      "question": "Which method avoids interpreting plain text as HTML?",
+      "options": [
+        "textContent",
+        "innerHTML"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-16",
+    "title": "16. SEO and discoverability",
+    "topics": "Crawlability; indexability; titles and descriptions; canonical URLs; metadata; Open Graph; structured data; semantic content; headings; internal links; sitemaps; robots directives; pagination; localization metadata; rendering strategy and SEO testing.",
+    "url": "module-16.html",
+    "example": {
+      "title": "Page-specific metadata",
+      "code": "<title>Delivery options | Atlas Shop</title>\n<meta name=\"description\" content=\"Compare delivery options and costs.\">",
+      "explanation": "The title and description should accurately represent the page."
+    },
+    "quiz": {
+      "question": "Does a meta description guarantee a ranking?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-17",
+    "title": "17. Testing and debugging",
+    "topics": "Unit tests; component tests; integration tests; end-to-end tests; browser automation; visual regression; accessibility tests; test doubles; mocks and fixtures; test data; coverage; debugging tools; source maps; CI test pipelines; flaky test diagnosis.",
+    "url": "module-17.html",
+    "example": {
+      "title": "Focused behavior assertion",
+      "code": "function total(qty, price) { return qty * price; }\nconsole.assert(total(3, 5) === 15, \"Incorrect total\");",
+      "explanation": "This checks a pure calculation; add integration and end-to-end checks for purchasing."
+    },
+    "quiz": {
+      "question": "Which test checks a pure calculation?",
+      "options": [
+        "Unit test",
+        "Full production smoke test"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-18",
+    "title": "18. Deployment and production",
+    "topics": "Build systems; static hosting; environment variables; domains and DNS; HTTPS; CDN; CI/CD; preview deployments; release strategies; rollbacks; caching and invalidation; monitoring; error tracking; analytics; uptime; incident response basics.",
+    "url": "module-18.html",
+    "example": {
+      "title": "Release sequence",
+      "code": "Commit → CI checks → Build → Preview → Deploy → Smoke test → Monitor",
+      "explanation": "Record a rollback target and verify that static asset URLs work on the deployed site."
+    },
+    "quiz": {
+      "question": "When should rollback be planned?",
+      "options": [
+        "Only after an incident",
+        "Before release"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-19",
+    "title": "19. Advanced frontend patterns",
+    "topics": "Compound components; headless components; render props; controlled/uncontrolled components; portals; virtualization; infinite scrolling; command palettes; micro-frontends overview; offline-first; PWA; internationalization; RTL; feature flags; experimentation.",
+    "url": "module-19.html",
+    "example": {
+      "title": "Headless separation",
+      "code": "function nextIndex(current, size) {\n  return (current + 1) % size;\n}\n// Render this logic with accessible tab controls.",
+      "explanation": "Keep interaction logic independent of visual styling; add keyboard semantics."
+    },
+    "quiz": {
+      "question": "What does a headless component separate?",
+      "options": [
+        "Behavior from presentation",
+        "All state from users"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-20",
+    "title": "20. Specialized interfaces",
+    "topics": "SaaS; enterprise; fintech; commerce; healthcare; education; government; editorial; portfolio; marketplace; real-time collaboration; maps and logistics; AI interfaces; developer tools. Explain domain-specific UX, trust, workflows and constraints.",
+    "url": "module-20.html",
+    "example": {
+      "title": "Domain requirements",
+      "code": "Booking → choose service → choose time → review consent → confirm\nCheckout → cart → delivery → payment → order confirmation",
+      "explanation": "Review domain-specific data sensitivity and requirements with stakeholders."
+    },
+    "quiz": {
+      "question": "What must be validated for healthcare interfaces?",
+      "options": [
+        "Only brand colors",
+        "Privacy and domain requirements"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "module-21",
+    "title": "21. Practical projects and assessments",
+    "topics": "Guided builds; design critiques; component implementation; responsive page builds; dashboard builds; API-connected workflows; accessibility audits; performance audits; test plans; deployment exercises; capstone project; portfolio evidence and rubrics.",
+    "url": "module-21.html",
+    "example": {
+      "title": "Acceptance criteria",
+      "code": "Given a 320px viewport\nWhen a user opens the service page\nThen content is readable without horizontal overflow\nAnd the primary action is keyboard accessible",
+      "explanation": "Record actual results, environment and evidence, not just the intended outcome."
+    },
+    "quiz": {
+      "question": "What demonstrates a tested requirement?",
+      "options": [
+        "Recorded evidence",
+        "An unsupported claim"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "module-22",
+    "title": "22. Motion and interaction design",
+    "topics": "Purposeful motion communicates state, hierarchy, continuity, cause and effect.; Timing and duration: fast feedback, standard transitions and deliberate storytelling motion.; Easing: linear, ease-in, ease-out, ease-in-out, cubic Bézier curves and spring-based motion.; Transforms: translate, scale, rotate, skew, transform origin and perspective.; Opacity, clipping, masking, reveal and wipe transitions.; Choreography: sequencing, staggering, delays, overlap and orchestration.; Reusable motion tokens for duration, easing and distance.; Performance: understand layout, paint and compositing costs.; Accessibility: honor prefers-reduced-motion and provide non-motion state cues.",
+    "url": "module-22.html",
+    "example": {
+      "title": "Reduced-motion transition",
+      "code": ".button { transition: transform 200ms ease-out; }\n.button:active { transform: scale(.97); }\n@media (prefers-reduced-motion: reduce) {\n  .button { transition: none; }\n  .button:active { transform: none; }\n}",
+      "explanation": "Retain the action, label and visible state independently of movement."
+    },
+    "quiz": {
+      "question": "What must reduced motion preserve?",
+      "options": [
+        "Only the animation",
+        "The same task and status"
+      ],
+      "correct": 1
+    }
+  }
+]

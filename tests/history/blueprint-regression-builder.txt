@@ -1,0 +1,50 @@
+PASS: Twelve section types
+PASS: Landing starter has eight sections
+PASS: Starter hero rendered
+PASS: Heading edited
+PASS: Body edited
+PASS: Spacing edited
+PASS: Alignment edited
+PASS: Background edited
+PASS: Theme color and typeface
+PASS: Theme width and radius
+PASS: Add section
+PASS: Duplicate section
+PASS: Move section up
+PASS: Move section down
+PASS: Delete section
+PASS: Undo deletion
+PASS: Redo deletion
+PASS: Drag library block before layer
+PASS: Drag reorder layer
+PASS: Drag to canvas appends
+PASS: Mobile viewport
+PASS: Tablet viewport
+PASS: Desktop viewport
+PASS: Clean preview removes outline
+PASS: Design mode selection outline
+PASS: Save project
+PASS: Saved project restored
+PASS: Standalone HTML excludes editor outline
+PASS: Exported website renders
+PASS: Exported FAQ interactive
+PASS: Demo contact cannot submit
+PASS: CSS export
+PASS: Project JSON export
+PASS: Copy source
+PASS: Import JSON roundtrip
+PASS: Imported markup treated as text
+PASS: Invalid CSS rejected
+PASS: Blank starter
+PASS: Portfolio starter
+PASS: Business starter
+PASS: Delete saved project
+PASS: No page overflow at 320
+PASS: No page overflow at 390
+PASS: No page overflow at 768
+PASS: No page overflow at 1024
+PASS: No page overflow at 1440
+PASS: Playground bridge payload
+PASS: Playground loads builder HTML and CSS
+PASS: No uncaught JS errors
+49 checks passed. Mode: isolated Chromium with fixtures

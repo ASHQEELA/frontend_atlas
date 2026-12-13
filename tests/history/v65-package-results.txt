@@ -1,0 +1,5 @@
+Prior files retained: 194/194
+Static local file references resolved: 2745
+JavaScript syntax checks: 26
+Grouped navigation pages: 77
+Individual lesson contents lists: 41

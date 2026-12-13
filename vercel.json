@@ -1,0 +1,776 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/module-18.html",
+      "destination": "/pages/learn/modules/module-18.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-18",
+      "destination": "/pages/learn/modules/module-18.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-consent-preference-centers-and-deletion-ux.html",
+      "destination": "/pages/learn/lessons/lesson-consent-preference-centers-and-deletion-ux.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-consent-preference-centers-and-deletion-ux",
+      "destination": "/pages/learn/lessons/lesson-consent-preference-centers-and-deletion-ux.html",
+      "permanent": false
+    },
+    {
+      "source": "/lessons.html",
+      "destination": "/pages/learn/lessons.html",
+      "permanent": false
+    },
+    {
+      "source": "/lessons",
+      "destination": "/pages/learn/lessons.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-bulk-actions-and-export-scope.html",
+      "destination": "/pages/learn/lessons/lesson-bulk-actions-and-export-scope.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-bulk-actions-and-export-scope",
+      "destination": "/pages/learn/lessons/lesson-bulk-actions-and-export-scope.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-data-heavy-tables-and-virtualization.html",
+      "destination": "/pages/learn/lessons/lesson-data-heavy-tables-and-virtualization.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-data-heavy-tables-and-virtualization",
+      "destination": "/pages/learn/lessons/lesson-data-heavy-tables-and-virtualization.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-trust-boundaries-and-safe-rendering.html",
+      "destination": "/pages/learn/lessons/lesson-trust-boundaries-and-safe-rendering.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-trust-boundaries-and-safe-rendering",
+      "destination": "/pages/learn/lessons/lesson-trust-boundaries-and-safe-rendering.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-state-ownership-and-architecture.html",
+      "destination": "/pages/learn/lessons/lesson-state-ownership-and-architecture.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-state-ownership-and-architecture",
+      "destination": "/pages/learn/lessons/lesson-state-ownership-and-architecture.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-15.html",
+      "destination": "/pages/learn/modules/module-15.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-15",
+      "destination": "/pages/learn/modules/module-15.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-real-time-updates-and-reconnects.html",
+      "destination": "/pages/learn/lessons/lesson-real-time-updates-and-reconnects.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-real-time-updates-and-reconnects",
+      "destination": "/pages/learn/lessons/lesson-real-time-updates-and-reconnects.html",
+      "permanent": false
+    },
+    {
+      "source": "/principles.html",
+      "destination": "/pages/design/principles.html",
+      "permanent": false
+    },
+    {
+      "source": "/principles",
+      "destination": "/pages/design/principles.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-client-and-server-responsibilities.html",
+      "destination": "/pages/learn/lessons/lesson-client-and-server-responsibilities.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-client-and-server-responsibilities",
+      "destination": "/pages/learn/lessons/lesson-client-and-server-responsibilities.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-visual-hierarchy-and-gestalt-grouping.html",
+      "destination": "/pages/learn/lessons/lesson-visual-hierarchy-and-gestalt-grouping.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-visual-hierarchy-and-gestalt-grouping",
+      "destination": "/pages/learn/lessons/lesson-visual-hierarchy-and-gestalt-grouping.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-passkeys-and-account-recovery.html",
+      "destination": "/pages/learn/lessons/lesson-passkeys-and-account-recovery.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-passkeys-and-account-recovery",
+      "destination": "/pages/learn/lessons/lesson-passkeys-and-account-recovery.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-privacy-and-consent-interfaces.html",
+      "destination": "/pages/learn/lessons/lesson-privacy-and-consent-interfaces.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-privacy-and-consent-interfaces",
+      "destination": "/pages/learn/lessons/lesson-privacy-and-consent-interfaces.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-11.html",
+      "destination": "/pages/learn/modules/module-11.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-11",
+      "destination": "/pages/learn/modules/module-11.html",
+      "permanent": false
+    },
+    {
+      "source": "/motion-studio.html",
+      "destination": "/pages/build/motion/motion-studio.html",
+      "permanent": false
+    },
+    {
+      "source": "/motion-studio",
+      "destination": "/pages/build/motion/motion-studio.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-22.html",
+      "destination": "/pages/learn/modules/module-22.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-22",
+      "destination": "/pages/learn/modules/module-22.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-10.html",
+      "destination": "/pages/learn/modules/module-10.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-10",
+      "destination": "/pages/learn/modules/module-10.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-20.html",
+      "destination": "/pages/learn/modules/module-20.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-20",
+      "destination": "/pages/learn/modules/module-20.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-accessible-validation-and-multi-step-forms.html",
+      "destination": "/pages/learn/lessons/lesson-accessible-validation-and-multi-step-forms.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-accessible-validation-and-multi-step-forms",
+      "destination": "/pages/learn/lessons/lesson-accessible-validation-and-multi-step-forms.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-04.html",
+      "destination": "/pages/learn/modules/module-04.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-04",
+      "destination": "/pages/learn/modules/module-04.html",
+      "permanent": false
+    },
+    {
+      "source": "/builder.html",
+      "destination": "/pages/build/builder.html",
+      "permanent": false
+    },
+    {
+      "source": "/builder",
+      "destination": "/pages/build/builder.html",
+      "permanent": false
+    },
+    {
+      "source": "/design-system.html",
+      "destination": "/pages/design/design-system.html",
+      "permanent": false
+    },
+    {
+      "source": "/design-system",
+      "destination": "/pages/design/design-system.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-17.html",
+      "destination": "/pages/learn/modules/module-17.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-17",
+      "destination": "/pages/learn/modules/module-17.html",
+      "permanent": false
+    },
+    {
+      "source": "/security-labs.html",
+      "destination": "/pages/quality/security-labs.html",
+      "permanent": false
+    },
+    {
+      "source": "/security-labs",
+      "destination": "/pages/quality/security-labs.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-ux-writing-and-error-recovery.html",
+      "destination": "/pages/learn/lessons/lesson-ux-writing-and-error-recovery.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-ux-writing-and-error-recovery",
+      "destination": "/pages/learn/lessons/lesson-ux-writing-and-error-recovery.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-asynchronous-state-machines.html",
+      "destination": "/pages/learn/lessons/lesson-asynchronous-state-machines.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-asynchronous-state-machines",
+      "destination": "/pages/learn/lessons/lesson-asynchronous-state-machines.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-primitive-and-semantic-design-tokens.html",
+      "destination": "/pages/learn/lessons/lesson-primitive-and-semantic-design-tokens.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-primitive-and-semantic-design-tokens",
+      "destination": "/pages/learn/lessons/lesson-primitive-and-semantic-design-tokens.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-19.html",
+      "destination": "/pages/learn/modules/module-19.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-19",
+      "destination": "/pages/learn/modules/module-19.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-task-flows-and-information-architecture.html",
+      "destination": "/pages/learn/lessons/lesson-task-flows-and-information-architecture.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-task-flows-and-information-architecture",
+      "destination": "/pages/learn/lessons/lesson-task-flows-and-information-architecture.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-flexbox-versus-grid.html",
+      "destination": "/pages/learn/lessons/lesson-flexbox-versus-grid.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-flexbox-versus-grid",
+      "destination": "/pages/learn/lessons/lesson-flexbox-versus-grid.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-timing-easing-and-reduced-motion.html",
+      "destination": "/pages/learn/lessons/lesson-timing-easing-and-reduced-motion.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-timing-easing-and-reduced-motion",
+      "destination": "/pages/learn/lessons/lesson-timing-easing-and-reduced-motion.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-21.html",
+      "destination": "/pages/learn/modules/module-21.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-21",
+      "destination": "/pages/learn/modules/module-21.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-01.html",
+      "destination": "/pages/learn/modules/module-01.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-01",
+      "destination": "/pages/learn/modules/module-01.html",
+      "permanent": false
+    },
+    {
+      "source": "/start.html",
+      "destination": "/pages/start.html",
+      "permanent": false
+    },
+    {
+      "source": "/start",
+      "destination": "/pages/start.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-event-taxonomy-and-privacy-aware-experimentation.html",
+      "destination": "/pages/learn/lessons/lesson-event-taxonomy-and-privacy-aware-experimentation.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-event-taxonomy-and-privacy-aware-experimentation",
+      "destination": "/pages/learn/lessons/lesson-event-taxonomy-and-privacy-aware-experimentation.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-deployment-caching-and-rollback.html",
+      "destination": "/pages/learn/lessons/lesson-deployment-caching-and-rollback.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-deployment-caching-and-rollback",
+      "destination": "/pages/learn/lessons/lesson-deployment-caching-and-rollback.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-testing-layers-and-debugging.html",
+      "destination": "/pages/learn/lessons/lesson-testing-layers-and-debugging.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-testing-layers-and-debugging",
+      "destination": "/pages/learn/lessons/lesson-testing-layers-and-debugging.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-08.html",
+      "destination": "/pages/learn/modules/module-08.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-08",
+      "destination": "/pages/learn/modules/module-08.html",
+      "permanent": false
+    },
+    {
+      "source": "/playground.html",
+      "destination": "/pages/build/playground.html",
+      "permanent": false
+    },
+    {
+      "source": "/playground",
+      "destination": "/pages/build/playground.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-semantic-seo-and-discoverability.html",
+      "destination": "/pages/learn/lessons/lesson-semantic-seo-and-discoverability.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-semantic-seo-and-discoverability",
+      "destination": "/pages/learn/lessons/lesson-semantic-seo-and-discoverability.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-offline-first-and-resilient-interfaces.html",
+      "destination": "/pages/learn/lessons/lesson-offline-first-and-resilient-interfaces.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-offline-first-and-resilient-interfaces",
+      "destination": "/pages/learn/lessons/lesson-offline-first-and-resilient-interfaces.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-browser-rendering-pipeline.html",
+      "destination": "/pages/learn/lessons/lesson-browser-rendering-pipeline.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-browser-rendering-pipeline",
+      "destination": "/pages/learn/lessons/lesson-browser-rendering-pipeline.html",
+      "permanent": false
+    },
+    {
+      "source": "/security.html",
+      "destination": "/pages/quality/security.html",
+      "permanent": false
+    },
+    {
+      "source": "/security",
+      "destination": "/pages/quality/security.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-motion-choreography-and-interruption.html",
+      "destination": "/pages/learn/lessons/lesson-motion-choreography-and-interruption.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-motion-choreography-and-interruption",
+      "destination": "/pages/learn/lessons/lesson-motion-choreography-and-interruption.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-presence-and-real-time-reconnect-behavior.html",
+      "destination": "/pages/learn/lessons/lesson-presence-and-real-time-reconnect-behavior.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-presence-and-real-time-reconnect-behavior",
+      "destination": "/pages/learn/lessons/lesson-presence-and-real-time-reconnect-behavior.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-css-box-model-and-intrinsic-sizing.html",
+      "destination": "/pages/learn/lessons/lesson-css-box-model-and-intrinsic-sizing.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-css-box-model-and-intrinsic-sizing",
+      "destination": "/pages/learn/lessons/lesson-css-box-model-and-intrinsic-sizing.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-content-hierarchy-and-localization-ready-copy.html",
+      "destination": "/pages/learn/lessons/lesson-content-hierarchy-and-localization-ready-copy.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-content-hierarchy-and-localization-ready-copy",
+      "destination": "/pages/learn/lessons/lesson-content-hierarchy-and-localization-ready-copy.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-page-anatomy-and-semantic-sections.html",
+      "destination": "/pages/learn/lessons/lesson-page-anatomy-and-semantic-sections.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-page-anatomy-and-semantic-sections",
+      "destination": "/pages/learn/lessons/lesson-page-anatomy-and-semantic-sections.html",
+      "permanent": false
+    },
+    {
+      "source": "/motion.html",
+      "destination": "/pages/build/motion/motion.html",
+      "permanent": false
+    },
+    {
+      "source": "/motion",
+      "destination": "/pages/build/motion/motion.html",
+      "permanent": false
+    },
+    {
+      "source": "/design-review.html",
+      "destination": "/pages/design/design-review.html",
+      "permanent": false
+    },
+    {
+      "source": "/design-review",
+      "destination": "/pages/design/design-review.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-domain-specific-interface-design.html",
+      "destination": "/pages/learn/lessons/lesson-domain-specific-interface-design.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-domain-specific-interface-design",
+      "destination": "/pages/learn/lessons/lesson-domain-specific-interface-design.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-core-web-vitals-and-performance-budgets.html",
+      "destination": "/pages/learn/lessons/lesson-core-web-vitals-and-performance-budgets.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-core-web-vitals-and-performance-budgets",
+      "destination": "/pages/learn/lessons/lesson-core-web-vitals-and-performance-budgets.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-02.html",
+      "destination": "/pages/learn/modules/module-02.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-02",
+      "destination": "/pages/learn/modules/module-02.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-13.html",
+      "destination": "/pages/learn/modules/module-13.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-13",
+      "destination": "/pages/learn/modules/module-13.html",
+      "permanent": false
+    },
+    {
+      "source": "/components.html",
+      "destination": "/pages/design/components.html",
+      "permanent": false
+    },
+    {
+      "source": "/components",
+      "destination": "/pages/design/components.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-12.html",
+      "destination": "/pages/learn/modules/module-12.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-12",
+      "destination": "/pages/learn/modules/module-12.html",
+      "permanent": false
+    },
+    {
+      "source": "/architecture.html",
+      "destination": "/pages/learn/architecture.html",
+      "permanent": false
+    },
+    {
+      "source": "/architecture",
+      "destination": "/pages/learn/architecture.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-authentication-and-identity-lifecycle.html",
+      "destination": "/pages/learn/lessons/lesson-authentication-and-identity-lifecycle.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-authentication-and-identity-lifecycle",
+      "destination": "/pages/learn/lessons/lesson-authentication-and-identity-lifecycle.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-07.html",
+      "destination": "/pages/learn/modules/module-07.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-07",
+      "destination": "/pages/learn/modules/module-07.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-locale-aware-formatting-and-rtl-layouts.html",
+      "destination": "/pages/learn/lessons/lesson-locale-aware-formatting-and-rtl-layouts.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-locale-aware-formatting-and-rtl-layouts",
+      "destination": "/pages/learn/lessons/lesson-locale-aware-formatting-and-rtl-layouts.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-09.html",
+      "destination": "/pages/learn/modules/module-09.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-09",
+      "destination": "/pages/learn/modules/module-09.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-service-worker-cache-strategy-and-stale-data.html",
+      "destination": "/pages/learn/lessons/lesson-service-worker-cache-strategy-and-stale-data.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-service-worker-cache-strategy-and-stale-data",
+      "destination": "/pages/learn/lessons/lesson-service-worker-cache-strategy-and-stale-data.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-capstone-build-and-validate-a-responsive-product.html",
+      "destination": "/pages/learn/lessons/lesson-capstone-build-and-validate-a-responsive-product.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-capstone-build-and-validate-a-responsive-product",
+      "destination": "/pages/learn/lessons/lesson-capstone-build-and-validate-a-responsive-product.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-container-queries-and-responsive-components.html",
+      "destination": "/pages/learn/lessons/lesson-container-queries-and-responsive-components.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-container-queries-and-responsive-components",
+      "destination": "/pages/learn/lessons/lesson-container-queries-and-responsive-components.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-16.html",
+      "destination": "/pages/learn/modules/module-16.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-16",
+      "destination": "/pages/learn/modules/module-16.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-14.html",
+      "destination": "/pages/learn/modules/module-14.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-14",
+      "destination": "/pages/learn/modules/module-14.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-06.html",
+      "destination": "/pages/learn/modules/module-06.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-06",
+      "destination": "/pages/learn/modules/module-06.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-03.html",
+      "destination": "/pages/learn/modules/module-03.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-03",
+      "destination": "/pages/learn/modules/module-03.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-event-loop-and-microtasks.html",
+      "destination": "/pages/learn/lessons/lesson-event-loop-and-microtasks.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-event-loop-and-microtasks",
+      "destination": "/pages/learn/lessons/lesson-event-loop-and-microtasks.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-fetch-cancellation-and-error-handling.html",
+      "destination": "/pages/learn/lessons/lesson-fetch-cancellation-and-error-handling.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-fetch-cancellation-and-error-handling",
+      "destination": "/pages/learn/lessons/lesson-fetch-cancellation-and-error-handling.html",
+      "permanent": false
+    },
+    {
+      "source": "/curriculum.html",
+      "destination": "/pages/learn/curriculum.html",
+      "permanent": false
+    },
+    {
+      "source": "/curriculum",
+      "destination": "/pages/learn/curriculum.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-internationalization-and-bidirectional-text.html",
+      "destination": "/pages/learn/lessons/lesson-internationalization-and-bidirectional-text.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-internationalization-and-bidirectional-text",
+      "destination": "/pages/learn/lessons/lesson-internationalization-and-bidirectional-text.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-keyboard-focus-and-accessible-dialogs.html",
+      "destination": "/pages/learn/lessons/lesson-keyboard-focus-and-accessible-dialogs.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-keyboard-focus-and-accessible-dialogs",
+      "destination": "/pages/learn/lessons/lesson-keyboard-focus-and-accessible-dialogs.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-product-analytics-and-experiments.html",
+      "destination": "/pages/learn/lessons/lesson-product-analytics-and-experiments.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-product-analytics-and-experiments",
+      "destination": "/pages/learn/lessons/lesson-product-analytics-and-experiments.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-05.html",
+      "destination": "/pages/learn/modules/module-05.html",
+      "permanent": false
+    },
+    {
+      "source": "/module-05",
+      "destination": "/pages/learn/modules/module-05.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-component-anatomy-and-variants.html",
+      "destination": "/pages/learn/lessons/lesson-component-anatomy-and-variants.html",
+      "permanent": false
+    },
+    {
+      "source": "/lesson-component-anatomy-and-variants",
+      "destination": "/pages/learn/lessons/lesson-component-anatomy-and-variants.html",
+      "permanent": false
+    }
+  ]
+}

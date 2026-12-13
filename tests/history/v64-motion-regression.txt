@@ -1,0 +1,110 @@
+PASS: 22 module overview links
+PASS: 15 visual concept maps
+PASS: 49 specialist topics
+PASS: Beginner path filters 7 modules
+PASS: Curriculum search filters
+PASS: Quiz evaluates correct response
+PASS: Local progress and bookmark saved
+PASS: Glossary search filters definitions
+PASS: Saved-only restores across pages
+PASS: 60 patterns listed
+PASS: Motion search
+PASS: Motion category filter
+PASS: Complexity filter
+PASS: Technology filter
+PASS: Pattern 01 renders in reduced-motion mode
+PASS: Pattern 02 renders in reduced-motion mode
+PASS: Pattern 03 renders in reduced-motion mode
+PASS: Pattern 04 renders in reduced-motion mode
+PASS: Pattern 05 renders in reduced-motion mode
+PASS: Pattern 06 renders in reduced-motion mode
+PASS: Pattern 07 renders in reduced-motion mode
+PASS: Pattern 08 renders in reduced-motion mode
+PASS: Pattern 09 renders in reduced-motion mode
+PASS: Pattern 10 renders in reduced-motion mode
+PASS: Pattern 11 renders in reduced-motion mode
+PASS: Pattern 12 renders in reduced-motion mode
+PASS: Pattern 13 renders in reduced-motion mode
+PASS: Pattern 14 renders in reduced-motion mode
+PASS: Pattern 15 renders in reduced-motion mode
+PASS: Pattern 16 renders in reduced-motion mode
+PASS: Pattern 17 renders in reduced-motion mode
+PASS: Pattern 18 renders in reduced-motion mode
+PASS: Pattern 19 renders in reduced-motion mode
+PASS: Pattern 20 renders in reduced-motion mode
+PASS: Pattern 21 renders in reduced-motion mode
+PASS: Pattern 22 renders in reduced-motion mode
+PASS: Pattern 23 renders in reduced-motion mode
+PASS: Pattern 24 renders in reduced-motion mode
+PASS: Pattern 25 renders in reduced-motion mode
+PASS: Pattern 26 renders in reduced-motion mode
+PASS: Pattern 27 renders in reduced-motion mode
+PASS: Pattern 28 renders in reduced-motion mode
+PASS: Pattern 29 renders in reduced-motion mode
+PASS: Pattern 30 renders in reduced-motion mode
+PASS: Pattern 31 renders in reduced-motion mode
+PASS: Pattern 32 renders in reduced-motion mode
+PASS: Pattern 33 renders in reduced-motion mode
+PASS: Pattern 34 renders in reduced-motion mode
+PASS: Pattern 35 renders in reduced-motion mode
+PASS: Pattern 36 renders in reduced-motion mode
+PASS: Pattern 37 renders in reduced-motion mode
+PASS: Pattern 38 renders in reduced-motion mode
+PASS: Pattern 39 renders in reduced-motion mode
+PASS: Pattern 40 renders in reduced-motion mode
+PASS: Pattern 01 renders in normal-motion mode
+PASS: Pattern 02 renders in normal-motion mode
+PASS: Pattern 03 renders in normal-motion mode
+PASS: Pattern 04 renders in normal-motion mode
+PASS: Pattern 05 renders in normal-motion mode
+PASS: Pattern 06 renders in normal-motion mode
+PASS: Pattern 07 renders in normal-motion mode
+PASS: Pattern 08 renders in normal-motion mode
+PASS: Pattern 09 renders in normal-motion mode
+PASS: Pattern 10 renders in normal-motion mode
+PASS: Pattern 11 renders in normal-motion mode
+PASS: Pattern 12 renders in normal-motion mode
+PASS: Pattern 13 renders in normal-motion mode
+PASS: Pattern 14 renders in normal-motion mode
+PASS: Pattern 15 renders in normal-motion mode
+PASS: Pattern 16 renders in normal-motion mode
+PASS: Pattern 17 renders in normal-motion mode
+PASS: Pattern 18 renders in normal-motion mode
+PASS: Pattern 19 renders in normal-motion mode
+PASS: Pattern 20 renders in normal-motion mode
+PASS: Pattern 21 renders in normal-motion mode
+PASS: Pattern 22 renders in normal-motion mode
+PASS: Pattern 23 renders in normal-motion mode
+PASS: Pattern 24 renders in normal-motion mode
+PASS: Pattern 25 renders in normal-motion mode
+PASS: Pattern 26 renders in normal-motion mode
+PASS: Pattern 27 renders in normal-motion mode
+PASS: Pattern 28 renders in normal-motion mode
+PASS: Pattern 29 renders in normal-motion mode
+PASS: Pattern 30 renders in normal-motion mode
+PASS: Pattern 31 renders in normal-motion mode
+PASS: Pattern 32 renders in normal-motion mode
+PASS: Pattern 33 renders in normal-motion mode
+PASS: Pattern 34 renders in normal-motion mode
+PASS: Pattern 35 renders in normal-motion mode
+PASS: Pattern 36 renders in normal-motion mode
+PASS: Pattern 37 renders in normal-motion mode
+PASS: Pattern 38 renders in normal-motion mode
+PASS: Pattern 39 renders in normal-motion mode
+PASS: Pattern 40 renders in normal-motion mode
+PASS: Timing controls affect exact preview source
+PASS: Comparison frame shown
+PASS: Copy code matches preview
+PASS: Stop clears animations and status
+PASS: Reset restores default timing
+PASS: Replay after reset
+PASS: Motion no outer overflow 320
+PASS: Motion no outer overflow 390
+PASS: Motion no outer overflow 768
+PASS: Motion no outer overflow 1440
+PASS: Curriculum no outer overflow 320
+PASS: Curriculum no outer overflow 390
+PASS: Curriculum no outer overflow 768
+PASS: Curriculum no outer overflow 1440
+PASS: No uncaught browser errors
+109 checks passed (isolated Chromium, storage and clipboard fixtures).

@@ -1,0 +1,158 @@
+PASS: 15 distinct lab records
+PASS: All 15 related lesson links are reciprocal
+Mode: isolated Chromium (storage fixture)
+PASS: atomic selected and step active
+PASS: atomic next step
+PASS: atomic reset
+PASS: atomic quiz
+PASS: box selected and step active
+PASS: box next step
+PASS: box reset
+PASS: box quiz
+PASS: grid selected and step active
+PASS: grid next step
+PASS: grid reset
+PASS: grid quiz
+PASS: rendering selected and step active
+PASS: rendering next step
+PASS: rendering reset
+PASS: rendering quiz
+PASS: data-flow selected and step active
+PASS: data-flow next step
+PASS: data-flow reset
+PASS: data-flow quiz
+PASS: state selected and step active
+PASS: state next step
+PASS: state reset
+PASS: state quiz
+PASS: responsive selected and step active
+PASS: responsive next step
+PASS: responsive reset
+PASS: responsive quiz
+PASS: tokens selected and step active
+PASS: tokens next step
+PASS: tokens reset
+PASS: tokens quiz
+PASS: focus selected and step active
+PASS: focus next step
+PASS: focus reset
+PASS: focus quiz
+PASS: waterfall selected and step active
+PASS: waterfall next step
+PASS: waterfall reset
+PASS: waterfall quiz
+PASS: testing selected and step active
+PASS: testing next step
+PASS: testing reset
+PASS: testing quiz
+PASS: cicd selected and step active
+PASS: cicd next step
+PASS: cicd reset
+PASS: cicd quiz
+PASS: auth selected and step active
+PASS: auth next step
+PASS: auth reset
+PASS: auth quiz
+PASS: api selected and step active
+PASS: api next step
+PASS: api reset
+PASS: api quiz
+PASS: ia selected and step active
+PASS: ia next step
+PASS: ia reset
+PASS: ia quiz
+PASS: Border box dimensions
+PASS: Real border-box width
+PASS: Content box width
+PASS: Grid uses real CSS grid
+PASS: Grid item count
+PASS: Flex uses real CSS flexbox
+PASS: Narrow layout one track
+PASS: Wide layout three tracks
+PASS: Cart derived state
+PASS: Cart cannot go below zero
+PASS: Correct state owner
+PASS: Incorrect state owner feedback
+PASS: Token role mapping
+PASS: Modal focus initial
+PASS: Escape restores focus
+PASS: Default synthetic duration
+PASS: Early discovery changes timeline
+PASS: Slow network multiplier
+PASS: Test allocation changes total
+PASS: IA path follows task
+PASS: Failed required checks stop release
+PASS: Health regression leads to rollback
+PASS: API cancelled ignores stale completion
+PASS: API retry reaches new success
+PASS: API HTTP error stays error
+PASS: Rejected sign-in does not issue session
+PASS: Expired session requires recovery
+PASS: Rendering optimized path qualified
+PASS: Progress persisted
+PASS: Progress restored
+PASS: Search filters labs
+PASS: Discipline filter
+PASS: atomic 320px no page overflow
+PASS: box 320px no page overflow
+PASS: grid 320px no page overflow
+PASS: rendering 320px no page overflow
+PASS: data-flow 320px no page overflow
+PASS: state 320px no page overflow
+PASS: responsive 320px no page overflow
+PASS: tokens 320px no page overflow
+PASS: focus 320px no page overflow
+PASS: waterfall 320px no page overflow
+PASS: testing 320px no page overflow
+PASS: cicd 320px no page overflow
+PASS: auth 320px no page overflow
+PASS: api 320px no page overflow
+PASS: ia 320px no page overflow
+PASS: atomic 390px no page overflow
+PASS: box 390px no page overflow
+PASS: grid 390px no page overflow
+PASS: rendering 390px no page overflow
+PASS: data-flow 390px no page overflow
+PASS: state 390px no page overflow
+PASS: responsive 390px no page overflow
+PASS: tokens 390px no page overflow
+PASS: focus 390px no page overflow
+PASS: waterfall 390px no page overflow
+PASS: testing 390px no page overflow
+PASS: cicd 390px no page overflow
+PASS: auth 390px no page overflow
+PASS: api 390px no page overflow
+PASS: ia 390px no page overflow
+PASS: atomic 768px no page overflow
+PASS: box 768px no page overflow
+PASS: grid 768px no page overflow
+PASS: rendering 768px no page overflow
+PASS: data-flow 768px no page overflow
+PASS: state 768px no page overflow
+PASS: responsive 768px no page overflow
+PASS: tokens 768px no page overflow
+PASS: focus 768px no page overflow
+PASS: waterfall 768px no page overflow
+PASS: testing 768px no page overflow
+PASS: cicd 768px no page overflow
+PASS: auth 768px no page overflow
+PASS: api 768px no page overflow
+PASS: ia 768px no page overflow
+PASS: atomic 1440px no page overflow
+PASS: box 1440px no page overflow
+PASS: grid 1440px no page overflow
+PASS: rendering 1440px no page overflow
+PASS: data-flow 1440px no page overflow
+PASS: state 1440px no page overflow
+PASS: responsive 1440px no page overflow
+PASS: tokens 1440px no page overflow
+PASS: focus 1440px no page overflow
+PASS: waterfall 1440px no page overflow
+PASS: testing 1440px no page overflow
+PASS: cicd 1440px no page overflow
+PASS: auth 1440px no page overflow
+PASS: api 1440px no page overflow
+PASS: ia 1440px no page overflow
+PASS: No uncaught browser errors
+PASS: No-JS core lessons readable
+156 checks passed.

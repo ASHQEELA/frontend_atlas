@@ -1,0 +1,48 @@
+PASS: Eleven brand shades
+PASS: Eight semantic roles
+PASS: Nine typography tokens
+PASS: Thirteen spacing tokens
+PASS: Seven role checks
+PASS: Preview renders
+PASS: Primary preview button works
+PASS: Secondary preview button works
+PASS: Preview theme toggle
+PASS: Dark editing mode
+PASS: Dark role edited
+PASS: Light role remains independent
+PASS: Dark role retained
+PASS: Seed generation updates accent
+PASS: Preset applied
+PASS: Scale recalculated
+PASS: Spacing recalculated
+PASS: Shape controls updated
+PASS: Invalid range rejected
+PASS: Contrast max 21:1
+PASS: Swap contrast colors
+PASS: 4.48 fails AA normal
+PASS: Role failures displayed
+PASS: Mobile canvas 320
+PASS: Tablet canvas 768
+PASS: Save design project
+PASS: Saved design restored
+PASS: CSS download contains both themes
+PASS: JSON tokens exported
+PASS: Tailwind config export
+PASS: Copy code
+PASS: Editable project import
+PASS: Unsafe token input rejected
+PASS: No outer overflow at 320
+PASS: No outer overflow at 390
+PASS: No outer overflow at 768
+PASS: No outer overflow at 1024
+PASS: No outer overflow at 1440
+PASS: Builder bridge created
+PASS: Builder theme applied
+PASS: Builder sections preserved
+PASS: Builder theme undo
+PASS: Handoff consumed
+PASS: Playground bridge full CSS
+PASS: Playground receives sample HTML and CSS
+PASS: Playground demo executes
+PASS: No uncaught browser errors
+47 checks passed. Mode: isolated Chromium with fixtures

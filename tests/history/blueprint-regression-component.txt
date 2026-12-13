@@ -1,0 +1,47 @@
+PASS: 120 unique documented patterns
+PASS: 12 categories of 10 patterns
+PASS: 120 visible catalog cards
+PASS: Category filter
+PASS: Combined search/category filter
+PASS: Empty state
+PASS: Reset filters
+PASS: Detail deep link
+PASS: Bookmark and study state
+PASS: HTML source shown
+PASS: Standalone includes CSS and JS
+PASS: Copy code (clipboard mocked)
+PASS: Standalone download payload (download mocked)
+PASS: Preview sandbox isolated from parent origin
+PASS: Live button behavior
+PASS: Preview reset
+Preview dimensions: {'w': 320, 'parent': 588, 'style': '320px', 'inner': 1440, 'computed': '320px'}
+PASS: Preview width control
+PASS: Modal opens
+PASS: Modal closes
+PASS: Invalid native form
+PASS: Valid native form
+PASS: Quantity increment
+PASS: Quantity lower bound
+PASS: Preview search behavior
+PASS: Bulk selection count
+PASS: Theme toggle
+PASS: Character counter
+PASS: Keyboard reorder alternative
+PASS: Tab keyboard navigation
+PASS: Kanban task moves to selected column
+PASS: All 120 isolated example documents render
+PASS: Bookmark persists (storage mocked)
+PASS: Study progress persists
+PASS: Catalog no overflow at 320px
+PASS: Catalog no overflow at 390px
+PASS: Catalog no overflow at 768px
+PASS: Catalog no overflow at 1024px
+PASS: Catalog no overflow at 1440px
+PASS: Detail no overflow at 320px
+PASS: Detail no overflow at 390px
+PASS: Detail no overflow at 768px
+PASS: Detail no overflow at 1024px
+PASS: Detail no overflow at 1440px
+PASS: No uncaught browser JavaScript errors
+
+44 checks passed.

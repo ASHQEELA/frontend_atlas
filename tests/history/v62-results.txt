@@ -1,0 +1,90 @@
+PASS: All 22 modules represented by 33 distinct lessons
+PASS: principles: 39 reference entries
+PASS: effects: 20 reference entries
+PASS: tips: 20 reference entries
+PASS: threats: 20 reference entries
+PASS: labs: 8 reference entries
+PASS: Lesson and assessment: Client and server responsibilities
+PASS: Lesson and assessment: Task flows and information architecture
+PASS: Lesson and assessment: Visual hierarchy and Gestalt grouping
+PASS: Lesson and assessment: Page anatomy and semantic sections
+PASS: Lesson and assessment: Component anatomy and variants
+PASS: Lesson and assessment: Asynchronous state machines
+PASS: Lesson and assessment: Primitive and semantic design tokens
+PASS: Lesson and assessment: CSS box model and intrinsic sizing
+PASS: Lesson and assessment: Flexbox versus Grid
+PASS: Lesson and assessment: Container queries and responsive components
+PASS: Lesson and assessment: Browser rendering pipeline
+PASS: Lesson and assessment: Event loop and microtasks
+PASS: Lesson and assessment: State ownership and architecture
+PASS: Lesson and assessment: Fetch, cancellation and error handling
+PASS: Lesson and assessment: Accessible validation and multi-step forms
+PASS: Lesson and assessment: Keyboard focus and accessible dialogs
+PASS: Lesson and assessment: Core Web Vitals and performance budgets
+PASS: Lesson and assessment: Trust boundaries and safe rendering
+PASS: Lesson and assessment: Semantic SEO and discoverability
+PASS: Lesson and assessment: Testing layers and debugging
+PASS: Lesson and assessment: Deployment, caching and rollback
+PASS: Lesson and assessment: Offline-first and resilient interfaces
+PASS: Lesson and assessment: Domain-specific interface design
+PASS: Lesson and assessment: Capstone: build and validate a responsive product
+PASS: Lesson and assessment: Timing, easing and reduced motion
+PASS: Lesson and assessment: UX writing and error recovery
+PASS: Lesson and assessment: Authentication and identity lifecycle
+PASS: Lesson and assessment: Internationalization and bidirectional text
+PASS: Lesson and assessment: Real-time updates and reconnects
+PASS: Lesson and assessment: Product analytics and experiments
+PASS: Lesson and assessment: Privacy and consent interfaces
+PASS: Lesson and assessment: Data-heavy tables and virtualization
+PASS: Lesson and assessment: Motion choreography and interruption
+PASS: Source copy
+PASS: Lesson bookmark restoration and filtering
+PASS: Module filtering
+PASS: Lesson keyword search
+PASS: principles.html content
+PASS: principles.html search
+PASS: design-review.html content
+PASS: design-review.html search
+PASS: security.html content
+PASS: security.html search
+PASS: Eight defensive policy scenarios
+PASS: Security scenario: The policy permits 1–52 characters; the server receives a 53-character identifier.
+PASS: Security scenario: A local test challenge has already been consumed.
+PASS: Security scenario: A synthetic query exceeds its configured complexity budget.
+PASS: Security scenario: A staging proxy and backend disagree about request parsing.
+PASS: Security scenario: A user from tenant A requests tenant B data.
+PASS: Security scenario: A design proposes predictable random secrets.
+PASS: Security scenario: A local parser has external resource resolution enabled unnecessarily.
+PASS: Security scenario: A local socket message lacks permission for its requested action.
+PASS: Advanced category filter
+PASS: Advanced effect 41, reduced=True
+PASS: Advanced effect 42, reduced=True
+PASS: Advanced effect 43, reduced=True
+PASS: Advanced effect 44, reduced=True
+PASS: Advanced effect 45, reduced=True
+PASS: Advanced effect 46, reduced=True
+PASS: Advanced effect 47, reduced=True
+PASS: Advanced effect 48, reduced=True
+PASS: Advanced effect 49, reduced=True
+PASS: Advanced effect 50, reduced=True
+PASS: Advanced effect 51, reduced=True
+PASS: Advanced effect 52, reduced=True
+PASS: Advanced effect 53, reduced=True
+PASS: Advanced effect 54, reduced=True
+PASS: Advanced effect 55, reduced=True
+PASS: Advanced effect 56, reduced=True
+PASS: Advanced effect 57, reduced=True
+PASS: Advanced effect 58, reduced=True
+PASS: Advanced effect 59, reduced=True
+PASS: Advanced effect 60, reduced=True
+PASS: Advanced effect 41, reduced=False
+PASS: Advanced effect 42, reduced=False
+PASS: Advanced effect 43, reduced=False
+PASS: Advanced effect 44, reduced=False
+PASS: Advanced effect 45, reduced=False
+PASS: Advanced effect 46, reduced=False
+PASS: Advanced effect 47, reduced=False
+PASS: Advanced effect 48, reduced=False
+PASS: Advanced effect 49, reduced=False
+PASS: Advanced effect 50, reduced=False
+PASS: Advanced effect 51, reduced=False

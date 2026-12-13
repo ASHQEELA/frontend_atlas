@@ -1,0 +1,120 @@
+breadcrumbs|Ancestor links; separator; current location|Full path or shortened path|Current page; focused ancestor|Use for a hierarchy, not linear checkout steps.
+primary-navigation|Brand; destination links; active marker|Horizontal or stacked|Current destination; focus; narrow layout|Keep top-level destinations stable and few.
+sidebar-navigation|Group heading; links; active indicator|Expanded or compact|Current page; expanded group|Use for recurring workspace destinations, not a one-screen site.
+tabs|Tablist; tab; panel; active indicator|Horizontal or vertical|Selected; focused; inactive|Use for peer panels, not mandatory sequential steps.
+pagination|Previous; page links; next|Numbered or previous/next|Current; first; last|Use when users need stable page positions.
+mobile-navigation|Trigger; disclosed links; current page|Disclosure or drawer|Closed; open; focus restored|Keep destinations available without hover.
+mega-menu|Trigger; group headings; destination links|Grouped columns or stacked lists|Closed; open; focus|Use only when ordinary navigation cannot group many destinations.
+table-of-contents|Heading links; current section|Inline or sticky|Active anchor; focus|Use for long documents, not short screens.
+stepper|Step marker; label; current step|Horizontal or vertical|Complete; current; upcoming; error|Use when steps have a meaningful order.
+skip-link|Focus-revealed link; main target|Single or multiple landmark shortcuts|Hidden visually; focused; activated|Keep it first in keyboard order.
+primary-button|Label; button surface; feedback|Text or icon plus text|Default; focus; pressed; disabled; pending|Use one dominant action per decision region.
+secondary-button|Label; boundary; focus indicator|Outline or neutral fill|Default; focus; pressed; disabled|Use for alternatives that should not compete with the primary action.
+icon-button|Icon; accessible name; hit area|With tooltip or visible label|Default; focus; pressed; disabled|Use only for recognizable actions; otherwise add text.
+link|Destination; link text; focus indicator|Inline or standalone|Unvisited; visited; focus|Use links for navigation rather than commands.
+destructive-action|Danger label; confirmation; recovery|Confirm or reversible undo|Idle; confirmation; success; failure|Match confirmation friction to actual consequence.
+toggle-button|Button; label; pressed state|Text or icon toggle|Pressed; unpressed; disabled|Keep the accessible name stable while pressed state changes.
+button-group|Related buttons; shared container|Single selection or action group|Focused; selected; disabled|Do not group unrelated actions merely to save space.
+split-action|Default action; disclosure; alternatives|Default plus menu|Closed; open; action chosen|Use when one action is clearly most frequent.
+floating-action|Button; icon/label; anchored position|Round or extended|Focus; pressed; disabled|Avoid covering content or bottom navigation.
+copy-button|Source value; copy action; status|Inline or code toolbar|Ready; copied; failure|Provide manual selection if clipboard access fails.
+text-field|Label; input; hint; error|Single-line or prefixed|Empty; focused; filled; invalid; disabled|Use a persistent label, not placeholder alone.
+email-field|Label; email input; error|Contact or sign-in field|Empty; invalid; valid|Browser syntax validation is not ownership verification.
+password-field|Label; secret input; reveal toggle|Masked or revealed|Masked; visible; invalid|Allow password managers and never log secrets.
+textarea|Label; multiline input; hint|Fixed minimum or resizable|Empty; filled; limit; invalid|Use for longer text; avoid horizontal scrolling.
+checkbox|Control; label; optional hint|Single or grouped|Unchecked; checked; mixed; disabled|Use for independent choices, not exclusive options.
+radio-group|Legend; mutually exclusive controls; labels|Stacked or inline|Unselected; selected; disabled|Use when options are few and visible.
+switch|Track; thumb; setting label|On/off|Off; on; pending; failed|Use for immediate settings, not form submission consent.
+select|Label; native control; choices|Native or custom when justified|Closed; selected; invalid|Prefer native select for ordinary lists.
+range-slider|Label; track; thumb; value|Continuous or stepped|Focus; minimum; maximum|Provide exact numeric input when precision matters.
+date-input|Label; date field; constraints|Native picker or typed date|Empty; selected; invalid|Clarify calendar and locale; validate on server.
+search-field|Label; query; clear; results|Instant or submit search|Empty; typing; no results; results|Do not remove focus when results update.
+autocomplete|Input; suggestions; active option|Native datalist or combobox|Closed; expanded; selected; no match|Use when suggestions reduce typing, not as sole valid input unless required.
+file-upload|Label; chooser; file feedback|Single or multiple files|Empty; selected; rejected; uploading|Validate size and type on the server.
+number-input|Label; numeric field; bounds|Stepper or numeric input|Empty; min; max; invalid|Do not use number inputs for identifiers or postal codes.
+color-picker|Label; picker; visible value|Native or swatch choices|Selected; focus|Provide textual color value; do not rely on color alone.
+time-input|Label; time control; hint|Native or typed|Empty; selected; invalid|Specify timezone separately where needed.
+multi-select|Option labels; selected values; clear|Checkboxes or multi-select|None; some; all; disabled|Use visible checkboxes when choices are manageable.
+input-with-prefix|Label; prefix; input; unit|Currency or unit suffix|Empty; filled; invalid|Keep unit outside editable value and in accessible name or hint.
+field-error|Field; error message; recovery hint|Inline or summary plus inline|Invalid; corrected|Do not signal invalidity only with red.
+form-validation|Fields; submit; error summary|Inline and submission validation|Idle; invalid; submitting; success|Use server validation as authority.
+card|Container; heading; content; action|Informational or actionable|Default; focus if actionable|Avoid nested conflicting click targets.
+accordion|Heading trigger; panel; indicator|Single or multiple open|Expanded; collapsed; focus|Use for optional detail, not essential hidden information.
+modal-dialog|Title; dialog; backdrop; close/action|Confirmation or short task|Closed; open; focus trapped; restored|Avoid modal interruptions for routine feedback.
+drawer|Trigger; edge panel; close|Modal or nonmodal|Closed; open; focus|Use when context is useful; clarify modal behavior.
+popover|Trigger; contextual content; dismissal|Native or managed|Closed; open; dismissed|Use for lightweight content, not lengthy workflows.
+tooltip|Trigger; brief description; tooltip|Focus/hover hint|Hidden; visible; dismissed|Never place essential interactive content in a tooltip.
+panel|Region heading; content; optional actions|Flat or bordered|Static; loading if dynamic|Use boundaries to clarify grouping, not decorate everything.
+divider|Rule; surrounding groups|Horizontal or vertical|Static|Use spacing first when separation is already clear.
+disclosure|Summary; hidden content; indicator|Native details or button|Collapsed; expanded|Use for one optional block, not a navigation menu role.
+resizable-pane|Content regions; resize handle; size controls|Horizontal or vertical|Minimum; maximum; resizing|Provide keyboard and button alternatives to drag.
+data-table|Caption; headers; rows; cells|Simple or sortable|Empty; loading; sorted; selection|Use a table for comparisons, not page layout.
+badge|Short status text; surface|Semantic or neutral|Static; changed status|Use words in addition to color.
+avatar|Image or initials; identity label|Individual or group|Image loaded; fallback|Never use an unlabeled avatar as sole identity information.
+list|List container; items; optional actions|Ordered or unordered|Empty; populated|Choose ordered lists only when sequence matters.
+timeline|Time label; event; connector|Vertical or horizontal|Past; present; upcoming|Use explicit dates and order, not color alone.
+tree-disclosure|Nested lists; branch trigger; item|Native nested disclosures|Expanded; collapsed|Use full tree roles only if implementing the full keyboard model.
+bar-chart|Category; bar; value; axis/context|Horizontal or vertical|Static; filtered|Include numeric equivalents and a sensible baseline.
+metric-card|Metric label; value; comparison|Single value or trend|Loading; available; unavailable|Do not show invented change percentages.
+code-block|Code text; language; optional copy|Inline or block|Static; copied|Preserve whitespace and provide scroll access.
+description-list|Term; description; grouping|Stacked or aligned|Static|Use for facts and definitions rather than tabular comparisons.
+alert|Message; severity; optional action|Inline or banner|Visible; dismissed|Reserve assertive announcements for urgent changes.
+toast|Message; optional dismissal; live region|Success or failure|Hidden; visible; dismissed|Avoid putting essential recovery only in a timed toast.
+progress-bar|Label; track; value|Determinate or indeterminate|Zero; partial; complete|Only show percentages for measurable progress.
+skeleton|Placeholder shapes; loading context; real content|Card or list placeholder|Loading; content; error|Match actual layout and handle failure.
+spinner|Indicator; loading label|Inline or centered|Pending; stopped|Do not spin forever; provide timeout/recovery.
+empty-state|Explanation; optional next action|First-use or filtered empty|Empty; populated|Distinguish no data from no search matches.
+error-state|Error explanation; retry; support path|Inline or full region|Failure; retrying; recovered|Preserve user input and explain recovery.
+success-state|Confirmation; summary; next action|Inline or page|Completed; next step|Only claim success after confirmation.
+status-indicator|Status dot; textual state|Inline or badge|Available; unavailable; unknown|Do not rely on dot color alone.
+inline-notification|Message; affected region; action|Information or warning|Visible; dismissed|Place feedback near the relevant task.
+hero|Heading; supporting copy; primary action; visual|Split or centered|Static; media unavailable|Prioritize the proposition over decorative imagery.
+feature-grid|Section heading; feature labels; descriptions|Two or three columns|Static; responsive|Group benefits by user goal, not arbitrary symmetry.
+responsive-grid|Grid container; items; gaps|Auto-fit or explicit tracks|Narrow; wide|Choose breakpoints based on content fit.
+media-object|Visual; text body; optional link|Inline or stacked|Image loaded; fallback|Ensure image and text relationship is clear.
+call-to-action|Action label; context; destination|Inline or full section|Focus; activated|Use a specific verb and avoid competing actions.
+testimonial|Quote; attribution; optional context|Single or collection|Static|Use authentic permissioned quotes in production.
+pricing-card|Plan; price; interval; inclusions; action|Monthly or annual|Selected; unavailable|State billing interval and total cost clearly.
+faq-section|Question; answer; disclosure|Expanded or accordion|Open; closed|Do not hide core policy information only in FAQ.
+footer|Supporting links; ownership; legal|Compact or multi-column|Static; focus|Keep key navigation and contact paths available.
+article-preview|Title; summary; metadata; link|Card or list row|Static; image fallback|Make title a meaningful destination link.
+sign-in-form|Identifier; password; submit; recovery|Password or federated|Idle; invalid; pending; authenticated|Server owns authentication; never store secrets locally.
+registration-form|Required fields; terms; submit|Single or multi-step|Invalid; pending; completed|Collect minimum necessary data and verify identity server-side.
+password-reset|Identifier; submit; neutral feedback|Email link or recovery workflow|Idle; submitted; expired|Avoid revealing whether an account exists.
+verification-code|Label; code field; resend|Single field or segmented|Empty; invalid; expired; accepted|Allow paste; server enforces expiry and one-time use.
+profile-summary|Identity; metadata; edit action|Compact or expanded|Loading; available; unavailable|Expose only necessary profile details.
+account-menu|Trigger; account links; sign-out|Disclosure or menu|Closed; open; signed out|Keep sign-out available and labeled.
+preference-settings|Setting labels; controls; saved status|Immediate or explicit save|Changed; saved; failure|Tell users when settings take effect.
+consent-choices|Purpose; optional choices; save|Granular or category-based|Unset; accepted; rejected|Make refusal as easy as acceptance.
+session-timeout-notice|Expiry warning; extend; sign out|Inline or dialog|Warning; extended; expired|Use actual server session timing, not a cosmetic timer.
+access-denied|Explanation; recovery or request access|Inline or full page|Denied; request submitted|Do not disclose protected resources or imply UI is authorization.
+product-card|Image; title; price; action|Grid or list|Available; unavailable|Show real pricing and meaningful product links.
+product-gallery|Main image; thumbnails; controls|Grid or carousel|Selected; loading; failed|Provide keyboard navigation and meaningful image alternatives.
+quantity-stepper|Minus; value; plus; bounds|Stepper or input|Minimum; maximum; changed|Server must enforce stock and quantity limits.
+shopping-cart|Line items; quantity; totals; checkout|List or drawer|Empty; populated; update failed|Revalidate totals and availability server-side.
+order-summary|Line items; subtotal; charges; total|Compact or detailed|Estimated; confirmed|Do not hide fees or imply estimated totals are final.
+coupon-field|Label; code; apply; feedback|Inline or disclosure|Empty; pending; accepted; rejected|Server validates eligibility and expiry.
+address-form|Address fields; labels; region; submit|Localized or manual entry|Incomplete; valid; rejected|Avoid forcing a single country's address format.
+delivery-options|Methods; prices; dates; selection|Radio list or cards|Selected; unavailable|Display delivery estimates as estimates.
+rating-display|Score; scale; review count|Text or stars plus text|No reviews; rated|Never fabricate reviews or hide sample size.
+order-tracking|Stages; current status; timestamps|Timeline or stepper|Pending; in transit; delivered; exception|Use verified order data and explain delays.
+dashboard-summary|Metric labels; values; period|Grid or prioritized summary|Loading; data; stale; empty|Display context and avoid decorative metrics.
+kanban-board|Columns; cards; movement controls|Drag or select stage|Queued; in progress; done|Provide non-drag alternatives and handle failed saves.
+activity-feed|Actor; event; time|Chronological or grouped|Empty; new events; stale|Distinguish event time from display time.
+notification-center|Trigger; notification list; actions|Panel or page|Unread; read; empty|Do not mark all read merely by opening unless expected.
+chat-message|Sender; message; time; delivery status|Incoming or outgoing|Sending; delivered; failed|Expose failure and retry without duplicating messages.
+message-composer|Input; send; optional attachments|Single or multiline|Empty; sending; failed|Retain drafts and prevent accidental duplicate sends.
+calendar-agenda|Date group; event; time|List or day view|Empty; events; conflict|Show timezone and all-day semantics.
+filter-panel|Filter controls; active values; reset|Sidebar or disclosure|Default; active; no results|Keep filter state visible and reset predictable.
+file-list|Filename; type; size; action|List or table|Empty; loading; available|Authorize downloads on the server.
+bulk-selection|Row checkboxes; selection count; action|Visible page or explicit all results|None; partial; all|Make selection scope and destructive consequences explicit.
+image-figure|Image; alternative text; caption|Inline or full width|Loaded; unavailable|Caption and alt text have different roles.
+carousel-alternative|Selection controls; visible panel|Manual tabs or list|Current; previous; next|Avoid forced autoplay and hidden focus.
+video-transcript|Media; transcript; optional captions|Inline or linked|Available; unavailable|Transcript does not replace synchronized captions when required.
+audio-transcript|Audio; transcript; controls|Inline or download|Playing; paused; ended|Provide equivalent spoken content and meaningful sounds.
+drag-and-drop-alternative|Items; reorder controls; feedback|Drag plus move buttons|Selected; moved; boundary|Ensure keyboard users can achieve the same order.
+theme-switch|Theme label; toggle; preference|Light/dark or system|Light; dark; system|Check contrast in each theme independently.
+keyboard-shortcut-hint|Visible action; shortcut text|Inline or menu|Static; focused action|Shortcuts supplement, not replace, controls.
+tag-editor|Tag list; remove controls; input|Free text or predefined|Empty; adding; duplicate; removed|Announce changes and support keyboard deletion deliberately.
+character-counter|Text field; count; limit hint|Remaining or used|Empty; near limit; at limit|Avoid announcing every keystroke unnecessarily.
+print-action|Print button; printable region|Browser print or export|Ready; print dialog|Provide a usable print stylesheet; do not claim printing completed.

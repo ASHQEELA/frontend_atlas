@@ -1,0 +1,3 @@
+176/176 previous files retained by path
+1702 local HTML references resolved
+24 JavaScript syntax checks passed

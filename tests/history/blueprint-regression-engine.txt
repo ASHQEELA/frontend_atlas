@@ -1,0 +1,19 @@
+PASS: Black/white contrast 21:1
+PASS: Identical contrast 1:1
+PASS: Known threshold near 4.5
+PASS: Contrast symmetric
+PASS: All four presets valid
+PASS: Palette 11 shades and seed
+PASS: Black or white label achieves AA
+PASS: Type scale has nine steps and base
+PASS: Spacing has 13 tokens
+PASS: Both modes have eight roles
+PASS: Audit contains seven checks per mode
+PASS: Generated roles match palette
+PASS: Invalid CSS input and ranges rejected
+PASS: Clean strips unknown keys
+PASS: CSS includes both themes and system preference
+PASS: JSON exports both theme roles
+PASS: Tailwind references tokens and parses
+PASS: Builder mapping six safe fields
+18 checks passed.

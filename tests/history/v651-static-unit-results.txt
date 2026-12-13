@@ -1,0 +1,60 @@
+test_alias_config (__main__.Layout.test_alias_config) ... ok
+test_all_original_files_retained (__main__.Layout.test_all_original_files_retained) ... ok
+test_internal_paths (__main__.Layout.test_internal_paths) ... Resolved 2823 relative file references
+ok
+test_page_count_and_root (__main__.Layout.test_page_count_and_root) ... ok
+test_script_syntax (__main__.Layout.test_script_syntax) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.308s
+
+OK
+PASS: Bezier endpoints
+PASS: Linear curve inversion
+PASS: Ease-out progress ahead of linear
+PASS: Overshoot allowed
+PASS: Timeline stagger positions
+PASS: Progress clamped before and after
+PASS: Underdamped spring overshoots
+PASS: Overdamped spring does not overshoot
+PASS: Default spring settles
+PASS: Invalid mass rejected
+PASS: Frame stats
+PASS: No fake measurement
+PASS: Old storage keys and shape retained
+PASS: Corrupt and invalid stored values fall back
+PASS: Storage failures are nonfatal
+PASS: Search matches words independently
+16 checks passed.
+PASS: Black/white contrast 21:1
+PASS: Identical contrast 1:1
+PASS: Known threshold near 4.5
+PASS: Contrast symmetric
+PASS: All four presets valid
+PASS: Palette 11 shades and seed
+PASS: Black or white label achieves AA
+PASS: Type scale has nine steps and base
+PASS: Spacing has 13 tokens
+PASS: Both modes have eight roles
+PASS: Audit contains seven checks per mode
+PASS: Generated roles match palette
+PASS: Invalid CSS input and ranges rejected
+PASS: Clean strips unknown keys
+PASS: CSS includes both themes and system preference
+PASS: JSON exports both theme roles
+PASS: Tailwind references tokens and parses
+PASS: Builder mapping six safe fields
+18 checks passed.
+test_challenge (__main__.DefensivePolicyTests.test_challenge) ... ok
+test_identifier (__main__.DefensivePolicyTests.test_identifier) ... ok
+test_parser (__main__.DefensivePolicyTests.test_parser) ... ok
+test_proxy (__main__.DefensivePolicyTests.test_proxy) ... ok
+test_query (__main__.DefensivePolicyTests.test_query) ... ok
+test_socket (__main__.DefensivePolicyTests.test_socket) ... ok
+test_tenant (__main__.DefensivePolicyTests.test_tenant) ... ok
+test_token (__main__.DefensivePolicyTests.test_token) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

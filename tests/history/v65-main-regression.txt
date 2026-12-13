@@ -1,0 +1,36 @@
+PASS: 25 guides and 24 checklist items
+PASS: Category filter
+PASS: Empty search state
+PASS: Reset filters
+PASS: Saved-only filter
+PASS: Saved guide restores (storage mocked)
+PASS: Guide dialog
+PASS: Copy snippet (clipboard mocked)
+PASS: Dialog closes on Escape
+PASS: Global search matches guide
+PASS: Global search opens guide
+PASS: Architecture global search link
+PASS: Component disclosure
+PASS: Playground feedback
+PASS: Invalid form feedback
+PASS: Simulated async error
+PASS: Successful retry
+PASS: Responsive sandbox
+PASS: Contrast calculator
+PASS: Quiz scoring
+PASS: Quiz retry and best score
+PASS: Checklist progress
+PASS: Checklist restores (storage mocked)
+PASS: Markdown report content (download mocked)
+PASS: Checklist reset
+PASS: No page overflow at 320px (delta 0)
+PASS: No page overflow at 390px (delta 0)
+PASS: No page overflow at 768px (delta 0)
+PASS: No page overflow at 1024px (delta 0)
+PASS: No page overflow at 1440px (delta 0)
+PASS: Mobile menu opens
+PASS: Mobile menu Escape / inert
+PASS: Phase 3 component search deep link
+PASS: No browser JavaScript errors
+
+34 checks passed.

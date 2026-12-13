@@ -1,0 +1,29 @@
+PASS: All 22 modules represented by 33 distinct lessons
+PASS: principles: 39 reference entries
+PASS: effects: 20 reference entries
+PASS: tips: 20 reference entries
+PASS: threats: 20 reference entries
+PASS: labs: 8 reference entries
+PASS: lessons.html no outer overflow 320
+PASS: lessons.html no outer overflow 768
+PASS: lessons.html no outer overflow 1440
+PASS: principles.html no outer overflow 320
+PASS: principles.html no outer overflow 768
+PASS: principles.html no outer overflow 1440
+PASS: design-review.html no outer overflow 320
+PASS: design-review.html no outer overflow 768
+PASS: design-review.html no outer overflow 1440
+PASS: security.html no outer overflow 320
+PASS: security.html no outer overflow 768
+PASS: security.html no outer overflow 1440
+PASS: security-labs.html no outer overflow 320
+PASS: security-labs.html no outer overflow 768
+PASS: security-labs.html no outer overflow 1440
+PASS: lesson-css-box-model-and-intrinsic-sizing.html no outer overflow 320
+PASS: lesson-css-box-model-and-intrinsic-sizing.html no outer overflow 768
+PASS: lesson-css-box-model-and-intrinsic-sizing.html no outer overflow 1440
+PASS: motion.html no outer overflow 320
+PASS: motion.html no outer overflow 768
+PASS: motion.html no outer overflow 1440
+PASS: No uncaught JavaScript errors
+28 checks passed (isolated Chromium, storage/clipboard fixtures).

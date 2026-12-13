@@ -1,0 +1,673 @@
+{
+  "principles": [
+    {
+      "id": "principle-1-01",
+      "title": "Rolling numbers",
+      "note": "Animate numeric changes when the changing value is meaningful; preserve legibility and avoid distracting counters.",
+      "group": "Reference list 1",
+      "motion": 35
+    },
+    {
+      "id": "principle-1-02",
+      "title": "Staggering",
+      "note": "Sequence related elements with small delays to establish hierarchy; avoid making users wait for essential content.",
+      "group": "Reference list 1",
+      "motion": 28
+    },
+    {
+      "id": "principle-1-03",
+      "title": "Exaggeration",
+      "note": "Use controlled emphasis to make an important state change noticeable without undermining trust.",
+      "group": "Reference list 1",
+      "motion": 2
+    },
+    {
+      "id": "principle-1-04",
+      "title": "Shared element transitions",
+      "note": "Preserve the visual identity of an element as it moves between views.",
+      "group": "Reference list 1",
+      "motion": 22
+    },
+    {
+      "id": "principle-1-05",
+      "title": "Origin awareness",
+      "note": "Make overlays and transitions appear connected to the control or location that initiated them.",
+      "group": "Reference list 1",
+      "motion": 33
+    },
+    {
+      "id": "principle-1-06",
+      "title": "Morph",
+      "note": "Transform one shape or component into another to communicate continuity between states.",
+      "group": "Reference list 1",
+      "motion": 16
+    },
+    {
+      "id": "principle-1-07",
+      "title": "Scroll snap",
+      "note": "Create deliberate scroll stopping points for suitable galleries or step-based experiences; do not trap ordinary page scrolling.",
+      "group": "Reference list 1",
+      "motion": null
+    },
+    {
+      "id": "principle-1-08",
+      "title": "Squash and stretch",
+      "note": "Use subtle deformation to convey weight, elasticity or impact while preserving recognizability.",
+      "group": "Reference list 1",
+      "motion": 2
+    },
+    {
+      "id": "principle-1-09",
+      "title": "Rubber banding",
+      "note": "Use bounded elastic feedback at interaction limits, especially in touch interfaces; avoid excessive movement.",
+      "group": "Reference list 1",
+      "motion": 29
+    },
+    {
+      "id": "principle-1-10",
+      "title": "Labor illusion",
+      "note": "Use progress feedback to make real processing understandable; never fabricate work or progress.",
+      "group": "Reference list 1",
+      "motion": null
+    },
+    {
+      "id": "principle-1-11",
+      "title": "Doherty threshold",
+      "note": "Reduce perceived waiting through fast feedback and clear progress; the commonly cited threshold is a heuristic, not a guarantee.",
+      "group": "Reference list 1",
+      "motion": 12
+    },
+    {
+      "id": "principle-1-12",
+      "title": "Anticipation",
+      "note": "Prepare users for a meaningful upcoming movement or state change.",
+      "group": "Reference list 1",
+      "motion": 29
+    },
+    {
+      "id": "principle-1-13",
+      "title": "Skeleton screens",
+      "note": "Show a layout placeholder while content loads; match the eventual structure and avoid misleading placeholders.",
+      "group": "Reference list 1",
+      "motion": 12
+    },
+    {
+      "id": "principle-1-14",
+      "title": "Fitts's law",
+      "note": "Make frequent and important targets easy to reach, with adequate size and spacing.",
+      "group": "Reference list 1",
+      "motion": null
+    },
+    {
+      "id": "principle-1-15",
+      "title": "Von Restorff effect",
+      "note": "Distinctive elements attract attention; reserve visual uniqueness for genuinely important actions or information.",
+      "group": "Reference list 1",
+      "motion": null
+    },
+    {
+      "id": "principle-1-16",
+      "title": "Change blindness",
+      "note": "Make important changes perceptible through stable context, clear feedback and careful visual continuity.",
+      "group": "Reference list 1",
+      "motion": null
+    },
+    {
+      "id": "principle-1-17",
+      "title": "Interruptible motion",
+      "note": "Allow users to interrupt, reverse or continue interactions without waiting for decorative animation to finish.",
+      "group": "Reference list 1",
+      "motion": 30
+    },
+    {
+      "id": "principle-1-18",
+      "title": "Peak-end rule",
+      "note": "Pay attention to the most intense and final moments of an experience, especially task completion and error recovery.",
+      "group": "Reference list 1",
+      "motion": null
+    },
+    {
+      "id": "principle-1-19",
+      "title": "Fling",
+      "note": "Use gesture velocity and direction to support natural momentum-based scrolling or dismissal, with predictable bounds.",
+      "group": "Reference list 1",
+      "motion": 30
+    },
+    {
+      "id": "principle-2-01",
+      "title": "Squash & stretch",
+      "note": "Communicate flexibility, impact and weight through controlled deformation.",
+      "group": "Reference list 2",
+      "motion": 2
+    },
+    {
+      "id": "principle-2-02",
+      "title": "Anticipation wind-up",
+      "note": "Signal an upcoming action before its main movement.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-03",
+      "title": "Staging the focus",
+      "note": "Use composition, contrast and motion to make the intended focal point clear.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-04",
+      "title": "Pose to pose",
+      "note": "Plan key states first, then interpolate motion between them.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-05",
+      "title": "Follow through",
+      "note": "Let secondary parts settle naturally after the main movement.",
+      "group": "Reference list 2",
+      "motion": 29
+    },
+    {
+      "id": "principle-2-06",
+      "title": "Slow in & slow out",
+      "note": "Use acceleration and deceleration for natural-feeling movement.",
+      "group": "Reference list 2",
+      "motion": 29
+    },
+    {
+      "id": "principle-2-07",
+      "title": "Moving in arcs",
+      "note": "Use curved trajectories where they communicate natural movement better than rigid linear paths.",
+      "group": "Reference list 2",
+      "motion": 30
+    },
+    {
+      "id": "principle-2-08",
+      "title": "Secondary action",
+      "note": "Add supporting motion that reinforces, rather than competes with, the primary action.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-09",
+      "title": "Snappy timing",
+      "note": "Use concise timing for routine feedback; match duration to distance and importance.",
+      "group": "Reference list 2",
+      "motion": 3
+    },
+    {
+      "id": "principle-2-10",
+      "title": "Exaggerated feedback",
+      "note": "Make important state changes noticeable without creating false urgency.",
+      "group": "Reference list 2",
+      "motion": 4
+    },
+    {
+      "id": "principle-2-11",
+      "title": "Solid drawing in 3D",
+      "note": "Maintain coherent volume, perspective, lighting and spatial relationships in dimensional visuals.",
+      "group": "Reference list 2",
+      "motion": 37
+    },
+    {
+      "id": "principle-2-12",
+      "title": "Overall appeal",
+      "note": "Create coherent, purposeful visual treatment; appeal does not mean decoration for its own sake.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-13",
+      "title": "Fitts's law",
+      "note": "Reduce the time and effort required to acquire important targets.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-14",
+      "title": "Bigger hit areas",
+      "note": "Make interactive targets comfortably usable, including on touch screens.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-15",
+      "title": "Hick's law",
+      "note": "Reduce unnecessary choices and group options to support faster decisions.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-16",
+      "title": "Miller's law",
+      "note": "Manage cognitive load; do not interpret the often-quoted seven-item figure as a strict universal limit.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-17",
+      "title": "Doherty threshold",
+      "note": "Provide immediate acknowledgement and useful progress feedback during waits.",
+      "group": "Reference list 2",
+      "motion": 12
+    },
+    {
+      "id": "principle-2-18",
+      "title": "Postel's law",
+      "note": "Be careful with liberal input acceptance: validate securely and return consistent, predictable outputs.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-19",
+      "title": "Jakob's law",
+      "note": "Use familiar conventions when they help users transfer knowledge from other products.",
+      "group": "Reference list 2",
+      "motion": null
+    },
+    {
+      "id": "principle-2-20",
+      "title": "Frequency of use",
+      "note": "Avoid replaying decorative motion on every repeated action; reserve stronger animation for meaningful moments.",
+      "group": "Reference list 2",
+      "motion": 40
+    }
+  ],
+  "effects": [
+    {
+      "id": 41,
+      "title": "Exploded view",
+      "note": "Separate parts of a product or object spatially to explain construction or reveal internal relationships.",
+      "context": "Product storytelling, technical explainers."
+    },
+    {
+      "id": 42,
+      "title": "Before/after hero",
+      "note": "Let visitors compare two visual states through a divider, slider or synchronized reveal.",
+      "context": "Case studies, restoration, design comparisons."
+    },
+    {
+      "id": 43,
+      "title": "Liquid distortion",
+      "note": "Distort an image or surface with a fluid displacement effect.",
+      "context": "Art direction, experimental hero sections."
+    },
+    {
+      "id": 44,
+      "title": "Venom button",
+      "note": "A sticky, elastic or fluid button treatment that reacts to pointer movement.",
+      "context": "A single high-emphasis creative CTA; use sparingly."
+    },
+    {
+      "id": 45,
+      "title": "Spiral gallery",
+      "note": "Arrange images along a spiral or curved spatial path.",
+      "context": "Editorial portfolios and immersive galleries."
+    },
+    {
+      "id": 46,
+      "title": "Particle portrait",
+      "note": "Reconstruct a portrait or image from particles or points.",
+      "context": "Creative portfolios and generative-art showcases."
+    },
+    {
+      "id": 47,
+      "title": "Image accordion",
+      "note": "Reveal image panels or crops as users select or hover over sections.",
+      "context": "Case studies, visual navigation."
+    },
+    {
+      "id": 48,
+      "title": "ASCII animation",
+      "note": "Render imagery or motion using text characters.",
+      "context": "Developer-focused art direction and playful visual experiments."
+    },
+    {
+      "id": 49,
+      "title": "3D parallax",
+      "note": "Move layered 3D-like elements at different rates based on pointer or scroll position.",
+      "context": "Product storytelling; provide reduced-motion fallback."
+    },
+    {
+      "id": 50,
+      "title": "Dither explosion",
+      "note": "Break an image into a dithered or pixel-like particle transition.",
+      "context": "Experimental transitions and generative visuals."
+    },
+    {
+      "id": 51,
+      "title": "Liquid cursor reveal",
+      "note": "Use pointer movement to reveal or distort a masked visual region.",
+      "context": "Creative portfolios; never obscure core navigation."
+    },
+    {
+      "id": 52,
+      "title": "3D page flythrough",
+      "note": "Move through a spatial sequence of page sections or scenes.",
+      "context": "Immersive campaign or portfolio experiences."
+    },
+    {
+      "id": 53,
+      "title": "Object click momentum",
+      "note": "Give clicked objects a controlled momentum response.",
+      "context": "Interactive product demos and playful interfaces."
+    },
+    {
+      "id": 54,
+      "title": "Particle disintegration",
+      "note": "Dissolve an element into particles during a state transition.",
+      "context": "Optional scene changes or creative storytelling."
+    },
+    {
+      "id": 55,
+      "title": "Genie scroll",
+      "note": "Use a curved or genie-like transformation to connect a visual element to another location or state.",
+      "context": "Experimental navigation or media transitions."
+    },
+    {
+      "id": 56,
+      "title": "3D product flip",
+      "note": "Rotate a product to reveal another side or view.",
+      "context": "Product detail pages; retain ordinary image controls."
+    },
+    {
+      "id": 57,
+      "title": "Hyperspace tunnel",
+      "note": "Create a tunnel-like forward motion effect.",
+      "context": "Short, optional transition in an immersive experience."
+    },
+    {
+      "id": 58,
+      "title": "Clip-path reveal",
+      "note": "Reveal content through animated CSS clip-path geometry.",
+      "context": "Hero imagery, section transitions and editorial layouts."
+    },
+    {
+      "id": 59,
+      "title": "Cylinder carousel",
+      "note": "Arrange items around a cylindrical axis and rotate between them.",
+      "context": "Small, curated visual collections; ensure keyboard navigation."
+    },
+    {
+      "id": 60,
+      "title": "Agentic build",
+      "note": "Show an interface or artifact being assembled through a visible sequence of steps.",
+      "context": "Product demos and explainable AI workflows; reflect real progress."
+    }
+  ],
+  "tips": [
+    {
+      "id": "tip-01",
+      "title": "Left-align long text",
+      "note": "Left alignment generally supports scanning in left-to-right languages. Choose alignment based on language, content type and layout."
+    },
+    {
+      "id": "tip-02",
+      "title": "Text fills half the button",
+      "note": "Keep button labels concise and visually balanced; avoid letting text dominate the control or wrap unexpectedly."
+    },
+    {
+      "id": "tip-03",
+      "title": "Keep body text regular",
+      "note": "Use readable body weights; reserve heavier weights for hierarchy and emphasis."
+    },
+    {
+      "id": "tip-04",
+      "title": "Tint your grays blue",
+      "note": "A subtle cool or warm undertone can make neutral palettes feel coherent; maintain contrast and test the actual display."
+    },
+    {
+      "id": "tip-05",
+      "title": "Keep Delete far from Save",
+      "note": "Separate destructive actions spatially and visually from routine confirmation actions; add confirmation when risk warrants it."
+    },
+    {
+      "id": "tip-06",
+      "title": "Tight headline line height",
+      "note": "Use a tighter line-height for large headings when it improves grouping, while preserving legibility across wraps."
+    },
+    {
+      "id": "tip-07",
+      "title": "Layer your shadows",
+      "note": "Use restrained shadow levels to express elevation consistently rather than applying arbitrary shadows everywhere."
+    },
+    {
+      "id": "tip-08",
+      "title": "Use sentence case",
+      "note": "Prefer sentence case for approachable labels and consistency unless brand or language conventions require otherwise."
+    },
+    {
+      "id": "tip-09",
+      "title": "Tint text on color",
+      "note": "Use a related foreground tone only when contrast remains strong; verify accessible contrast."
+    },
+    {
+      "id": "tip-10",
+      "title": "Align on the baseline",
+      "note": "Align text and icons using optical and typographic baselines, not just bounding-box centers."
+    },
+    {
+      "id": "tip-11",
+      "title": "Labels, not placeholders",
+      "note": "Use persistent labels for form fields; placeholders should provide examples or supplementary hints."
+    },
+    {
+      "id": "tip-12",
+      "title": "One hue per color",
+      "note": "Keep a consistent hue family for each semantic color role and use shades for states and contrast."
+    },
+    {
+      "id": "tip-13",
+      "title": "More padding on the sides",
+      "note": "Give controls and content enough horizontal breathing room, especially on touch devices."
+    },
+    {
+      "id": "tip-14",
+      "title": "Say what buttons do",
+      "note": "Use specific action labels such as Save changes, Send invite or Download report."
+    },
+    {
+      "id": "tip-15",
+      "title": "More space above headings",
+      "note": "Use spacing to distinguish sections and clarify hierarchy; establish a consistent spacing scale."
+    },
+    {
+      "id": "tip-16",
+      "title": "Mute colors in dark mode",
+      "note": "Rebalance surfaces and saturation for dark themes rather than simply inverting a light palette."
+    },
+    {
+      "id": "tip-17",
+      "title": "Right-align numbers",
+      "note": "Right-align comparable numeric values in tables and financial or metric columns for easier scanning."
+    },
+    {
+      "id": "tip-18",
+      "title": "Gap = small text's height",
+      "note": "Use typography-aware spacing as a starting heuristic, then validate rhythm and density across breakpoints."
+    },
+    {
+      "id": "tip-19",
+      "title": "Add a CTA to empty states",
+      "note": "Explain why the state is empty and provide a relevant next action when one exists."
+    },
+    {
+      "id": "tip-20",
+      "title": "Bigger landing page CTAs",
+      "note": "Make the primary landing-page action easy to find and operate without overwhelming the page."
+    }
+  ],
+  "threats": [
+    {
+      "id": "threat-01",
+      "title": "HTTP/2 Rapid Reset",
+      "risk": "HTTP/2 stream lifecycle and resource-exhaustion risk.",
+      "note": "Keep edge proxies and servers patched; enforce stream/request limits, connection controls and rate limits; monitor abnormal reset patterns."
+    },
+    {
+      "id": "threat-02",
+      "title": "52-character username",
+      "risk": "Boundary and input-validation failures involving unexpectedly long identifiers.",
+      "note": "Define documented length limits, validate on both client and server, normalize consistently and test boundary cases."
+    },
+    {
+      "id": "threat-03",
+      "title": "SAML bypass",
+      "risk": "Federated identity trust and assertion-validation failures.",
+      "note": "Use maintained SAML libraries; validate signatures, issuer, audience, recipient, timestamps and request correlation; reject ambiguous assertions."
+    },
+    {
+      "id": "threat-04",
+      "title": "noAuth email spoof",
+      "risk": "Email identity or authorization assumptions that trust unverified sender data.",
+      "note": "Require authenticated sessions and server-side authorization; verify email ownership and do not use client-supplied sender fields as identity proof."
+    },
+    {
+      "id": "threat-05",
+      "title": "GraphQL aliases",
+      "risk": "Query amplification and expensive resolver execution through batched or aliased operations.",
+      "note": "Set depth, complexity and rate limits; bound pagination; authorize every resolver and monitor expensive query patterns."
+    },
+    {
+      "id": "threat-06",
+      "title": "2FA code replay",
+      "risk": "Re-use of one-time authentication codes or challenges.",
+      "note": "Enforce one-time consumption, short validity windows, attempt limits, replay protection and secure session binding."
+    },
+    {
+      "id": "threat-07",
+      "title": "ReDoS regex",
+      "risk": "Regular-expression denial of service from pathological input.",
+      "note": "Avoid catastrophic-backtracking patterns; cap input length; use safe regex strategies and time/resource limits."
+    },
+    {
+      "id": "threat-08",
+      "title": "JWT algorithm confusion",
+      "risk": "Token verification mistakes involving algorithm or key handling.",
+      "note": "Pin accepted algorithms server-side, validate issuer/audience/expiry, use correct key types and reject unsigned or unexpected tokens."
+    },
+    {
+      "id": "threat-09",
+      "title": "Request smuggling",
+      "risk": "Disagreement between HTTP intermediaries about message boundaries.",
+      "note": "Patch and standardize proxy/backend parsing, reject ambiguous framing, normalize requests and test the full proxy chain."
+    },
+    {
+      "id": "threat-10",
+      "title": "Cache poisoning",
+      "risk": "Untrusted request data influencing shared cached responses.",
+      "note": "Define cache keys carefully, avoid caching personalized responses publicly, normalize headers and validate cache behavior at the edge."
+    },
+    {
+      "id": "threat-11",
+      "title": "Spoofed IP header",
+      "risk": "Trusting client-controlled forwarding headers for identity or access decisions.",
+      "note": "Trust forwarding headers only from known proxies; configure trusted proxy hops and never use raw client headers as authentication."
+    },
+    {
+      "id": "threat-12",
+      "title": "Views bypass RLS",
+      "risk": "Database views or privileged execution paths unintentionally bypassing row-level security.",
+      "note": "Review view security modes and ownership; test RLS through every query path; use least-privilege roles and explicit policies."
+    },
+    {
+      "id": "threat-13",
+      "title": "Math.random tokens",
+      "risk": "Predictable random values used for secrets or security tokens.",
+      "note": "Generate security-sensitive tokens with cryptographically secure randomness; enforce adequate entropy, expiry and single-use semantics."
+    },
+    {
+      "id": "threat-14",
+      "title": "Timing attack",
+      "risk": "Observable timing differences revealing secret-dependent information.",
+      "note": "Use constant-time comparison for secrets where applicable, avoid secret-dependent branches and reduce externally observable error differences."
+    },
+    {
+      "id": "threat-15",
+      "title": "Padding oracle",
+      "risk": "Decryption error behavior leaking information about protected ciphertext.",
+      "note": "Use authenticated encryption, modern libraries and uniform error handling; avoid custom cryptographic protocol design."
+    },
+    {
+      "id": "threat-16",
+      "title": "Prototype pollution",
+      "risk": "Untrusted object keys altering JavaScript object prototypes or inherited behavior.",
+      "note": "Use safe object construction, validate keys, avoid unsafe deep merges and keep dependencies patched."
+    },
+    {
+      "id": "threat-17",
+      "title": "Template injection",
+      "risk": "Untrusted content interpreted as executable template syntax.",
+      "note": "Use context-aware escaping, safe template APIs and strict separation of data from templates; avoid evaluating user-controlled templates."
+    },
+    {
+      "id": "threat-18",
+      "title": "XXE file read",
+      "risk": "XML parser configuration allowing external entity resolution.",
+      "note": "Disable external entities and DTDs where unnecessary; use hardened parser settings and restrict filesystem/network access."
+    },
+    {
+      "id": "threat-19",
+      "title": "WebSocket hijack",
+      "risk": "WebSocket connections accepted without appropriate origin, session or authorization checks.",
+      "note": "Validate Origin, authenticate handshakes, authorize each message/action, use secure transport and enforce connection limits."
+    },
+    {
+      "id": "threat-20",
+      "title": "Unicode confusables",
+      "risk": "Look-alike Unicode characters creating identity, domain or display ambiguity.",
+      "note": "Normalize identifiers consistently, detect confusables for sensitive names, display canonical identity and avoid unsafe assumptions about visual equality."
+    }
+  ],
+  "labs": [
+    {
+      "id": "lab-01",
+      "title": "Input validation lab",
+      "objective": "Test length, encoding, normalization and boundary rules using synthetic data.",
+      "evidence": "Unit tests for valid, invalid and boundary inputs."
+    },
+    {
+      "id": "lab-02",
+      "title": "Authentication lab",
+      "objective": "Review session lifecycle, MFA challenge expiry and one-time use in a local demo.",
+      "evidence": "Tests proving expired and reused challenges are rejected."
+    },
+    {
+      "id": "lab-03",
+      "title": "API resource control lab",
+      "objective": "Set query complexity, pagination and rate limits in a local API.",
+      "evidence": "Load-test report showing bounded resource use."
+    },
+    {
+      "id": "lab-04",
+      "title": "Proxy configuration lab",
+      "objective": "Inspect a local reverse-proxy and application pair for consistent request parsing.",
+      "evidence": "Configuration review and regression tests."
+    },
+    {
+      "id": "lab-05",
+      "title": "Database authorization lab",
+      "objective": "Verify row-level access through tables, views and application roles.",
+      "evidence": "Automated tests showing cross-tenant access is denied."
+    },
+    {
+      "id": "lab-06",
+      "title": "Token security lab",
+      "objective": "Replace weak demo token generation with a cryptographic random source.",
+      "evidence": "Code review and tests for expiry and one-time use."
+    },
+    {
+      "id": "lab-07",
+      "title": "Parser hardening lab",
+      "objective": "Configure XML and template processing safely with untrusted sample input.",
+      "evidence": "Tests showing external entity resolution and unsafe evaluation are disabled."
+    },
+    {
+      "id": "lab-08",
+      "title": "WebSocket authorization lab",
+      "objective": "Authenticate the connection and authorize each message in a local demo.",
+      "evidence": "Tests for invalid origin, missing session and unauthorized actions."
+    }
+  ]
+}

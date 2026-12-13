@@ -1,0 +1,35 @@
+PASS: Eight learning labs
+PASS: Default tracks correct
+PASS: Zero stagger
+PASS: Scrub timeline
+PASS: Final state
+PASS: Reset playhead
+PASS: Pause holds position
+PASS: Bezier plot updated
+PASS: Custom curve exported
+PASS: Clipboard copies exact source
+PASS: GSAP reference and dependency warning
+PASS: Curve reset
+PASS: Overdamped label
+PASS: Underdamped label
+PASS: Spring graph generated
+PASS: Scroll end progress
+PASS: Scroll start progress
+PASS: Scroll midpoint
+PASS: Reduced motion removes scroll transformation
+PASS: Reduced timeline goes directly to end
+PASS: Reduced particle static alternative
+PASS: Particle stop
+PASS: SVG half-turn
+PASS: Vector reset
+PASS: Actual sample recorded
+Measured browser sample: 121 intervals · mean 16.67 ms · max 16.80 ms · callback rate 60.0/s · 0 intervals above 20 ms
+PASS: Completion stored
+PASS: Completion restored
+PASS: No page overflow at 320px
+PASS: No page overflow at 390px
+PASS: No page overflow at 768px
+PASS: No page overflow at 1440px
+PASS: No uncaught studio errors
+PASS: No-JS lessons remain visible
+33 checks passed.
