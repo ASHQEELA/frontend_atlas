@@ -1,0 +1,280 @@
+/* Frontend Atlas redesign layer. Style: Light Academia. Loads after every legacy stylesheet.
+   Tokens live in design-system/tokens.css. Edit tokens first, then this file. */
+
+/* 1. Map legacy variables to the new tokens so older rules follow the theme. */
+:root{
+  --ink:var(--text);--muted:var(--text-muted);--paper:var(--bg);--white:var(--surface);--line:var(--border);
+  --soft:var(--surface-subtle);--green:var(--primary);--accent:var(--accent-fill);
+  --mono:var(--font-mono);--sans:var(--font-sans);--display:var(--font-serif);
+}
+
+/* 2. Base */
+html{scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body,.component-page,.learning-page{
+  background:var(--bg);color:var(--text);
+  font-family:var(--font-sans);font-size:var(--text-body);line-height:var(--leading-body);
+  --display:var(--font-serif);--mono:var(--font-mono);
+}
+h1,h2,h3,.brand,.hero h1,.section-heading h2,.checklist-intro h2,.closing h2,.library-card h3{
+  font-family:var(--font-serif);font-optical-sizing:auto;letter-spacing:-.01em;text-wrap:balance;
+}
+h1,.hero h1{font-weight:600;line-height:var(--leading-tight)}
+h2,.section-heading h2{font-weight:600;line-height:1.2}
+h3{font-weight:600;line-height:1.3}
+code,kbd,pre,samp,.eyebrow,.side-label,.card-meta{font-family:var(--font-mono)}
+p,li{max-width:75ch}
+.component-page a,a{color:var(--link);text-underline-offset:.2em}
+.component-page button,.component-page input,.component-page select,button,input,select,textarea{font-family:inherit}
+::selection{background:var(--surface-selected);color:var(--text)}
+:focus-visible,.component-page :focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.skip-link{left:-999px;background:var(--primary);color:var(--text-on-primary);padding:.75rem 1rem;border-radius:var(--radius-sm);font-weight:600}
+.skip-link:focus{left:1rem;top:1rem}
+img,svg,video{max-width:100%}
+[hidden]{display:none!important}
+
+/* 3. Icons */
+.ico{width:1.25rem;height:1.25rem;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ico-sm{width:1rem;height:1rem}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 4. Buttons and controls */
+.btn,.button,.atlas-control,.atlas-primary,.hub-search button{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:var(--target);padding:.55rem 1.1rem;
+  border-radius:var(--radius-sm);font:600 var(--text-body-sm)/1.3 var(--font-sans);text-decoration:none;cursor:pointer;
+  transition:background var(--motion-fast) var(--ease-standard),border-color var(--motion-fast) var(--ease-standard),transform var(--motion-fast) var(--ease-standard);
+}
+.btn-primary,.button-dark{background:var(--primary);color:var(--text-on-primary);border:1px solid var(--primary)}
+.btn-primary:hover,.button-dark:hover{background:var(--primary-hover);border-color:var(--primary-hover)}
+.btn-primary:active,.button-dark:active,.btn-quiet:active{transform:scale(.98)}
+.button-dark span,.button span{color:inherit;font-size:1rem}
+.btn-quiet,.atlas-control{background:var(--surface);color:var(--text);border:1px solid var(--border-control)}
+.btn-quiet:hover,.atlas-control:hover{background:var(--surface-subtle)}
+.button:hover{transform:none}
+.text-action,.top-link{color:var(--link);font-size:var(--text-body-sm);font-weight:600;min-height:var(--target);display:inline-flex;align-items:center}
+.button{margin:0;gap:.5rem}
+input[type=search],input[type=text],input[type=email],select,textarea{
+  background:var(--surface);color:var(--text);border:1px solid var(--border-control);border-radius:var(--radius-sm);
+  min-height:var(--target);padding:.5rem .8rem;font-size:1rem;
+}
+input::placeholder{color:var(--text-muted);opacity:1}
+
+/* 5. Minimum reading sizes. Illustration internals (mock-*, visual-*, wire-*) stay small on purpose. */
+.eyebrow,.side-label,.card-meta,.library-foot,.small-note,.panel-label,.hero-meta,.hero-meta span,.breadcrumb,.version,.strip-index,.art-caption,
+.nav-count,.card-tags span,.filter-chip,.status,.progress-top,.showcase-caption,.diagram-legend,.top-search kbd,.search-box kbd,.brand small,
+.component-number,.reset-checklist,.state-message,.demo-label,.demo-input-label,.faq-line,.faq-answer,.shape-box,.type-row span,.type-row small,.type-row strong{font-size:var(--text-caption);line-height:1.5}
+.library-card>p,.component-row p,.access-main p,.access-main>a,.anatomy-note p,.anatomy-note>span,.pattern-note p,.pattern-table td,.pattern-table th,
+.pattern-table td:first-child small,.checklist-items b,.checklist-items small,.checklist-intro>p,.closing p,.motion-item>b,.motion-item>small,.motion-principle p,
+.engineering-grid p,.engineering-grid ul,.qa-card p,.qa-card>span,.responsive-rules b,.responsive-rules span,.state-copy p,.state-copy>span,.state-rule b,.state-rule span,
+.sidebar-note small,.sidebar-note strong,.system-principles b,.system-principles span,.color-panel>p,.spacing-panel>p,.shape-panel>p,.access-checks p,.access-checks>div>span,
+.stack-note b,.stack-note span,.demo-buttons button,.state-button,.demo-input,.demo-trigger,.search-box input,.mini-layout p{font-size:var(--text-body-sm);line-height:1.55}
+.eyebrow{letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text);font-weight:500}
+.eyebrow-line{background:var(--accent-text)}
+.side-label{letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin:1.5rem 0 .5rem .6rem}
+.hero-meta{letter-spacing:0}
+.brand small{letter-spacing:.06em;color:var(--text-muted)}
+.brand-light{color:var(--text-muted)}
+
+/* 6. Cards */
+.library-card,.hub-paths article,.hub-progress,.hub-directory>div,.hub-search,.state-card,.qa-card,.lab-panel,.system-panel{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);box-shadow:var(--shadow-1);
+}
+.library-card{padding:var(--space-3);transition:box-shadow var(--motion-normal) var(--ease-standard),border-color var(--motion-normal) var(--ease-standard)}
+.library-card:hover{transform:none;box-shadow:var(--shadow-2);border-color:var(--border-control)}
+.library-card h3{font-size:1.125rem;margin:.75rem 0 .35rem}
+
+/* 7. Shell header (inner pages, built by atlas-shell.js) */
+.cl-header{display:none}
+.shell-header{
+  position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:var(--space-4);
+  padding:.5rem max(1rem,calc((100% - 1280px)/2));min-height:4rem;
+  background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);
+}
+.shell-header .brand{font-size:1.25rem;font-weight:700;letter-spacing:-.02em}
+.shell-nav{display:flex;align-items:center;gap:.25rem;margin-left:var(--space-4);min-width:0}
+.shell-nav>a,.shell-nav summary{
+  display:inline-flex;align-items:center;gap:.35rem;min-height:var(--target);padding:0 .75rem;border-radius:var(--radius-sm);
+  color:var(--text-2);font-weight:600;font-size:var(--text-body-sm);text-decoration:none;cursor:pointer;list-style:none;
+}
+.shell-nav summary::-webkit-details-marker{display:none}
+.shell-nav summary::after{content:"";width:.45rem;height:.45rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:.2rem}
+.shell-nav details{position:relative}
+.shell-nav>a:hover,.shell-nav summary:hover{background:var(--surface-subtle);color:var(--text)}
+.shell-nav [aria-current=page],.shell-nav details[data-current] summary{color:var(--text);background:var(--surface-selected)}
+.shell-menu{
+  position:absolute;top:calc(100% + .35rem);left:0;min-width:15rem;padding:.4rem;background:var(--surface);
+  border:1px solid var(--border);border-radius:var(--radius-md);box-shadow:var(--shadow-2);display:grid;gap:.1rem;
+}
+.shell-menu a{display:block;padding:.6rem .75rem;border-radius:var(--radius-sm);color:var(--text);text-decoration:none;font-size:var(--text-body-sm);font-weight:500;min-height:var(--target)}
+.shell-menu a small{display:block;color:var(--text-muted);font-weight:400;font-size:var(--text-caption)}
+.shell-menu a:hover,.shell-menu a[aria-current=page]{background:var(--surface-subtle)}
+.shell-tools{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.icon-btn{display:inline-grid;place-items:center;width:var(--target);height:var(--target);border-radius:var(--radius-sm);border:1px solid var(--border-control);background:var(--surface);color:var(--text);cursor:pointer}
+.icon-btn:hover{background:var(--surface-subtle)}
+.search-pill{display:inline-flex;align-items:center;gap:.6rem;min-height:var(--target);padding:0 .9rem;border-radius:999px;border:1px solid var(--border-control);background:var(--surface);color:var(--text-2);font:500 var(--text-body-sm) var(--font-sans);cursor:pointer;min-width:12rem}
+.search-pill:hover{background:var(--surface-subtle)}
+.search-pill kbd{margin-left:auto;font-size:var(--text-caption);color:var(--text-muted);border:1px solid var(--border);border-radius:4px;padding:0 .35rem}
+.resume-chip{display:none;align-items:center;gap:.4rem;min-height:var(--target);padding:0 .9rem;border-radius:999px;background:var(--primary);color:var(--text-on-primary);font-weight:600;font-size:var(--text-body-sm);text-decoration:none;max-width:16rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.resume-chip.on{display:inline-flex}
+
+/* 8. Page layout for inner pages */
+.learn-main,main.learn-main{max-width:1180px;margin-inline:auto;padding:var(--space-6) max(1rem,4vw) var(--space-8)}
+.learn-lead{font-size:var(--text-lead);color:var(--text-2);max-width:60ch}
+.learn-main h1{font-size:var(--text-h1)}
+.learn-main h2{font-size:var(--text-h2);margin-top:var(--space-7)}
+
+/* 9. Home page shell (index.html) */
+.sidebar{width:15.5rem;background:var(--surface-subtle);padding:1.25rem 1rem}
+.main-column{margin-left:15.5rem}
+.topbar{background:color-mix(in srgb,var(--bg) 92%,transparent);height:4rem;padding-inline:max(1rem,3vw);gap:var(--space-3)}
+.top-actions{gap:.5rem}
+.nav-link{height:auto;min-height:var(--target);padding:.4rem .7rem;font-size:var(--text-body-sm);font-weight:500;border-radius:var(--radius-sm);color:var(--text-2);gap:.7rem}
+.nav-link:hover{background:var(--surface);color:var(--text)}
+.nav-link.active{background:var(--surface);color:var(--text);font-weight:700;box-shadow:inset 3px 0 0 var(--primary)}
+.nav-icon{display:inline-grid;place-items:center;width:1.25rem}
+.sidebar .brand{font-size:1.25rem;font-weight:700;letter-spacing:-.02em;margin-bottom:.25rem}
+.sidebar-note{background:var(--surface);border-radius:var(--radius-md)}
+.mobile-menu{min-width:var(--target);min-height:var(--target);border:1px solid var(--border-control);border-radius:var(--radius-sm);background:var(--surface);color:var(--text);display:none;place-items:center}
+
+/* Home hero */
+.home-hero{padding-block:var(--space-8) var(--space-6)}
+.home-hero h1{font-size:var(--text-display);margin:.5rem 0 1rem;max-width:16ch;letter-spacing:-.02em}
+.home-hero h1 em{font-style:italic;color:var(--primary);font-weight:500}
+.home-hero .lede{font-size:var(--text-lead);color:var(--text-2);max-width:56ch;margin:0 0 var(--space-5)}
+.finder{display:flex;gap:.5rem;max-width:40rem;margin-bottom:var(--space-3)}
+.finder-btn{flex:1;display:flex;align-items:center;gap:.75rem;min-height:3.5rem;padding:0 1.1rem;border-radius:var(--radius-md);border:1.5px solid var(--border-control);background:var(--surface);color:var(--text-2);font:500 1.0625rem var(--font-sans);text-align:left;cursor:pointer;box-shadow:var(--shadow-1)}
+.finder-btn:hover{border-color:var(--primary)}
+.finder-btn kbd{margin-left:auto;font-size:var(--text-caption);border:1px solid var(--border);border-radius:4px;padding:0 .4rem;color:var(--text-muted)}
+.quick-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
+.quick-chips a{display:inline-flex;align-items:center;min-height:var(--target);padding:0 1rem;border-radius:999px;border:1px solid var(--border-control);background:var(--surface);color:var(--text);text-decoration:none;font-weight:600;font-size:var(--text-body-sm)}
+.quick-chips a:hover{background:var(--surface-selected)}
+.resume-card{display:none;margin-top:var(--space-6);padding:var(--space-4) var(--space-5);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:var(--radius-md);background:var(--surface);max-width:40rem;gap:var(--space-4);align-items:center;justify-content:space-between;flex-wrap:wrap}
+.resume-card.on{display:flex}
+.resume-card strong{display:block;font-family:var(--font-serif);font-size:1.125rem}
+.resume-card small{color:var(--text-muted);font-size:var(--text-body-sm)}
+.jobs{padding-block:var(--space-6) var(--space-7)}
+.jobs h2{font-size:var(--text-h2);margin:0 0 var(--space-4)}
+.job-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-4);margin:0;padding:0;list-style:none}
+.job{display:flex;flex-direction:column;gap:.6rem;height:100%;padding:var(--space-5);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);box-shadow:var(--shadow-1);color:var(--text);text-decoration:none;transition:border-color var(--motion-normal) var(--ease-standard),box-shadow var(--motion-normal) var(--ease-standard)}
+.job:hover{border-color:var(--primary);box-shadow:var(--shadow-2)}
+.job .ico{width:1.75rem;height:1.75rem;color:var(--primary)}
+.job h3{margin:0;font-size:1.25rem}
+.job p{margin:0;color:var(--text-2);font-size:var(--text-body-sm)}
+.job span.go{margin-top:auto;padding-top:.5rem;display:inline-flex;gap:.35rem;align-items:center;font-weight:600;color:var(--link);font-size:var(--text-body-sm)}
+.job-links{display:flex;flex-wrap:wrap;gap:.25rem .9rem;margin-top:.25rem;font-size:var(--text-body-sm)}
+
+/* Legacy hero blocks no longer used on home */
+.intro-strip{display:none}
+.hero-meta{display:none}
+
+/* Section rhythm on the reference part of the home page */
+.content-section{padding-block:var(--space-8)}
+.section-heading h2,.checklist-intro h2,.closing h2{font-size:var(--text-h2);letter-spacing:-.01em;margin:.5rem 0 0}
+.section-heading p{font-size:var(--text-body);color:var(--text-2);max-width:48ch}
+.section-tint{background:var(--surface-subtle)}
+
+/* 10. Start page / hub */
+.hub-paths{gap:var(--space-4)}
+.hub-paths article{padding:var(--space-5)}
+.hub-paths article h2{font-size:1.25rem;margin:0 0 .4rem}
+.hub-paths article a,.hub-directory a{min-height:var(--target);display:inline-flex;align-items:center;font-weight:600}
+.hub-directory li{margin:0}
+.hub-directory a{padding-block:.15rem}
+.hub-directory ul{list-style:none;padding:0;margin:.5rem 0 0}
+#hub-results{list-style:none;padding:0}
+#hub-results li{padding:.6rem 0;border-bottom:1px solid var(--border)}
+#hub-results small{display:block;color:var(--text-muted)}
+
+/* 11. Command palette */
+.palette{width:min(38rem,calc(100vw - 2rem));max-height:min(32rem,80vh);padding:0;border:1px solid var(--border-control);border-radius:var(--radius-lg);background:var(--surface);color:var(--text);box-shadow:var(--shadow-2);margin:10vh auto auto}
+.palette::backdrop{background:var(--overlay)}
+.palette-head{display:flex;align-items:center;gap:.75rem;padding:.75rem 1rem;border-bottom:1px solid var(--border)}
+.palette-head input{flex:1;border:0;background:transparent;font-size:1.0625rem;min-height:var(--target);padding:0;outline:none}
+.palette-head input:focus-visible{outline:none}
+.palette-list{list-style:none;margin:0;padding:.4rem;overflow:auto;max-height:22rem}
+.palette-group{padding:.6rem .75rem .25rem;font:500 var(--text-caption) var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted)}
+.palette-item a{display:flex;flex-direction:column;padding:.55rem .75rem;border-radius:var(--radius-sm);color:var(--text);text-decoration:none;min-height:var(--target);justify-content:center}
+.palette-item small{color:var(--text-muted);font-size:var(--text-caption);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.palette-item[aria-selected=true] a,.palette-item a:hover{background:var(--surface-selected)}
+.palette-foot{padding:.5rem 1rem;border-top:1px solid var(--border);font-size:var(--text-caption);color:var(--text-muted);display:flex;gap:1rem}
+.palette-empty{padding:1.25rem;color:var(--text-2)}
+
+/* 12. Mobile tab bar */
+.tabbar{display:none}
+
+/* 13. Responsive */
+@media (max-width:1100px){
+  .job-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shell-nav>a.hide-md{display:none}
+  .search-pill{min-width:0}
+  .search-pill span.lbl{display:none}
+  .search-pill kbd{display:none}
+}
+@media (max-width:900px){
+  .sidebar{width:17rem}
+  .main-column{margin-left:0}
+}
+@media (max-width:760px){
+  .mobile-menu{display:grid}
+  .sidebar{transform:translateX(-100%);transition:transform var(--motion-moderate) var(--ease-standard);box-shadow:var(--shadow-2)}
+  .sidebar.open{transform:none}
+  .shell-nav{display:none}
+  .resume-chip{display:none!important}
+  .tabbar{
+    display:grid;grid-template-columns:repeat(5,1fr);position:fixed;inset:auto 0 0 0;z-index:40;
+    background:var(--surface);border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom);
+  }
+  .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;min-height:3.5rem;color:var(--text-2);text-decoration:none;font-size:.75rem;font-weight:600}
+  .tabbar a[aria-current=page]{color:var(--primary)}
+  .tabbar a[aria-current=page] .ico{stroke-width:2.5}
+  body{padding-bottom:calc(3.5rem + env(safe-area-inset-bottom))}
+  .home-hero{padding-block:var(--space-6) var(--space-5)}
+  .finder{max-width:none}
+  .job-grid{grid-template-columns:1fr}
+  .hub-paths{grid-template-columns:1fr}
+  .shell-header{padding-inline:1rem}
+  .top-link{display:none}
+}
+@media (max-width:480px){
+  .search-pill span.lbl{display:none}
+  .resume-card{padding:var(--space-4)}
+}
+
+/* 14. Motion and contrast preferences */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+@media (forced-colors:active){
+  .btn-primary,.button-dark,.resume-chip{border:2px solid ButtonText}
+  .job,.library-card,.palette{border:1px solid CanvasText}
+}
+@media print{.shell-header,.tabbar,.sidebar,.palette{display:none!important}.main-column{margin-left:0}}
+
+/* 15. Fixes found in browser review */
+.brand-mark{transform:none;width:1.75rem;height:1.75rem}
+.sidebar .brand small{display:none}
+.sidebar .brand{align-items:center}
+.finder-btn kbd,.search-pill kbd{white-space:nowrap}
+@media (max-width:760px){.finder-btn kbd{display:none}.finder-btn span{line-height:1.3}}
+
+/* Code surfaces stay dark in both themes so their light text keeps contrast (13:1). */
+:where(pre),.vb-bottom pre,.studio-main pre,.pg-code-panel,.pg-code-panel textarea,.pg-console pre,.pg-frameworks pre,.cl-docs pre{background:#1F1A14;color:#EDE6D6}
+:where(pre){border-radius:var(--radius-sm);padding:var(--space-3) var(--space-4);overflow:auto}
+progress{accent-color:var(--primary)}
+
+/* Dark sections keep a dark palette in both themes. */
+.checklist-section,.site-footer,.closing{
+  --bg:#1F1A14;--surface:#2A2219;--surface-subtle:#2A2219;--surface-selected:#2F3A25;
+  --text:#F3EBDD;--text-2:#CFC3AF;--text-muted:#B0A48F;--text-on-primary:#15200F;
+  --border:#3A3125;--border-control:#8F8068;--primary:#9CCB8A;--link:#9CCB8A;--accent-text:#E0B462;
+  background:#1F1A14;color:#F3EBDD;
+}
+/* Website illustrations are samples. They keep one light palette in both themes. */
+.card-visual,.wire-browser,.state-demo,.demo-statuses,.system-panel,.motion-item,.access-main,.browser-frame,.anatomy-diagram,.component-showcase{
+  --bg:#FBF7EE;--surface:#FFFDF8;--surface-subtle:#F2EBDC;--surface-selected:#E3EBD6;
+  --text:#2A2118;--text-2:#54483A;--text-muted:#675A49;--text-on-primary:#FFFFFF;
+  --border:#DDD2BE;--border-control:#85775F;--primary:#2E5233;--link:#2E5233;--accent-text:#7A4F0F;
+  color:#2A2118;
+}
+.status-warning{color:var(--warning)}.status-error,.error-message{color:var(--error)}.status-success{color:var(--success)}
+.card-visual,.wire-browser,.state-demo,.demo-statuses,.system-panel,.motion-item,.access-main,.browser-frame,.anatomy-diagram,.component-showcase{--success:#1F6B3A;--warning:#8A4B08;--error:#B02A2A;--info:#1F5F85}
+.wire-footer,.footer-base,.wire-footer *,.footer-base *{color:#CFC3AF}

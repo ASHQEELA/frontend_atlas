@@ -4,11 +4,11 @@ import json
 ROOT=Path(__file__).resolve().parents[1]
 def build():
     files=['index.html']
-    for folder,exts in [('pages',{'.html'}),('scripts',{'.js'}),('styles',{'.css'}),('assets',{'.svg','.png','.jpg','.webp','.woff2'}),('data',{'.json'})]:
+    for folder,exts in [('pages',{'.html'}),('scripts',{'.js'}),('styles',{'.css'}),('design-system',{'.css'}),('assets',{'.svg','.png','.jpg','.webp','.woff2'}),('data',{'.json'})]:
         files.extend(p.relative_to(ROOT).as_posix() for p in (ROOT/folder).rglob('*') if p.is_file() and p.suffix in exts)
     paths=json.dumps(sorted(set(files)),indent=2)
     (ROOT/'atlas-offline.js').write_text('''/* Frontend Atlas opt-in static offline pack. No API requests or user data cached. */
-const PREFIX='frontend-atlas-offline-', CACHE=PREFIX+'8.0.0';
+const PREFIX='frontend-atlas-offline-', CACHE=PREFIX+'9.0.0';
 const FILES='''+paths+''';
 const urls=FILES.map(p=>new URL(p,self.registration.scope).href), allowed=new Set(urls);
 self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE);try{await c.addAll(urls.map(u=>new Request(u,{cache:'reload'})));}catch(e){await caches.delete(CACHE);throw e;}await self.skipWaiting();})()));

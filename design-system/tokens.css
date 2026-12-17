@@ -1,0 +1,64 @@
+/* Frontend Atlas design tokens. Style: Light Academia. Every text pair is computed, see MASTER.md. */
+@font-face{font-family:'Fraunces';src:url('../assets/fonts/fraunces-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Fraunces';src:url('../assets/fonts/fraunces-latin-wght-italic.woff2') format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Source Sans 3';src:url('../assets/fonts/source-sans-3-latin-wght-normal.woff2') format('woff2');font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Mono';src:url('../assets/fonts/dm-mono-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Mono';src:url('../assets/fonts/dm-mono-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+/* Metric-matched fallbacks keep layout shift near zero while fonts load. */
+@font-face{font-family:'Fraunces Fallback';src:local('Georgia');size-adjust:104%;ascent-override:92%;descent-override:24%;line-gap-override:0%}
+@font-face{font-family:'Source Sans Fallback';src:local('Arial');size-adjust:97%;ascent-override:100%;descent-override:27%;line-gap-override:0%}
+
+:root{
+  color-scheme:light dark;
+  --font-serif:'Fraunces','Fraunces Fallback',Georgia,serif;
+  --font-sans:'Source Sans 3','Source Sans Fallback',system-ui,sans-serif;
+  --font-mono:'DM Mono',ui-monospace,monospace;
+
+  --text-caption:.8125rem;--text-body-sm:.9375rem;--text-body:1.0625rem;--text-lead:1.25rem;
+  --text-h3:1.25rem;--text-h2:clamp(1.5rem,1.25rem + 1.1vw,2rem);
+  --text-h1:clamp(2rem,1.4rem + 2.6vw,3.25rem);--text-display:clamp(2.5rem,1.6rem + 4.2vw,4.5rem);
+  --leading-tight:1.15;--leading-body:1.6;
+
+  --space-1:.25rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.5rem;--space-6:2rem;--space-7:3rem;--space-8:4rem;
+  --radius-sm:6px;--radius-md:10px;--radius-lg:16px;
+  --target:2.75rem;
+  --shadow-1:0 1px 2px rgb(42 33 24 / .06);--shadow-2:0 8px 24px rgb(42 33 24 / .10);
+
+  --motion-fast:120ms;--motion-normal:200ms;--motion-moderate:280ms;
+  --ease-standard:cubic-bezier(.4,0,.2,1);--ease-enter:cubic-bezier(.16,1,.3,1);--ease-exit:cubic-bezier(.7,0,.84,0);
+
+  /* Light theme */
+  --bg:#FBF7EE;--surface:#FFFDF8;--surface-subtle:#F2EBDC;--surface-selected:#E3EBD6;
+  --text:#2A2118;--text-2:#54483A;--text-muted:#675A49;--text-on-primary:#FFFFFF;
+  --border:#DDD2BE;--border-control:#85775F;
+  --primary:#2E5233;--primary-hover:#244327;--link:#2E5233;
+  --accent-text:#7A4F0F;--accent-fill:#C99A3E;
+  --success:#1F6B3A;--warning:#8A4B08;--error:#B02A2A;--info:#1F5F85;
+  --focus:#1B4F9C;
+  --overlay:rgb(42 33 24 / .45);
+}
+:root[data-theme='dark']{
+  --bg:#17130E;--surface:#201A13;--surface-subtle:#2A2219;--surface-selected:#2F3A25;
+  --text:#F3EBDD;--text-2:#CFC3AF;--text-muted:#B0A48F;--text-on-primary:#15200F;
+  --border:#3A3125;--border-control:#8F8068;
+  --primary:#9CCB8A;--primary-hover:#B3DAA4;--link:#9CCB8A;
+  --accent-text:#E0B462;--accent-fill:#C99A3E;
+  --success:#7BD39A;--warning:#F0B35C;--error:#FF9A9A;--info:#86C5EA;
+  --focus:#8DB8FF;--overlay:rgb(0 0 0 / .6);
+  --shadow-1:0 1px 2px rgb(0 0 0 / .4);--shadow-2:0 8px 24px rgb(0 0 0 / .5);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme='light']){
+    --bg:#17130E;--surface:#201A13;--surface-subtle:#2A2219;--surface-selected:#2F3A25;
+    --text:#F3EBDD;--text-2:#CFC3AF;--text-muted:#B0A48F;--text-on-primary:#15200F;
+    --border:#3A3125;--border-control:#8F8068;
+    --primary:#9CCB8A;--primary-hover:#B3DAA4;--link:#9CCB8A;
+    --accent-text:#E0B462;--accent-fill:#C99A3E;
+    --success:#7BD39A;--warning:#F0B35C;--error:#FF9A9A;--info:#86C5EA;
+    --focus:#8DB8FF;--overlay:rgb(0 0 0 / .6);
+    --shadow-1:0 1px 2px rgb(0 0 0 / .4);--shadow-2:0 8px 24px rgb(0 0 0 / .5);
+  }
+}
+@media (forced-colors:active){
+  :root{--border:CanvasText;--border-control:CanvasText;--focus:Highlight}
+}

@@ -1,6 +1,11 @@
 /* Frontend Atlas opt-in static offline pack. No API requests or user data cached. */
-const PREFIX='frontend-atlas-offline-', CACHE=PREFIX+'8.0.0';
+const PREFIX='frontend-atlas-offline-', CACHE=PREFIX+'9.0.0';
 const FILES=[
+  "assets/fonts/dm-mono-latin-400-normal.woff2",
+  "assets/fonts/dm-mono-latin-500-normal.woff2",
+  "assets/fonts/fraunces-latin-wght-italic.woff2",
+  "assets/fonts/fraunces-latin-wght-normal.woff2",
+  "assets/fonts/source-sans-3-latin-wght-normal.woff2",
   "assets/icons/favicon.svg",
   "data/architecture.json",
   "data/curriculum.json",
@@ -11,6 +16,7 @@ const FILES=[
   "data/lessons-v8.json",
   "data/master-references-v62.json",
   "data/motion-badge.json",
+  "design-system/tokens.css",
   "index.html",
   "pages/build/builder.html",
   "pages/build/motion/motion-studio.html",
@@ -107,6 +113,7 @@ const FILES=[
   "scripts/build/playground/playground.js",
   "scripts/core/atlas-core.js",
   "scripts/core/atlas-navigation.js",
+  "scripts/core/atlas-shell.js",
   "scripts/core/routes.js",
   "scripts/design/components/component-library.js",
   "scripts/design/components/components-data.js",
@@ -133,6 +140,7 @@ const FILES=[
   "styles/build/builder.css",
   "styles/build/motion-studio.css",
   "styles/build/playground.css",
+  "styles/core/atlas-redesign.css",
   "styles/core/atlas-usability.css",
   "styles/core/styles.css",
   "styles/design/component-library.css",
