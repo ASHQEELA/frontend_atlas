@@ -31,7 +31,10 @@
       ['pages/learn/academy.html', 'Learning dashboard', 'Paths, progress, notes'],
       ['pages/learn/curriculum.html', 'Curriculum', '22 modules'],
       ['pages/learn/lessons.html', 'Individual lessons', '45 short lessons'],
-      ['pages/learn/architecture.html', 'Architecture labs', '15 hands-on labs'] ] },
+      ['pages/learn/architecture.html', 'Architecture labs', '15 hands-on labs'],
+      ['pages/learn/modern-css/index.html', 'Modern CSS track', '10 short lessons'],
+      ['pages/learn/review.html', 'Review queue', 'Spaced practice'],
+      ['pages/learn/browser-support.html', 'Browser support', 'Baseline status'] ] },
     { id: 'design', label: 'Design', icon: 'design', home: 'pages/design/components.html', items: [
       ['pages/design/components.html', 'Component library', '120 patterns with code'],
       ['pages/design/principles.html', 'UX principles', 'Laws and heuristics'],
@@ -41,11 +44,13 @@
       ['pages/build/playground.html', 'Code playground', 'HTML, CSS, JS'],
       ['pages/build/builder.html', 'Website builder', 'Visual page builder'],
       ['pages/build/motion/motion.html', 'Motion gallery', '60 demonstrations'],
-      ['pages/build/motion/motion-studio.html', 'Motion studio', 'Timing and easing'] ] },
+      ['pages/build/motion/motion-studio.html', 'Motion studio', 'Timing and easing'],
+      ['pages/build/challenges.html', 'Challenges', '20 checked exercises'] ] },
     { id: 'quality', label: 'Quality', icon: 'quality', home: 'pages/quality/inspector.html', items: [
       ['pages/quality/inspector.html', 'Quality inspector', 'Check a page'],
       ['pages/quality/security.html', 'Security curriculum', '20 defensive topics'],
-      ['pages/quality/security-labs.html', 'Security exercises', '8 local labs'] ] },
+      ['pages/quality/security-labs.html', 'Security exercises', '8 local labs'],
+      ['pages/quality/accessibility-law.html', 'Accessibility law', 'EAA, WCAG 2.2, reports'] ] },
   ];
 
   const here = location.pathname.replace(/\/+$/, '');
@@ -87,6 +92,17 @@
     return b;
   };
 
+  /* Count of review cards due today, read straight from storage */
+  function reviewDue() {
+    try {
+      const v = JSON.parse(localStorage.getItem('atlas.review.v1'));
+      if (!v || !v.cards) return 0;
+      const d = new Date();
+      const t = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      return Object.values(v.cards).filter((c) => c.due <= t).length;
+    } catch (e) { return 0; }
+  }
+
   /* Resume chip, filled in once lessons are known */
   const chip = doc.createElement('a');
   chip.className = 'resume-chip';
@@ -109,9 +125,11 @@
       s.textContent = g.label;
       const list = doc.createElement('div');
       list.className = 'shell-menu';
-      for (const [p, t, sub] of g.items) {
+      for (const [p, t, sub0] of g.items) {
         const a = doc.createElement('a');
         a.href = U(p);
+        const due = /review\.html$/.test(p) ? reviewDue() : 0;
+        const sub = due ? `${due} due today` : sub0;
         a.innerHTML = `${t}<small>${sub}</small>`;
         if (isHere(p)) a.setAttribute('aria-current', 'page');
         list.append(a);
@@ -184,7 +202,7 @@
   let active = 0;
   const DATA = [
     'scripts/design/components/components-data.js', 'scripts/learn/curriculum-index.js', 'scripts/learn/lessons-index.js',
-    'scripts/build/motion/motion-data.js', 'scripts/learn/architecture/architecture-index.js', 'scripts/build/motion/motion-studio-index.js',
+    'scripts/build/motion/motion-data.js', 'scripts/learn/architecture/architecture-index.js', 'scripts/build/motion/motion-studio-index.js', 'scripts/learn/modern-css-index.js',
   ];
   const loadScript = (src) => new Promise((res) => {
     const s = doc.createElement('script');
@@ -197,7 +215,7 @@
     if (index) return Promise.resolve(index);
     if (!loading) {
       loading = Promise.all(DATA.filter((s) => {
-        const key = { components: 'ATLAS_COMPONENTS', curriculum: 'ATLAS_CURRICULUM', lessons: 'ATLAS_LESSONS', 'motion-data': 'ATLAS_MOTION', 'architecture-index': 'ATLAS_ARCHITECTURE', 'motion-studio-index': 'ATLAS_MOTION_STUDIO' };
+        const key = { components: 'ATLAS_COMPONENTS', curriculum: 'ATLAS_CURRICULUM', lessons: 'ATLAS_LESSONS', 'motion-data': 'ATLAS_MOTION', 'architecture-index': 'ATLAS_ARCHITECTURE', 'motion-studio-index': 'ATLAS_MOTION_STUDIO', 'modern-css-index': 'ATLAS_MODERN_CSS' };
         return !Object.entries(key).some(([k, g]) => s.includes(k) && window[g]);
       }).map(loadScript)).then(() => {
         const out = [];
@@ -207,6 +225,7 @@
         for (const m of window.ATLAS_LESSONS || []) add('Lesson', m.title, m.topics, route(m.url || m.id + '.html'));
         for (const m of window.ATLAS_MOTION || []) add('Motion', m.name, m.description, route('motion.html#motion-' + m.id));
         for (const m of window.ATLAS_ARCHITECTURE || []) add('Architecture', m.title, m.keywords, route('architecture.html#' + m.id));
+        for (const m of window.ATLAS_MODERN_CSS || []) add('Modern CSS', m.title, m.topics, U(m.url));
         for (const m of window.ATLAS_MOTION_STUDIO || []) add('Motion studio', m.title, m.keywords, route('motion-studio.html#' + m.id));
         index = out;
         return out;
@@ -327,5 +346,36 @@
       }
     };
     if (window.ATLAS_LESSONS) go(); else loadScript('scripts/learn/lessons-index.js').then(go);
+  }
+
+  /* Activity log shared by lessons, challenges and reviews. Local only. */
+  const ACT = 'atlas.activity.v1';
+  const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+  const actRead = () => { try { const v = JSON.parse(store.get(ACT) || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } };
+  window.AtlasActivity = Object.freeze({
+    read: actRead,
+    today,
+    log(kind, id) {
+      const a = actRead();
+      const d = today();
+      if (a.some((x) => x.k === kind && x.id === id && x.d === d)) return;
+      a.push({ k: kind, id, d, t: Date.now() });
+      store.set(ACT, JSON.stringify(a.slice(-500)));
+    },
+  });
+
+  /* Baseline chips on older lesson pages. */
+  const file = here.split('/').pop();
+  if (/^lesson-/.test(file) && !doc.querySelector('[data-baseline]')) {
+    loadScript('scripts/core/baseline-data.js').then(() => {
+      const ids = window.ATLAS_BASELINE?.pages?.[file];
+      const lead = doc.querySelector('.learn-lead');
+      if (!ids || !lead) return;
+      const row = doc.createElement('div');
+      row.className = 'bl-row';
+      ids.forEach((id) => { const s = doc.createElement('span'); s.dataset.baseline = id; row.append(s); });
+      lead.after(row);
+      window.ATLAS_BASELINE.render(row);
+    });
   }
 })();

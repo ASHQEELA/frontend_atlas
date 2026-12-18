@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FBF7EE"><title>Challenges | Frontend Atlas</title><link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml"><script>try{var t=localStorage.getItem("atlas.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../design-system/tokens.css"><link rel="stylesheet" href="../../styles/core/styles.css"><link rel="stylesheet" href="../../styles/design/component-library.css"><link rel="stylesheet" href="../../styles/learn/learning.css"><link rel="stylesheet" href="../../styles/core/atlas-usability.css"><link rel="stylesheet" href="../../styles/core/atlas-redesign.css"><link rel="stylesheet" href="../../styles/core/atlas-features.css"><meta name="atlas-root" content="../../"><script src="../../scripts/core/routes.js"></script><script src="../../scripts/core/atlas-shell.js" defer></script></head>
+<body class="component-page learning-page"><a class="skip-link" href="#main">Skip to content</a><header class="cl-header"><a class="brand" href="../../index.html">frontend<span class="brand-light">atlas</span></a></header><main class="learn-main" id="main" tabindex="-1"><p class="eyebrow">BUILD / PRACTICE</p><h1>Challenges</h1>
+<p class="learn-lead">Fix real markup and styles. Each challenge runs automated checks in a sandboxed preview. Your progress stays in this browser.</p>
+<div class="ch-top"><p id="ch-count" role="status"></p><progress id="ch-bar" value="0" max="20" aria-label="Challenges solved"></progress><button type="button" class="btn-quiet" id="ch-reset-all">Clear progress</button></div>
+<div class="filters" id="ch-levels" role="group" aria-label="Filter by level"></div>
+<div class="ch-layout">
+  <nav aria-label="Challenges"><ol id="ch-list" class="ch-list"></ol></nav>
+  <section class="ch-work" aria-labelledby="ch-title">
+    <p class="eyebrow" id="ch-level"></p>
+    <h2 id="ch-title"></h2>
+    <p id="ch-goal"></p>
+    <p class="ch-why"><strong>Why it matters.</strong> <span id="ch-why"></span></p>
+    <label for="ch-code" class="ch-lab">Your code (HTML, CSS and JavaScript)</label>
+    <textarea id="ch-code" class="ch-code" spellcheck="false" autocomplete="off" autocapitalize="off" rows="14"></textarea>
+    <p class="ch-tabrow"><input type="checkbox" id="ch-tabtrap"> <label for="ch-tabtrap">Tab key inserts spaces (off keeps keyboard navigation)</label></p>
+    <div class="ch-actions"><button type="button" class="btn-primary" id="ch-run">Run checks</button><button type="button" class="btn-quiet" id="ch-hintbtn">Show hint</button><button type="button" class="btn-quiet" id="ch-solbtn">Show solution</button><button type="button" class="btn-quiet" id="ch-reset">Reset code</button></div>
+    <p id="ch-hint" class="note-box" hidden></p>
+    <p id="ch-summary" class="ch-summary" role="status"></p>
+    <ul id="ch-results" class="ch-results"></ul>
+    <p id="ch-note" class="ch-notep"></p>
+    <details id="ch-sol-wrap" class="ch-sol" hidden><summary>Solution</summary><pre><code id="ch-sol"></code></pre><button type="button" class="btn-quiet" id="ch-usesol">Load solution and run</button></details>
+    <h3>Preview</h3>
+    <div id="ch-preview" class="ch-preview"></div>
+  </section>
+</div>
+<noscript><p>Challenges need JavaScript.</p></noscript></main><script src="../../scripts/build/challenges/challenges-data.js"></script><script src="../../scripts/core/atlas-core.js"></script><script src="../../scripts/build/challenges/challenges.js" defer></script></body></html>
