@@ -10,7 +10,7 @@
     <a href="https://github.com/ASHQEELA/frontend_atlas/issues">Report an issue</a>
   </p>
   <p>
-    <img alt="Version 8.0.0" src="https://img.shields.io/badge/version-9.0.0-344b2c?style=flat-square" />
+    <img alt="Version 8.0.0" src="https://img.shields.io/badge/version-8.0.0-344b2c?style=flat-square" />
     <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
     <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" />
     <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />

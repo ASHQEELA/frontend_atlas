@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pagekit import page, write  # noqa: E402
+import build_more_pages as more  # noqa: E402
 
 
 def support():
@@ -107,6 +108,10 @@ def main():
     write('pages/build/challenges.html', challenges())
     write('pages/learn/review.html', review())
     write('pages/quality/accessibility-law.html', law())
+    write('pages/quality/testing-labs.html', more.labs())
+    write('pages/quality/ai-review.html', more.ai_review())
+    write('pages/whats-new.html', more.whats_new())
+    write('pages/certificate.html', more.certificate())
     print('feature pages built')
 
 

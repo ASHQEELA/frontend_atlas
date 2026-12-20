@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FBF7EE"><title>Testing and tooling labs | Frontend Atlas</title><link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml"><script>try{var t=localStorage.getItem("atlas.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../../design-system/tokens.css"><link rel="stylesheet" href="../../styles/core/styles.css"><link rel="stylesheet" href="../../styles/design/component-library.css"><link rel="stylesheet" href="../../styles/learn/learning.css"><link rel="stylesheet" href="../../styles/core/atlas-usability.css"><link rel="stylesheet" href="../../styles/core/atlas-redesign.css"><link rel="stylesheet" href="../../styles/core/atlas-features.css"><meta name="atlas-root" content="../../"><script src="../../scripts/core/routes.js"></script><script src="../../scripts/core/atlas-shell.js" defer></script></head>
+<body class="component-page learning-page"><a class="skip-link" href="#main">Skip to content</a><header class="cl-header"><a class="brand" href="../../index.html">frontend<span class="brand-light">atlas</span></a></header><main class="learn-main" id="main" tabindex="-1"><p class="eyebrow">QUALITY / TESTING LABS</p><h1>Testing and tooling labs</h1>
+<p class="learn-lead">Six short labs that put a safety net under your interface. Each lab has install commands, working files and a finish line. Copy the files into a project to try them.</p>
+<div class="note-box"><p>Tool versions change. Check each tool's documentation for the current install steps before you copy these files into a project.</p></div>
+<h2>Labs</h2><ol class="lab-toc"><li><a href="#vitest">Unit and component tests with Vitest</a></li><li><a href="#jest">The same test in Jest</a></li><li><a href="#playwright-axe">End-to-end and accessibility tests with Playwright and axe</a></li><li><a href="#lighthouse-ci">Performance budgets with Lighthouse CI</a></li><li><a href="#storybook">Component stories with Storybook</a></li><li><a href="#typescript">Type your component contract with TypeScript</a></li></ol><article class="lab" id="vitest"><h2>1. Unit and component tests with Vitest</h2><p>Test a component the way a person uses it. Query by role and label, not by class name.</p><h3>Install</h3><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="vitest-cmd">npm i -D vitest jsdom @testing-library/dom @testing-library/user-event @testing-library/jest-dom</code></pre><button type="button" data-copy="vitest-cmd">Copy</button> <span role="status" class="copy-status"></span></details><h3>Files</h3><h4>vitest.config.ts</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="vitest-0">import { defineConfig } from &#x27;vitest/config&#x27;;
+
+export default defineConfig({
+  test: { environment: &#x27;jsdom&#x27;, setupFiles: [&#x27;./vitest.setup.ts&#x27;] },
+});
+</code></pre><button type="button" data-copy="vitest-0">Copy</button> <span role="status" class="copy-status"></span></details><h4>vitest.setup.ts</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="vitest-1">import &#x27;@testing-library/jest-dom/vitest&#x27;;
+</code></pre><button type="button" data-copy="vitest-1">Copy</button> <span role="status" class="copy-status"></span></details><h4>counter.test.ts</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="vitest-2">import { screen } from &#x27;@testing-library/dom&#x27;;
+import userEvent from &#x27;@testing-library/user-event&#x27;;
+import { expect, test } from &#x27;vitest&#x27;;
+import { mountCounter } from &#x27;./counter&#x27;;
+
+test(&#x27;adds one when the button is pressed&#x27;, async () =&gt; {
+  document.body.innerHTML = &#x27;&#x27;;
+  mountCounter(document.body);
+  await userEvent.click(screen.getByRole(&#x27;button&#x27;, { name: &#x27;Add to cart&#x27; }));
+  expect(screen.getByRole(&#x27;status&#x27;)).toHaveTextContent(&#x27;1&#x27;);
+});
+</code></pre><button type="button" data-copy="vitest-2">Copy</button> <span role="status" class="copy-status"></span></details><h3>You are done when</h3><ul><li>The test finds the button by role and name.</li><li>The test fails when you remove the accessible name.</li><li>npx vitest run passes in CI.</li></ul><p class="note-box"><strong>Common failure.</strong> Querying by class name. The test then passes while the real control has no name.</p></article><article class="lab" id="jest"><h2>2. The same test in Jest</h2><p>Use Jest when your project already runs it. The Testing Library queries stay the same.</p><h3>Install</h3><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="jest-cmd">npm i -D jest jest-environment-jsdom @testing-library/dom @testing-library/user-event @testing-library/jest-dom</code></pre><button type="button" data-copy="jest-cmd">Copy</button> <span role="status" class="copy-status"></span></details><h3>Files</h3><h4>jest.config.js</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="jest-0">module.exports = {
+  testEnvironment: &#x27;jsdom&#x27;,
+  setupFilesAfterEnv: [&#x27;&lt;rootDir&gt;/jest.setup.js&#x27;],
+};
+</code></pre><button type="button" data-copy="jest-0">Copy</button> <span role="status" class="copy-status"></span></details><h4>jest.setup.js</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="jest-1">require(&#x27;@testing-library/jest-dom&#x27;);
+</code></pre><button type="button" data-copy="jest-1">Copy</button> <span role="status" class="copy-status"></span></details><h3>You are done when</h3><ul><li>npx jest runs the same assertions as the Vitest lab.</li><li>You can explain one reason to pick each runner.</li></ul><p class="note-box"><strong>Common failure.</strong> Mixing ES modules and CommonJS without a transform. Check your Jest transform setup first.</p></article><article class="lab" id="playwright-axe"><h2>3. End-to-end and accessibility tests with Playwright and axe</h2><p>Run a real browser against your page and fail the build on detectable accessibility problems.</p><h3>Install</h3><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="playwright-axe-cmd">npm i -D @playwright/test @axe-core/playwright
+npx playwright install</code></pre><button type="button" data-copy="playwright-axe-cmd">Copy</button> <span role="status" class="copy-status"></span></details><h3>Files</h3><h4>tests/a11y.spec.ts</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="playwright-axe-0">import { test, expect } from &#x27;@playwright/test&#x27;;
+import AxeBuilder from &#x27;@axe-core/playwright&#x27;;
+
+for (const scheme of [&#x27;light&#x27;, &#x27;dark&#x27;] as const) {
+  test(`home has no detectable WCAG A and AA issues (${scheme})`, async ({ page }) =&gt; {
+    await page.emulateMedia({ colorScheme: scheme });
+    await page.goto(&#x27;/&#x27;);
+    const results = await new AxeBuilder({ page })
+      .withTags([&#x27;wcag2a&#x27;, &#x27;wcag2aa&#x27;, &#x27;wcag21aa&#x27;, &#x27;wcag22aa&#x27;])
+      .analyze();
+    expect(results.violations).toEqual([]);
+  });
+}
+</code></pre><button type="button" data-copy="playwright-axe-0">Copy</button> <span role="status" class="copy-status"></span></details><h4>tests/keyboard.spec.ts</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="playwright-axe-1">import { test, expect } from &#x27;@playwright/test&#x27;;
+
+test(&#x27;the first tab stop is the skip link&#x27;, async ({ page }) =&gt; {
+  await page.goto(&#x27;/&#x27;);
+  await page.keyboard.press(&#x27;Tab&#x27;);
+  await expect(page.getByRole(&#x27;link&#x27;, { name: &#x27;Skip to content&#x27; })).toBeFocused();
+});
+</code></pre><button type="button" data-copy="playwright-axe-1">Copy</button> <span role="status" class="copy-status"></span></details><h3>You are done when</h3><ul><li>Both themes pass the axe check.</li><li>The keyboard test fails if you remove the skip link.</li><li>You also test with a keyboard and a screen reader by hand. Automated tools find only part of the issues.</li></ul><p class="note-box"><strong>Common failure.</strong> Treating a green axe run as proof of accessibility.</p></article><article class="lab" id="lighthouse-ci"><h2>4. Performance budgets with Lighthouse CI</h2><p>Stop a slow change before it ships. Assert scores and Core Web Vitals on every pull request.</p><h3>Install</h3><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="lighthouse-ci-cmd">npm i -D @lhci/cli</code></pre><button type="button" data-copy="lighthouse-ci-cmd">Copy</button> <span role="status" class="copy-status"></span></details><h3>Files</h3><h4>lighthouserc.json</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="lighthouse-ci-0">{
+  &quot;ci&quot;: {
+    &quot;collect&quot;: { &quot;url&quot;: [&quot;http://localhost:8080/&quot;], &quot;numberOfRuns&quot;: 3, &quot;startServerCommand&quot;: &quot;npx http-server -p 8080&quot; },
+    &quot;assert&quot;: {
+      &quot;assertions&quot;: {
+        &quot;categories:performance&quot;: [&quot;error&quot;, { &quot;minScore&quot;: 0.9 }],
+        &quot;categories:accessibility&quot;: [&quot;error&quot;, { &quot;minScore&quot;: 0.95 }],
+        &quot;largest-contentful-paint&quot;: [&quot;error&quot;, { &quot;maxNumericValue&quot;: 2500 }],
+        &quot;cumulative-layout-shift&quot;: [&quot;error&quot;, { &quot;maxNumericValue&quot;: 0.1 }]
+      }
+    },
+    &quot;upload&quot;: { &quot;target&quot;: &quot;temporary-public-storage&quot; }
+  }
+}
+</code></pre><button type="button" data-copy="lighthouse-ci-0">Copy</button> <span role="status" class="copy-status"></span></details><h3>You are done when</h3><ul><li>npx lhci autorun fails when LCP goes above 2.5 seconds.</li><li>You run three times and use the median.</li><li>You know lab data differs from field data from real users.</li></ul><p class="note-box"><strong>Common failure.</strong> Setting one run only. Single runs vary and cause false alarms.</p></article><article class="lab" id="storybook"><h2>5. Component stories with Storybook</h2><p>Document each state of a component and test it in isolation, including its accessibility.</p><h3>Install</h3><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="storybook-cmd">npm create storybook@latest
+npm i -D @storybook/addon-a11y</code></pre><button type="button" data-copy="storybook-cmd">Copy</button> <span role="status" class="copy-status"></span></details><h3>Files</h3><h4>Button.stories.ts</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="storybook-0">import type { Meta, StoryObj } from &#x27;@storybook/html&#x27;;
+import { expect, userEvent, within } from &#x27;storybook/test&#x27;;
+
+const meta = {
+  title: &#x27;Actions/Button&#x27;,
+  render: (args) =&gt; `&lt;button type=&quot;button&quot; ${args.disabled ? &#x27;disabled&#x27; : &#x27;&#x27;}&gt;${args.label}&lt;/button&gt;`,
+  args: { label: &#x27;Save changes&#x27;, disabled: false },
+} satisfies Meta&lt;{ label: string; disabled: boolean }&gt;;
+export default meta;
+
+type Story = StoryObj&lt;typeof meta&gt;;
+export const Default: Story = {};
+export const Disabled: Story = { args: { disabled: true } };
+export const Pressed: Story = {
+  play: async ({ canvasElement }) =&gt; {
+    const button = within(canvasElement).getByRole(&#x27;button&#x27;, { name: &#x27;Save changes&#x27; });
+    await userEvent.click(button);
+    await expect(button).toBeEnabled();
+  },
+};
+</code></pre><button type="button" data-copy="storybook-0">Copy</button> <span role="status" class="copy-status"></span></details><h3>You are done when</h3><ul><li>Every state in the component guide has a story.</li><li>The accessibility panel shows no violations.</li><li>The play function runs in the Storybook test runner.</li></ul><p class="note-box"><strong>Common failure.</strong> Stories that show only the happy path.</p></article><article class="lab" id="typescript"><h2>6. Type your component contract with TypeScript</h2><p>Make impossible states impossible to write. Types catch wrong props before the browser does.</p><h3>Install</h3><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="typescript-cmd">npm i -D typescript
+npx tsc --init --strict</code></pre><button type="button" data-copy="typescript-cmd">Copy</button> <span role="status" class="copy-status"></span></details><h3>Files</h3><h4>button.types.ts</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="typescript-0">export type ButtonVariant = &#x27;primary&#x27; | &#x27;secondary&#x27; | &#x27;danger&#x27;;
+
+type Base = { variant?: ButtonVariant; children: string };
+
+/* An icon-only button must carry a label. */
+export type ButtonProps =
+  | (Base &amp; { iconOnly?: false; ariaLabel?: string })
+  | (Omit&lt;Base, &#x27;children&#x27;&gt; &amp; { iconOnly: true; ariaLabel: string });
+
+export const defaults = { variant: &#x27;primary&#x27; } satisfies Partial&lt;Base&gt;;
+</code></pre><button type="button" data-copy="typescript-0">Copy</button> <span role="status" class="copy-status"></span></details><h4>package.json (script)</h4><details class="code-block" open><summary class="sr-only">Code</summary><pre tabindex="0"><code id="typescript-1">{
+  &quot;scripts&quot;: { &quot;typecheck&quot;: &quot;tsc --noEmit&quot; }
+}
+</code></pre><button type="button" data-copy="typescript-1">Copy</button> <span role="status" class="copy-status"></span></details><h3>You are done when</h3><ul><li>npm run typecheck fails for an icon-only button with no ariaLabel.</li><li>Variants come from one union type.</li><li>CI runs the type check.</li></ul><p class="note-box"><strong>Common failure.</strong> Using any to silence an error. Fix the type instead.</p></article>
+<h2>Sources</h2><ul class="law-src"><li><a href="https://vitest.dev/">Vitest</a></li><li><a href="https://jestjs.io/">Jest</a></li><li><a href="https://testing-library.com/">Testing Library</a></li><li><a href="https://playwright.dev/">Playwright</a></li><li><a href="https://github.com/dequelabs/axe-core-npm/tree/develop/packages/playwright">axe-core Playwright</a></li><li><a href="https://googlechrome.github.io/lighthouse-ci/">Lighthouse CI</a></li><li><a href="https://storybook.js.org/">Storybook</a></li><li><a href="https://www.typescriptlang.org/">TypeScript</a></li></ul></main><script src="../../scripts/core/atlas-core.js"></script><script src="../../scripts/core/copy-buttons.js" defer></script></body></html>

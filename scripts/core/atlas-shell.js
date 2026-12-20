@@ -34,7 +34,8 @@
       ['pages/learn/architecture.html', 'Architecture labs', '15 hands-on labs'],
       ['pages/learn/modern-css/index.html', 'Modern CSS track', '10 short lessons'],
       ['pages/learn/review.html', 'Review queue', 'Spaced practice'],
-      ['pages/learn/browser-support.html', 'Browser support', 'Baseline status'] ] },
+      ['pages/learn/browser-support.html', 'Browser support', 'Baseline status'],
+      ['pages/whats-new.html', "What's new", 'Release notes'] ] },
     { id: 'design', label: 'Design', icon: 'design', home: 'pages/design/components.html', items: [
       ['pages/design/components.html', 'Component library', '120 patterns with code'],
       ['pages/design/principles.html', 'UX principles', 'Laws and heuristics'],
@@ -50,7 +51,9 @@
       ['pages/quality/inspector.html', 'Quality inspector', 'Check a page'],
       ['pages/quality/security.html', 'Security curriculum', '20 defensive topics'],
       ['pages/quality/security-labs.html', 'Security exercises', '8 local labs'],
-      ['pages/quality/accessibility-law.html', 'Accessibility law', 'EAA, WCAG 2.2, reports'] ] },
+      ['pages/quality/accessibility-law.html', 'Accessibility law', 'EAA, WCAG 2.2, reports'],
+      ['pages/quality/ai-review.html', 'Review AI-generated UI', 'Audit pasted code'],
+      ['pages/quality/testing-labs.html', 'Testing labs', 'Vitest, Playwright, Lighthouse'] ] },
   ];
 
   const here = location.pathname.replace(/\/+$/, '');
@@ -363,6 +366,55 @@
       store.set(ACT, JSON.stringify(a.slice(-500)));
     },
   });
+
+  /* Older lesson completions have no date. Compare with a saved snapshot and log new ones as today's activity.
+     The first visit only saves the snapshot, so past progress never counts toward this week. */
+  try {
+    const raw = JSON.parse(store.get('atlas.lessons.v62') || '{}');
+    const doneIds = Object.keys(raw).filter((k2) => raw[k2] && raw[k2].done);
+    const seenRaw = store.get('atlas.activity.seen.v1');
+    if (seenRaw == null) store.set('atlas.activity.seen.v1', JSON.stringify(doneIds));
+    else {
+      const seen = new Set(JSON.parse(seenRaw));
+      const fresh = doneIds.filter((i) => !seen.has(i));
+      fresh.forEach((i) => window.AtlasActivity.log('lesson', i));
+      if (fresh.length) store.set('atlas.activity.seen.v1', JSON.stringify(doneIds));
+    }
+  } catch { /* storage blocked */ }
+
+  /* Weekly goal: active days this week against a target of 1 to 7. No loss messaging. */
+  const GOAL = 'atlas.goal.v1';
+  const dayKey = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const weekDays = () => { const n = new Date(); const off = (n.getDay() + 6) % 7; const m = new Date(n.getFullYear(), n.getMonth(), n.getDate() - off); return Array.from({ length: 7 }, (_, i) => new Date(m.getFullYear(), m.getMonth(), m.getDate() + i)); };
+  const goalTarget = () => { try { const v = parseInt(JSON.parse(store.get(GOAL) || '{}').target, 10); return v >= 1 && v <= 7 ? v : 3; } catch { return 3; } };
+  const goalState = () => { const days = weekDays(); const act = new Set(actRead().map((x) => x.d)); return { days: days.map((d) => ({ d, key: dayKey(d), on: act.has(dayKey(d)) })), target: goalTarget() }; };
+  function renderGoal(box) {
+    const g = goalState(); const n = g.days.filter((x) => x.on).length; const pct = Math.min(1, n / g.target);
+    const C = 2 * Math.PI * 28;
+    const names = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    box.className = 'goal-card';
+    box.innerHTML = `<svg class="goal-ring" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="28" fill="none" stroke="var(--border)" stroke-width="6"/><circle cx="32" cy="32" r="28" fill="none" stroke="var(--primary)" stroke-width="6" stroke-linecap="round" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${(C * (1 - pct)).toFixed(1)}" transform="rotate(-90 32 32)"/></svg>
+      <div class="goal-body"><h2 class="goal-title">Your weekly goal</h2><p class="goal-text">${n >= g.target ? `Goal reached. ${n} of ${g.target} days this week.` : `${n} of ${g.target} days this week.`}</p>
+      <ul class="goal-days" aria-label="Days this week">${g.days.map((x, i) => `<li class="${x.on ? 'on' : ''}"><span aria-hidden="true">${names[i][0]}</span><span class="sr-only">${names[i]}${x.on ? ', active' : ''}</span></li>`).join('')}</ul>
+      <label class="goal-set">Days per week <select>${[1, 2, 3, 4, 5, 6, 7].map((v) => `<option${v === g.target ? ' selected' : ''}>${v}</option>`).join('')}</select></label></div>`;
+    box.querySelector('select').addEventListener('change', (e) => { store.set(GOAL, JSON.stringify({ target: +e.target.value })); renderGoal(box); });
+  }
+  window.AtlasGoal = Object.freeze({ state: goalState, render: renderGoal });
+  doc.querySelectorAll('[data-weekly-goal]').forEach(renderGoal);
+
+  /* Footer: version, update date, what's new and a prefilled problem report. */
+  const VERSION = '9.0';
+  const UPDATED = '19 Dec 2026';
+  const REPO = 'https://github.com/ASHQEELA/frontend_atlas';
+  (function footer() {
+    const href = /^https?:/.test(location.href) ? location.href : location.pathname;
+    const title = encodeURIComponent(`Problem on: ${doc.title}`);
+    const body = encodeURIComponent(`Page: ${href}\n\nWhat happened:\n\nWhat you expected:\n\nBrowser and device:\n`);
+    const html = `<p>Frontend Atlas ${VERSION}. Updated ${UPDATED}. <a href="${U('pages/whats-new.html')}">What's new</a>. <a href="${REPO}/issues/new?title=${title}&body=${body}" rel="noopener" target="_blank">Report a problem<span class="sr-only"> (opens GitHub in a new tab)</span></a>. <a href="${U('pages/certificate.html')}">Self-study certificate</a>.</p>`;
+    const existing = doc.querySelector('.site-footer');
+    if (existing) { const p = doc.createElement('p'); p.className = 'atlas-foot-line'; p.innerHTML = html.slice(3, -4); existing.append(p); return; }
+    const f = doc.createElement('footer'); f.className = 'atlas-foot'; f.innerHTML = html; doc.body.append(f);
+  })();
 
   /* Baseline chips on older lesson pages. */
   const file = here.split('/').pop();
