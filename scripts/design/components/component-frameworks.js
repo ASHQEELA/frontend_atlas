@@ -9,7 +9,13 @@
   const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const list = (s) => String(s || '').split(/;|,|\bor\b/i).map((x) => x.trim()).filter(Boolean);
 
-  function pretty(html) {
+  /* Parse and serialise so implied end tags (option, li, p) are written out. Vue and Svelte need them. */
+  function normalise(html) {
+    try { return new DOMParser().parseFromString(html, 'text/html').body.innerHTML; } catch (e) { return html; }
+  }
+
+  function pretty(html0) {
+    const html = normalise(html0);
     const parts = html.replace(/>\s+</g, '><').replace(/></g, '>\n<').split('\n');
     let depth = 0; const out = [];
     for (const raw of parts) {
@@ -57,14 +63,14 @@
     const N = pascal(item.id);
     const body = addAttr(pretty(item.html), ':data-variant="variant"').map((l) => '  ' + l).join('\n');
     const props = [m.variants.length ? `variant?: ${N}Variant` : 'variant?: string'].concat(m.bools.map(([n]) => `${n}?: boolean`));
-    return `<script setup lang="ts">\n${m.variants.length ? `import type { ${N}Variant } from './${item.id}.types';\n` : ''}withDefaults(defineProps<{ ${props.join('; ')} }>(), { variant: '${m.first}' });\n</script>\n\n<template>\n${body}\n</template>\n`;
+    return `<script setup lang="ts">\n${m.variants.length ? `import type { ${N}Variant } from './${item.id}.types';\n` : ''}withDefaults(defineProps<{ ${props.join('; ')} }>(), { variant: '${m.first}' });\n<\/script>\n\n<template>\n${body}\n</template>\n`;
   }
 
   function svelte(item, m) {
     const N = pascal(item.id);
     const body = addAttr(pretty(item.html), 'data-variant={variant}').join('\n');
     const props = ['variant = \'' + m.first + '\''].concat(m.bools.map(([n]) => `${n} = false`));
-    return `<script lang="ts">\n  ${m.variants.length ? `import type { ${N}Props } from './${item.id}.types';\n  ` : ''}let { ${props.join(', ')} }${m.variants.length ? `: ${N}Props` : ''} = $props();\n</script>\n\n${body}\n`;
+    return `<script lang="ts">\n  ${m.variants.length ? `import type { ${N}Props } from './${item.id}.types';\n  ` : ''}let { ${props.join(', ')} }${m.variants.length ? `: ${N}Props` : ''} = $props();\n<\/script>\n\n${body}\n`;
   }
 
   function wc(item, m) {

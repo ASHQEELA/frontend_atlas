@@ -7,6 +7,8 @@ def build():
     for folder,exts in [('pages',{'.html'}),('scripts',{'.js'}),('styles',{'.css'}),('design-system',{'.css'}),('assets',{'.svg','.png','.jpg','.webp','.woff2'}),('data',{'.json'})]:
         files.extend(p.relative_to(ROOT).as_posix() for p in (ROOT/folder).rglob('*') if p.is_file() and p.suffix in exts)
     paths=json.dumps(sorted(set(files)),indent=2)
+    import re as _re
+    _a=ROOT/'scripts/learn/academy-offline.js'; _t=_a.read_text(encoding='utf-8'); _a.write_text(_re.sub(r"version=prefix\+'[0-9.]+'","version=prefix+'9.0.0'",_t),encoding='utf-8')
     (ROOT/'atlas-offline.js').write_text('''/* Frontend Atlas opt-in static offline pack. No API requests or user data cached. */
 const PREFIX='frontend-atlas-offline-', CACHE=PREFIX+'9.0.0';
 const FILES='''+paths+''';

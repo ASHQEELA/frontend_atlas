@@ -68,7 +68,7 @@
 .ch-frame{display:block;width:100%;height:260px;border:0;background:#fff}
 .ch-sol pre{overflow:auto;background:#1F1A14;color:#EDE6D6;padding:12px;border-radius:10px}
 .btn-primary,.btn-quiet{min-height:44px;padding:8px 16px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--primary)}
-.btn-primary{background:var(--primary);color:var(--on-primary,#fff)}
+.btn-primary{background:var(--primary);color:var(--text-on-primary,#fff)}
 .btn-quiet{background:transparent;color:var(--text);border-color:var(--border)}
 @media (max-width:860px){.ch-layout{grid-template-columns:minmax(0,1fr)}.ch-list{position:static;max-height:none;grid-auto-flow:column;grid-auto-columns:minmax(12rem,1fr);overflow-x:auto;padding-bottom:6px}}
 
@@ -108,7 +108,7 @@
 /* Framework tabs */
 #fw-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
 #fw-tabs [role=tab]{min-height:44px;padding:6px 14px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;cursor:pointer}
-#fw-tabs [role=tab][aria-selected=true]{background:var(--primary);color:var(--on-primary,#fff);border-color:var(--primary)}
+#fw-tabs [role=tab][aria-selected=true]{background:var(--primary);color:var(--text-on-primary,#fff);border-color:var(--primary)}
 #fw-panel pre{max-height:24rem;overflow:auto}
 
 /* AI review, labs */
@@ -131,3 +131,4 @@
 .learn-main .btn-primary:hover:not(:disabled){background:var(--primary-hover,var(--primary))}
 .learn-main .btn-primary:disabled{opacity:.55;cursor:not-allowed}
 .learn-main .btn-quiet{background:transparent;color:var(--text);border:1px solid var(--border-control,var(--border))}
+.cf .eyebrow,.cf-fine,.cf-date{text-align:center}

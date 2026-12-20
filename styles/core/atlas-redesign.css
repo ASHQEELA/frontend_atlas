@@ -285,7 +285,7 @@ progress{accent-color:var(--primary)}
 .goal-text{margin:0 0 8px}
 .goal-days{display:flex;gap:6px;list-style:none;margin:0 0 8px;padding:0}
 .goal-days li{width:28px;height:28px;border-radius:50%;border:1px solid var(--border-control,var(--border));display:grid;place-items:center;font-size:.75rem;color:var(--text)}
-.goal-days li.on{background:var(--primary);border-color:var(--primary);color:var(--on-primary,#fff)}
+.goal-days li.on{background:var(--primary);border-color:var(--primary);color:var(--text-on-primary,#fff)}
 .goal-set{display:flex;gap:8px;align-items:center;font-size:.875rem}
 .goal-set select{min-height:44px;padding:4px 8px;border:1px solid var(--border-control,var(--border));border-radius:8px;background:var(--surface);color:var(--text);font:inherit}
 
@@ -293,3 +293,32 @@ progress{accent-color:var(--primary)}
 .atlas-foot{max-width:72rem;margin:48px auto 0;padding:16px;border-top:1px solid var(--border);font-size:.875rem;color:var(--text-2,inherit)}
 .atlas-foot p,.atlas-foot-line{margin:0}.atlas-foot a{min-height:24px;display:inline-block}
 .atlas-foot-line a{color:inherit}
+
+/* Dark mode: demo and sample boxes with fixed backgrounds pin their own text colour. */
+.phase3-banner,.state-rule,.motion-demo,.layout-tile,.box-outer,.file-row,#scroll-object,[id^="test-"][id$="-bar"]{color:#2A2118}
+.phase3-banner *,.state-rule *,.layout-tile *{color:#2A2118}
+#box-content{color:#F3EBDD}
+.access-main p{color:#CFC3AF}
+.state-rule span{color:#2A2118}
+.price-mini.featured,.price-mini.featured *{color:#E3DACA}
+.swatches>div:nth-child(1) small{color:#F3EBDD}
+.swatches>div:nth-child(2) span,.swatches>div:nth-child(3) span,.swatches>div:nth-child(4) span,.swatches>div:nth-child(5) span{color:#2A2118}
+.file-row i{color:#7A4A3E}.file-row i.file-blue,.file-blue{color:#3F5F7D}
+.motion-reveal span{color:#54483A}
+.access-badge span{color:#E3DACA}
+.studio-object,.studio-object *{color:#fff!important}
+.ds-pass{color:var(--success)}
+.ds-code,pre.ds-code{background:#1F1A14;color:#EDE6D6}.ds-code code,#ds-code{color:inherit}
+.cl-button.vb-danger,#vb-delete{color:var(--error)!important}
+:where(button,input,select,textarea){color:inherit}
+:where(p,li,td,th,dd) code{overflow-wrap:anywhere}
+
+/* Dark mode: state backgrounds that were hard-coded light now follow the theme. */
+:root #arch-links a[aria-current=true],:root .ia-branches>div.active,:root .atomic-tree [data-atomic].atomic-active{background:var(--surface-selected);color:var(--text)}
+:root #arch-links a[aria-current=true] *,:root .ia-branches>div.active *,:root .atomic-tree [data-atomic].atomic-active *{color:var(--text)}
+.vb-canvas,.visual-announcement,.visual-booking,.chat-bubble.right,.studio-scroll .scroll-object,.pyramid>div{color:#2A2118}
+.vb-canvas *:where(p,h1,h2,h3,span,li){color:inherit}
+:root .flow-list li.active button span{color:var(--text-on-primary)}
+:root .cl-code pre,:root .guide-detail pre,:root .ds-code,:root .pg-console pre,:root .cl-docs pre,:root .vb-bottom pre,:root .studio-main pre,:root .pg-frameworks pre,:root .pg-code-panel textarea{background:#1F1A14;color:#EDE6D6}
+:root .cl-code pre *,:root .guide-detail pre *{color:inherit}
+:root .learn-main button[aria-pressed=true]{background:var(--surface-selected);color:var(--text);border-color:var(--primary)}
