@@ -100,6 +100,12 @@ def ai_review():
 
 
 NEW = [
+ ('21 Dec 2026', 'Atlas 10.0', [
+   'Engineering track: 19 modules and 192 lessons in six tracks. Runtime and platform, architecture, delivery, verification, modern capabilities and professional practice.',
+   'Every module has a lesson inventory with canonical IDs, a practical lab, a competency outcome, prerequisites, caveats and sources. Full lesson text is still to come.',
+   'Ten interactive labs: event loop, rendering pipeline, state machine, network failure, bundle explorer, observability, accessibility patterns, PWA cache, AI interaction and graphics capability.',
+   'Learning sequence, priority groups, six capstone projects, the 12 part lesson specification and a 29 item source register with a review date.',
+   'Dark mode fixes: native controls, lesson toggles, demo boxes and code blocks keep readable text in both themes.']),
  ('19 Dec 2026', 'Atlas 9.0', [
    'Modern CSS track with 10 lessons: anchor positioning, :has(), @scope, @starting-style, light-dark() and oklch(), field-sizing, container style queries, viewport and line units, :open and :user-invalid, subgrid.',
    'Baseline badges on lessons and a Browser support page with 23 features.',

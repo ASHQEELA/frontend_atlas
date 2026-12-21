@@ -112,6 +112,8 @@ def main():
     write('pages/quality/ai-review.html', more.ai_review())
     write('pages/whats-new.html', more.whats_new())
     write('pages/certificate.html', more.certificate())
+    import build_expansion
+    build_expansion.main()
     print('feature pages built')
 
 

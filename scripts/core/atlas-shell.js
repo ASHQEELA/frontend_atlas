@@ -33,6 +33,8 @@
       ['pages/learn/lessons.html', 'Individual lessons', '45 short lessons'],
       ['pages/learn/architecture.html', 'Architecture labs', '15 hands-on labs'],
       ['pages/learn/modern-css/index.html', 'Modern CSS track', '10 short lessons'],
+      ['pages/learn/expansion/index.html', 'Engineering track', '19 modules, 192 lessons'],
+      ['pages/learn/expansion/labs.html', 'Engineering labs', '10 interactive labs'],
       ['pages/learn/review.html', 'Review queue', 'Spaced practice'],
       ['pages/learn/browser-support.html', 'Browser support', 'Baseline status'],
       ['pages/whats-new.html', "What's new", 'Release notes'] ] },

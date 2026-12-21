@@ -1,0 +1,589 @@
+{
+ "tracks": {
+  "A": "Runtime & Web Platform",
+  "B": "Application & Data Architecture",
+  "C": "Delivery, Operations & Reliability",
+  "D": "Quality, Security & Inclusive Verification",
+  "E": "Modern Browser Capabilities",
+  "F": "Product, Design Engineering & Professional Practice"
+ },
+ "modules": [
+  {
+   "id": "A1",
+   "track": "A",
+   "title": "JavaScript Runtime, Language Semantics & Concurrency",
+   "why": "Framework fluency is not a substitute for understanding the runtime. Learners need to reason about scheduling, execution, memory and asynchronous work.",
+   "lessons": [
+    "Execution contexts, lexical environments, scope chain and closures.",
+    "Call stack, heap, job queues, tasks and microtasks; event-loop checkpoints and run-to-completion.",
+    "Promises, async/await, error propagation, cancellation patterns and unhandled rejections.",
+    "Agents, realms, workers and message passing; structured clone, transferables and shared memory concepts.",
+    "Garbage collection concepts, object reachability, retained references, detached DOM and memory leaks.",
+    "Concurrency versus parallelism; cooperative scheduling, yielding and main-thread responsiveness.",
+    "Modules, module loading, dynamic import and top-level await implications.",
+    "Runtime debugging with breakpoints, async stack traces, heap snapshots and performance profiles."
+   ],
+   "lab": "Build a task-queue visualizer that shows synchronous execution, promise callbacks, timers and rendering opportunities. Then move a CPU-heavy operation into a Worker and compare responsiveness.",
+   "outcome": "Predict and explain execution order, isolate expensive work, diagnose a retained-memory leak and design cancellation-safe asynchronous code.",
+   "priority": "High"
+  },
+  {
+   "id": "A2",
+   "track": "A",
+   "title": "Browser Rendering Pipeline & Platform Internals",
+   "why": "v3 mentions browser internals and performance, but the curriculum needs a coherent browser-pipeline mental model connecting DOM/CSSOM to pixels and input latency.",
+   "lessons": [
+    "Navigation lifecycle: URL, DNS, connection, TLS, HTTP, response and document parsing.",
+    "HTML parser, DOM construction, CSS parsing, CSSOM and render-blocking resources.",
+    "Style calculation, layout, paint, rasterization and compositing; what triggers each stage.",
+    "Critical rendering path, preload scanner, resource priority, fonts and image loading.",
+    "Main thread, compositor thread, raster workers and GPU responsibilities at a conceptual level.",
+    "Layout thrashing, forced synchronous layout, long tasks, long animation frames and jank.",
+    "Input pipeline, event handling, requestAnimationFrame and rendering opportunities.",
+    "Browser storage and lifecycle: cookies, local/session storage, IndexedDB, Cache API and quota.",
+    "Service worker lifecycle and fetch interception; browser process boundaries at an introductory level.",
+    "DevTools Performance, Rendering, Memory, Network and Application panels."
+   ],
+   "lab": "Profile a deliberately slow page. Identify a render-blocking resource, a forced-layout loop and a long task; fix each and record before/after evidence.",
+   "outcome": "Explain why a page is slow or visually unstable and connect a user-visible symptom to the browser work causing it.",
+   "priority": "High"
+  },
+  {
+   "id": "A3",
+   "track": "A",
+   "title": "Advanced CSS Architecture & Responsive Systems",
+   "why": "v3 covers CSS layout and responsive engineering, but the modern CSS platform deserves deeper lessons on scalable composition and runtime behavior.",
+   "lessons": [
+    "Cascade origins, specificity, inheritance, @layer and predictable cascade architecture.",
+    "Custom properties as design tokens; typed properties with @property and token fallback strategies.",
+    "Container queries, container query units and component-level responsive behavior.",
+    "Grid subgrid, intrinsic sizing, min/max/clamp, aspect-ratio and advanced layout constraints.",
+    "Logical properties, writing modes, RTL-aware layout and internationalized component geometry.",
+    "Modern selectors such as :has(), :is(), :where() and :focus-visible; progressive enhancement.",
+    "CSS nesting, scopes and component style boundaries; trade-offs with CSS Modules and utility CSS.",
+    "Scroll-driven animations and view-transition styling, with feature detection and fallbacks.",
+    "CSS containment, content-visibility and rendering containment; when they help and when they harm.",
+    "Debugging computed styles, stacking contexts, containing blocks, overflow and compositing."
+   ],
+   "lab": "Build a responsive component library using container queries, cascade layers, logical properties and tokens. Test it in narrow containers, RTL and zoomed layouts.",
+   "outcome": "Design CSS systems that remain understandable as component count, languages and viewport contexts grow.",
+   "priority": "High"
+  },
+  {
+   "id": "A4",
+   "track": "A",
+   "title": "Advanced TypeScript & Type Modeling",
+   "why": "TypeScript basics belong in foundations; production-level type modeling needs its own progressive sequence.",
+   "lessons": [
+    "Type inference, narrowing, control-flow analysis and exhaustiveness checking.",
+    "Generics, constraints, defaults and variance concepts.",
+    "keyof, indexed access, typeof, satisfies and utility types.",
+    "Mapped, conditional, template-literal and recursive types; infer patterns.",
+    "Discriminated unions for UI states, network results and workflow states.",
+    "Branded/opaque types for identifiers and domain values.",
+    "Type-safe API clients, schema validation at runtime and the static/runtime boundary.",
+    "Typing React component APIs, polymorphic components, refs and event handlers.",
+    "Declaration files, module resolution, project references and library authoring.",
+    "Type-level testing, compiler performance and avoiding unreadable type puzzles."
+   ],
+   "lab": "Model a multi-step checkout or booking workflow with discriminated unions and typed API responses. Add runtime validation for untrusted JSON.",
+   "outcome": "Create expressive types that prevent invalid states without pretending compile-time types validate external data.",
+   "priority": "High"
+  },
+  {
+   "id": "B1",
+   "track": "B",
+   "title": "Advanced State Architecture & State Machines",
+   "why": "State design exists in v3, but professional applications need explicit ownership, persistence, synchronization and transition modeling.",
+   "lessons": [
+    "State taxonomy: ephemeral UI, domain/client, server/cache, URL/navigation, form and persisted state.",
+    "Single source of truth, derived state, normalization and avoiding duplicated state.",
+    "State ownership, lifting, composition, reducers and context boundaries.",
+    "Finite state machines, statecharts, guards, actions, parallel states and invoked services.",
+    "Modeling asynchronous workflows: idle, loading, success, empty, error, retrying and cancelled.",
+    "URL as state: query parameters, deep links, browser history and shareable filters.",
+    "Server-state caching: freshness, staleness, invalidation, refetching, deduplication and garbage collection.",
+    "Optimistic updates, rollback, conflict handling and reconciliation with server truth.",
+    "Cross-tab communication with BroadcastChannel and storage events; synchronization limits.",
+    "Undo/redo, command history, drafts, autosave and state persistence migrations."
+   ],
+   "lab": "Build a project-management board with URL-synced filters, optimistic edits, undo/redo and a state machine for create/edit/publish flows.",
+   "outcome": "Choose the right state owner and model complex workflows so impossible UI states are difficult to represent.",
+   "priority": "High"
+  },
+  {
+   "id": "B2",
+   "track": "B",
+   "title": "Distributed UI, Asynchronous Data & Resilience",
+   "why": "Browser clients participate in distributed systems: networks fail, requests race, caches become stale and multiple users change shared data.",
+   "lessons": [
+    "Latency, partial failure, network variability and offline transitions.",
+    "Race conditions from overlapping requests; stale response suppression and request cancellation.",
+    "Timeouts, bounded retries, exponential backoff, jitter and retry budgets.",
+    "Idempotency keys and safe retry semantics for user-triggered mutations.",
+    "Optimistic concurrency, version numbers, ETags and conditional requests.",
+    "Eventual consistency, stale-while-revalidate and reconciliation UX.",
+    "Pagination, cursor consistency, infinite loading and backpressure.",
+    "WebSocket/SSE lifecycle, reconnect strategies, heartbeat, ordering and duplicate events.",
+    "Conflict resolution for collaborative editing; basic CRDT/OT concepts and when not to implement them.",
+    "Graceful degradation, offline queues, user-visible sync state and failure recovery."
+   ],
+   "lab": "Create a network-failure simulator for a CRUD interface. Inject latency, duplicate responses, out-of-order responses and dropped connections; implement robust behavior.",
+   "outcome": "Build interfaces that remain understandable and safe under slow, duplicated, stale or failed network operations.",
+   "priority": "High"
+  },
+  {
+   "id": "B3",
+   "track": "B",
+   "title": "API Contracts, Data Fetching & Integration Design",
+   "why": "v3 already covers API integration. This expansion focuses on contract discipline and the frontend/backend boundary at scale.",
+   "lessons": [
+    "REST resource modeling, HTTP semantics, status codes, caching headers and conditional requests.",
+    "OpenAPI as a contract; generated clients, schema drift and compatibility checks.",
+    "GraphQL schema, query shape, fragments, pagination, normalized cache trade-offs and persisted queries.",
+    "Runtime schemas and validation at trust boundaries; serialization and date/time pitfalls.",
+    "Error taxonomy, problem details, field errors and stable error identifiers.",
+    "Request deduplication, batching, waterfalls, parallel loading and dependency-aware loading.",
+    "API versioning, deprecation, feature negotiation and backwards-compatible frontend releases.",
+    "Mock servers, contract tests and consumer-driven compatibility checks.",
+    "File upload/download, resumable transfers, progress, content types and upload security.",
+    "Data fetching in SSR/SSG/CSR and hydration boundaries."
+   ],
+   "lab": "Implement one feature twice: once against a handwritten mock and once against an OpenAPI-generated client. Add contract tests that fail on schema drift.",
+   "outcome": "Design a typed and observable API integration that handles contract changes and failure states deliberately.",
+   "priority": "High"
+  },
+  {
+   "id": "C1",
+   "track": "C",
+   "title": "Frontend Build Systems, Bundling & Monorepos",
+   "why": "Deployment is present in v3, but build tooling is its own engineering domain: it controls module resolution, output shape, development speed and production behavior.",
+   "lessons": [
+    "Package managers, lockfiles, semantic versioning and dependency graph fundamentals.",
+    "ES modules, CommonJS interoperability, module resolution and package exports.",
+    "Bundling versus native ESM; transforms, transpilation, minification and source maps.",
+    "Tree shaking, side effects, chunk splitting, dynamic imports and preload behavior.",
+    "Vite/Rolldown, Webpack, Rollup and esbuild: roles and trade-offs, not tool trivia.",
+    "Development dependency pre-bundling and hot module replacement.",
+    "Asset pipelines: CSS, fonts, images, SVG, WASM and worker assets.",
+    "Monorepo concepts: workspaces, package boundaries, shared configuration and dependency constraints.",
+    "Build caching, remote cache concepts, incremental builds and reproducibility.",
+    "Bundle analysis, dependency audits, license inventory and software bill of materials."
+   ],
+   "lab": "Create a small workspace with an app and shared component package. Measure cold/warm builds, inspect chunks and fix an accidental duplicate dependency.",
+   "outcome": "Explain and optimize the path from source modules to deployable assets; maintain a reproducible multi-package frontend.",
+   "priority": "High"
+  },
+  {
+   "id": "C2",
+   "track": "C",
+   "title": "CI/CD, Release Engineering & Deployment Operations",
+   "why": "v3 includes deployment and production, but learners need a complete release lifecycle rather than a final hosting step.",
+   "lessons": [
+    "Environment strategy: local, preview, staging and production; configuration separation.",
+    "CI pipeline stages: install, lint, typecheck, unit tests, build, E2E and artifact promotion.",
+    "Build artifacts, immutable assets, content hashes and cache-control strategy.",
+    "Preview deployments, review apps and safe handling of preview secrets.",
+    "Feature flags, progressive delivery, canary releases and kill switches.",
+    "Database/API compatibility during staggered frontend/backend deployments.",
+    "Rollback, roll-forward, release notes and deployment verification.",
+    "Static hosting/CDN behavior, redirects, headers, edge caching and invalidation.",
+    "Secrets handling, CI permissions, dependency pinning and supply-chain protections.",
+    "Release checklists, change risk, ownership and post-deploy smoke tests."
+   ],
+   "lab": "Build a CI pipeline that blocks a release on failed type checks, tests, accessibility checks or bundle budgets; deploy previews and demonstrate rollback.",
+   "outcome": "Ship repeatable releases with traceable artifacts, controlled risk and a tested recovery path.",
+   "priority": "High"
+  },
+  {
+   "id": "C3",
+   "track": "C",
+   "title": "Frontend Observability, Performance Monitoring & Reliability",
+   "why": "Performance and debugging exist in v3, but observability should connect user experience, application errors and release health.",
+   "lessons": [
+    "Observability concepts: metrics, logs, traces, events and context correlation.",
+    "Real User Monitoring versus synthetic monitoring; field data versus lab data.",
+    "Core Web Vitals: LCP, INP and CLS; field percentiles and segmentation.",
+    "Custom performance marks, navigation/resource timing and user-journey measurements.",
+    "Error boundaries, global error capture, unhandled promise rejection and source-map symbolication.",
+    "Frontend-to-backend trace context and correlation IDs; privacy and sampling.",
+    "Session replay trade-offs, redaction, consent and sensitive-data minimization.",
+    "Release health, error budgets, alert thresholds and regression detection.",
+    "Performance budgets for JS, CSS, images, fonts, long tasks and route transitions.",
+    "Incident triage: reproduce, scope, mitigate, communicate, verify and learn."
+   ],
+   "lab": "Instrument a demo application with Web Vitals, route-level errors and release tags. Introduce a regression and identify which release and route caused it.",
+   "outcome": "Use production evidence to prioritize and diagnose user-impacting problems without collecting unnecessary personal data.",
+   "priority": "High"
+  },
+  {
+   "id": "D1",
+   "track": "D",
+   "title": "Advanced Testing Strategy & Test Architecture",
+   "why": "Testing exists in v3. This module adds the missing layers needed to trust complex, evolving interfaces.",
+   "lessons": [
+    "Test pyramid and test portfolio: unit, component, integration, contract, E2E and exploratory.",
+    "Test design: equivalence classes, boundaries, state transitions and risk-based prioritization.",
+    "Browser automation with Playwright: fixtures, projects, browser/device matrices and trace viewer.",
+    "Network mocking, deterministic test data, clock control and failure injection.",
+    "Visual regression: screenshot baselines, dynamic-region masking and review discipline.",
+    "Accessibility automation plus manual keyboard and assistive-technology checks.",
+    "Contract testing and API compatibility in CI.",
+    "Mutation testing and test quality; flaky test diagnosis and quarantine policy.",
+    "Performance regression tests and budgets; limitations of lab thresholds.",
+    "Test data isolation, parallelism, cleanup and CI execution strategy."
+   ],
+   "lab": "Build a cross-browser test suite for a multistep form. Include API mocks, keyboard-only flows, visual snapshots and failure-state tests.",
+   "outcome": "Choose tests based on risk and produce reliable, actionable evidence instead of maximizing test count.",
+   "priority": "High"
+  },
+  {
+   "id": "D2",
+   "track": "D",
+   "title": "Security Engineering, Threat Modeling & Supply Chain",
+   "why": "v3 contains frontend security and a 20-topic defensive catalogue. This module turns those topics into a systematic secure-development process.",
+   "lessons": [
+    "Trust boundaries, data classification, attack surface mapping and threat modeling.",
+    "Secure defaults, least privilege and server-side authorization as the source of truth.",
+    "XSS contexts, safe DOM APIs, output encoding and sanitization boundaries.",
+    "Content Security Policy, nonce/hash deployment, Trusted Types and reporting.",
+    "CSRF, cookie attributes, SameSite, CORS and origin boundaries.",
+    "OAuth/OIDC browser flows, Authorization Code with PKCE, redirect validation and session lifecycle.",
+    "Token storage trade-offs, refresh strategy, logout and revocation behavior.",
+    "Dependency and build-chain risks: lockfiles, provenance, SBOM, package review and compromised maintainer scenarios.",
+    "Third-party scripts, tag managers, iframe sandboxing, postMessage origin checks and supply-chain exposure.",
+    "Secure file handling, URL navigation, open redirects and browser storage threat model.",
+    "Security headers, HTTPS, HSTS, permissions policy and secure deployment configuration.",
+    "OWASP ASVS-based verification, vulnerability triage and remediation evidence."
+   ],
+   "lab": "Use a deliberately vulnerable local demo app and an ASVS-inspired checklist. Fix issues in a branch, add regression tests and document the threat model.",
+   "outcome": "Translate a threat model into testable controls and verify security without probing unauthorized systems.",
+   "priority": "High"
+  },
+  {
+   "id": "D3",
+   "track": "D",
+   "title": "Accessibility Conformance & Assistive Technology Verification",
+   "why": "Accessibility already exists in v3; the missing part is a repeatable verification curriculum tied to WCAG and established interaction patterns.",
+   "lessons": [
+    "WCAG 2.2 structure, conformance levels, success criteria and non-interference.",
+    "Semantic HTML first; accessible names, descriptions, roles, states and properties.",
+    "WAI-ARIA Authoring Practices patterns: dialog, combobox, menu, tabs, accordion, grid and tree.",
+    "Keyboard interaction models, roving tabindex, focus order, focus restoration and focus visibility.",
+    "Screen reader testing concepts across representative browser/AT combinations.",
+    "Zoom, reflow, text spacing, high contrast, reduced motion and pointer alternatives.",
+    "Accessible forms, validation summaries, error identification and status announcements.",
+    "Automated checks versus manual review; why scans cannot prove conformance.",
+    "Accessibility acceptance criteria in design review, component APIs and CI.",
+    "Accessibility regression testing and inclusive user research."
+   ],
+   "lab": "Implement a modal dialog and combobox using APG patterns. Test keyboard interaction, focus restoration, accessible names and at least one screen reader workflow.",
+   "outcome": "Evaluate a component against WCAG criteria and APG interaction behavior, then report both automated and manual findings.",
+   "priority": "High"
+  },
+  {
+   "id": "E1",
+   "track": "E",
+   "title": "Progressive Web Apps & Offline-First Engineering",
+   "why": "Offline and resilient experiences already appear in v3's specialist catalogue. This expands them into an end-to-end architecture.",
+   "lessons": [
+    "Web app manifest, installability, icons, display modes and update UX.",
+    "Service worker lifecycle: install, activate, update, skipWaiting and clientsClaim trade-offs.",
+    "Cache API strategies: cache-first, network-first, stale-while-revalidate and network-only.",
+    "App shell, precaching, runtime caching and cache versioning.",
+    "IndexedDB data modeling, transactions, indexes, migrations and quota handling.",
+    "Offline mutation queues, retry, idempotency and synchronization conflict UX.",
+    "Background Sync and Push API support/limitations; permission and user trust.",
+    "Connectivity is not binary: captive portals, flaky networks and stale data indicators.",
+    "Security, HTTPS requirements, storage privacy and data deletion.",
+    "PWA testing, update race conditions and fallback behavior."
+   ],
+   "lab": "Build an installable notes app that works offline, queues edits, synchronizes after reconnect and handles a conflicting server update.",
+   "outcome": "Design a resilient offline-capable application with explicit data freshness and synchronization semantics.",
+   "priority": "High"
+  },
+  {
+   "id": "E2",
+   "track": "E",
+   "title": "Browser Graphics, Creative Coding & Spatial Interfaces",
+   "why": "Specialized interfaces exist in v3, but the graphics stack and progressive enhancement strategy are not yet a structured pathway.",
+   "lessons": [
+    "SVG as a semantic/vector graphics platform: viewBox, paths, masks, filters and animation.",
+    "Canvas 2D: drawing lifecycle, high-DPI scaling, hit testing and interaction accessibility.",
+    "OffscreenCanvas and Worker-based rendering for CPU-heavy visualization.",
+    "WebGL concepts: shaders, buffers, textures, coordinate systems and GPU resource lifecycle.",
+    "WebGPU concepts: adapters, devices, command encoders, pipelines, buffers and compute.",
+    "Three.js/React Three Fiber scene graph, camera, lighting, materials and interaction.",
+    "3D asset pipelines, glTF, compression, texture budgets and loading strategies.",
+    "Spatial interaction, camera controls, picking, drag constraints and product configurators.",
+    "WebXR overview, device capability checks and graceful fallback.",
+    "Graphics performance, GPU memory, context loss, battery cost and reduced-motion/accessibility alternatives."
+   ],
+   "lab": "Build a 3D product viewer with a 2D image fallback, keyboard-accessible product options and a performance budget. Add an optional WebGPU experiment only where supported.",
+   "outcome": "Select an appropriate graphics technology and ship a usable experience when advanced graphics are unavailable.",
+   "priority": "High"
+  },
+  {
+   "id": "E3",
+   "track": "E",
+   "title": "AI-Native Frontend & Human-in-the-Loop Interfaces",
+   "why": "AI-native UI is a meaningful new capability: it changes loading, streaming, interaction, trust and error handling rather than merely adding a chat box.",
+   "lessons": [
+    "Streaming response UX: partial output, cancellation, retry and connection interruption.",
+    "Conversation state, message identity, optimistic user messages and resumable sessions.",
+    "Tool-call lifecycle: proposed, awaiting approval, executing, succeeded, failed and cancelled.",
+    "Human approval and confirmation for consequential actions.",
+    "Generative UI: rendering typed tool results as forms, tables, cards and workflows.",
+    "Structured outputs, schema validation and safe rendering of untrusted model output.",
+    "Multimodal interface states: upload, recording, transcription, image/video context and permission UX.",
+    "Latency management: partial results, skeletons, progress honesty and fallback responses.",
+    "AI safety UX: uncertainty, citations, provenance, refusal states and user correction.",
+    "Privacy, consent, retention, prompt injection boundaries and server-side authorization.",
+    "Evaluation instrumentation: task success, user correction, tool success and failure taxonomy.",
+    "Accessible streaming, live regions, focus management and reduced-motion behavior."
+   ],
+   "lab": "Build an AI-assisted support workflow where the model can suggest an action, but a human must approve before execution. Include streaming, tool status, cancellation and audit history.",
+   "outcome": "Design an AI interface that is transparent about state, protects user control and treats model output as untrusted data.",
+   "priority": "High"
+  },
+  {
+   "id": "F1",
+   "track": "F",
+   "title": "Design Engineering & Design-to-Code Systems",
+   "why": "v3 includes design systems and visual quality. This module connects design intent, implementation constraints and measurable fidelity.",
+   "lessons": [
+    "Design tokens: primitive, semantic and component tokens; naming and versioning.",
+    "Figma variables/components and mapping design decisions to implementation APIs.",
+    "Component contracts, variants, slots, composition and escape hatches.",
+    "Responsive translation: constraints and behavior rather than pixel-only handoff.",
+    "Typography, optical alignment, density, rhythm and content-driven layout.",
+    "Visual diff review, screenshot comparison and design QA workflows.",
+    "Theme architecture, contrast, dark mode and semantic color roles.",
+    "Motion tokens, interaction states and design-system motion guidance.",
+    "Documentation, contribution process, deprecation and component governance.",
+    "AI-assisted design/code workflows with human review, provenance and anti-slop quality gates."
+   ],
+   "lab": "Take a multi-screen design and implement it as a reusable component system. Record design decisions, responsive rules and a visual QA report.",
+   "outcome": "Translate design intent into maintainable components while preserving behavior, accessibility and visual quality.",
+   "priority": "High"
+  },
+  {
+   "id": "F2",
+   "track": "F",
+   "title": "Product Analytics, Experimentation & Measurement",
+   "why": "Analytics and experimentation already appear in v3's specialist catalogue; this expansion adds the engineering and statistical discipline needed to use them responsibly.",
+   "lessons": [
+    "Event taxonomy, naming conventions, schema governance and ownership.",
+    "Client-side versus server-side event collection; deduplication and identity boundaries.",
+    "Funnels, cohorts, retention and journey analysis; metric definitions.",
+    "Experiment design: hypothesis, primary metric, guardrails and eligibility.",
+    "Randomization, sample ratio mismatch, novelty effects and contamination.",
+    "Statistical uncertainty, practical significance and avoiding repeated peeking.",
+    "Feature flags and experiment assignment; exposure logging.",
+    "Privacy, consent, data minimization, retention and regional requirements.",
+    "Instrumentation QA, event debugging and analytics test fixtures.",
+    "Closing the loop: insight, decision, rollout and post-experiment monitoring."
+   ],
+   "lab": "Instrument a fictional onboarding funnel and design an A/B test with a predeclared primary metric, guardrails and a privacy review.",
+   "outcome": "Build trustworthy product measurement and distinguish evidence from attractive but misleading dashboard numbers.",
+   "priority": "High"
+  },
+  {
+   "id": "F3",
+   "track": "F",
+   "title": "Maintenance, Team Engineering & Technical Governance",
+   "why": "Production systems are maintained by teams. v3's project and governance sections should be extended with the routines that keep codebases healthy over time.",
+   "lessons": [
+    "Code review: correctness, maintainability, accessibility, security and performance.",
+    "Architecture Decision Records (ADRs), RFCs and documenting trade-offs.",
+    "Refactoring strategies, characterization tests and safe incremental change.",
+    "Technical debt classification, prioritization and cost-of-delay reasoning.",
+    "Dependency upgrades, migration plans, deprecation and compatibility matrices.",
+    "API/component versioning and change communication.",
+    "Incident response, blameless postmortems and corrective action tracking.",
+    "Documentation as a product: examples, runnable snippets and freshness checks.",
+    "Ownership boundaries, code ownership, onboarding and knowledge transfer.",
+    "Engineering metrics that avoid vanity measurement and individual surveillance."
+   ],
+   "lab": "Take a legacy component package, add characterization tests, write an ADR, perform a backward-compatible migration and publish a deprecation plan.",
+   "outcome": "Maintain a codebase through change while preserving quality, shared understanding and delivery velocity.",
+   "priority": "High"
+  }
+ ],
+ "refs": [
+  {
+   "id": "R1",
+   "title": "MDN — JavaScript execution model",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
+   "use": "Call stack, jobs, event loop and run-to-completion."
+  },
+  {
+   "id": "R2",
+   "title": "MDN — Web Workers API",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API",
+   "use": "Workers, message passing and off-main-thread computation."
+  },
+  {
+   "id": "R3",
+   "title": "web.dev — Rendering performance",
+   "url": "https://web.dev/articles/rendering-performance",
+   "use": "JavaScript, style, layout, paint and composite pipeline."
+  },
+  {
+   "id": "R4",
+   "title": "web.dev — Understand the critical path",
+   "url": "https://web.dev/learn/performance/understanding-the-critical-path",
+   "use": "Render-blocking resources and initial rendering."
+  },
+  {
+   "id": "R5",
+   "title": "Chrome DevTools — Rendering performance",
+   "url": "https://developer.chrome.com/docs/devtools/rendering/performance",
+   "use": "Frame stats, scrolling issues and Core Web Vitals tooling."
+  },
+  {
+   "id": "R6",
+   "title": "TypeScript Handbook",
+   "url": "https://www.typescriptlang.org/docs/",
+   "use": "Generics, type manipulation, narrowing and type-system fundamentals."
+  },
+  {
+   "id": "R7",
+   "title": "React — Managing state",
+   "url": "https://react.dev/learn/managing-state",
+   "use": "State structure, sharing and scaling application state."
+  },
+  {
+   "id": "R8",
+   "title": "React — Scaling up with reducer and context",
+   "url": "https://react.dev/learn/scaling-up-with-reducer-and-context",
+   "use": "Complex state logic and context distribution."
+  },
+  {
+   "id": "R9",
+   "title": "TanStack Query — Query invalidation",
+   "url": "https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation",
+   "use": "Cache staleness, invalidation and refetching."
+  },
+  {
+   "id": "R10",
+   "title": "TanStack Query — Optimistic updates",
+   "url": "https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates",
+   "use": "Optimistic UI patterns and mutation lifecycle."
+  },
+  {
+   "id": "R11",
+   "title": "Vite — Dependency pre-bundling",
+   "url": "https://vite.dev/guide/dep-pre-bundling",
+   "use": "Development dependency optimization and linked dependencies."
+  },
+  {
+   "id": "R12",
+   "title": "Vite — Building for production",
+   "url": "https://vite.dev/guide/build.html",
+   "use": "Chunking strategy and dynamic import load-error handling."
+  },
+  {
+   "id": "R13",
+   "title": "Playwright — Network",
+   "url": "https://playwright.dev/docs/network",
+   "use": "Network mocking, interception and WebSocket testing."
+  },
+  {
+   "id": "R14",
+   "title": "Playwright — Accessibility testing",
+   "url": "https://playwright.dev/docs/accessibility-testing",
+   "use": "Automated checks and the need for manual accessibility assessment."
+  },
+  {
+   "id": "R15",
+   "title": "Playwright — Projects",
+   "url": "https://playwright.dev/docs/test-projects",
+   "use": "Cross-browser and device project configuration."
+  },
+  {
+   "id": "R16",
+   "title": "Playwright — Trace Viewer",
+   "url": "https://playwright.dev/docs/trace-viewer-intro",
+   "use": "Action-by-action diagnosis of test runs."
+  },
+  {
+   "id": "R17",
+   "title": "OpenTelemetry JavaScript",
+   "url": "https://opentelemetry.io/docs/languages/js/",
+   "use": "Telemetry APIs/SDKs and current browser instrumentation maturity caveat."
+  },
+  {
+   "id": "R18",
+   "title": "W3C — WCAG 2.2",
+   "url": "https://www.w3.org/TR/WCAG22/",
+   "use": "Normative accessibility success criteria."
+  },
+  {
+   "id": "R19",
+   "title": "W3C WAI — ARIA Authoring Practices Guide",
+   "url": "https://www.w3.org/WAI/ARIA/apg/patterns/",
+   "use": "Established keyboard and widget interaction patterns."
+  },
+  {
+   "id": "R20",
+   "title": "OWASP — Web Frontend Security Cheat Sheet",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Web_Frontend_Security_Cheat_Sheet.html",
+   "use": "Treat client, API and browser data as untrusted; server-side security boundaries."
+  },
+  {
+   "id": "R21",
+   "title": "OWASP — Application Security Verification Standard",
+   "url": "https://owasp.org/www-project-application-security-verification-standard/",
+   "use": "Verifiable application security requirements."
+  },
+  {
+   "id": "R22",
+   "title": "OWASP Cheat Sheet Series",
+   "url": "https://cheatsheetseries.owasp.org/",
+   "use": "CSP, CSRF, XSS, OAuth, session, supply-chain and related controls."
+  },
+  {
+   "id": "R23",
+   "title": "MDN — Service Worker API",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
+   "use": "Service worker lifecycle and offline request handling."
+  },
+  {
+   "id": "R24",
+   "title": "MDN — IndexedDB API",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API",
+   "use": "Structured transactional browser storage."
+  },
+  {
+   "id": "R25",
+   "title": "MDN — View Transition API",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+   "use": "Document and same-document view transitions; check support."
+  },
+  {
+   "id": "R26",
+   "title": "MDN — WebGPU API",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API",
+   "use": "GPU compute and rendering; limited availability requires fallback."
+  },
+  {
+   "id": "R27",
+   "title": "IETF RFC 9700 — OAuth 2.0 Security Best Current Practice",
+   "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
+   "use": "Current OAuth security guidance including PKCE and redirect handling."
+  },
+  {
+   "id": "R28",
+   "title": "IETF RFC 10017 — OAuth 2.0 for Browser-Based Applications",
+   "url": "https://www.rfc-editor.org/rfc/rfc10017.html",
+   "use": "Browser-app OAuth threat models and architecture guidance."
+  },
+  {
+   "id": "R29",
+   "title": "AI SDK — Streaming foundations",
+   "url": "https://ai-sdk.dev/docs/foundations/streaming",
+   "use": "Streaming UI trade-offs and progressive response delivery."
+  }
+ ]
+}
