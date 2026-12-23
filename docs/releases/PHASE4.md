@@ -1,4 +1,4 @@
-# Edition 04 — Live Code Playground
+# Edition 04: Live Code Playground
 
 ## Scope
 

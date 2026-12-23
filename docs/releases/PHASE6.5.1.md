@@ -1,4 +1,4 @@
-# v6.5.1 — Project structure maintenance release
+# v6.5.1: Project structure maintenance release
 
 ## Scope
 

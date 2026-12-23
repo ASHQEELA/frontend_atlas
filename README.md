@@ -27,7 +27,7 @@ Frontend Atlas connects the principles behind usable interfaces with the practic
 
 Rather than prescribing one design style or framework, Atlas explains **what a pattern does, why it matters, when to use it, how to implement it and how to verify it**. Learners can move from a concept to a working example, customize the example, and review the resulting interface.
 
-**Current documented release:** v8.0.0 — Advanced Learning Management. The deployed site may advance independently of this documentation.
+**Current documented release:** v8.0.0, Advanced Learning Management. The deployed site may advance independently of this documentation.
 
 ## Contents
 
@@ -64,7 +64,7 @@ Atlas is intended for frontend learners, UI/UX designers, frontend engineers, de
 
 > Screenshot note: the images in this README are captures of the actual v8.0 HTML, CSS and JavaScript rendered in Chromium at a 1440 × 1000 desktop viewport. Direct navigation to the public deployment was unavailable to the capture environment, so the local project was rendered with inlined assets and browser-storage fixtures. External fonts may differ from the deployed website. Screenshots use demo content and a fresh learning state, not real user records.
 
-### 1. Academy — structured learning
+### 1. Academy: structured learning
 
 [Open the learning dashboard](https://frontendatlas-eight.vercel.app/pages/learn/academy.html)
 
@@ -457,12 +457,12 @@ For bug reports, include the affected page, browser/OS, steps to reproduce, expe
 
 Frontend Atlas draws on established web platform documentation and design/engineering practices. Useful primary references include:
 
-- [MDN Web Docs](https://developer.mozilla.org/) — HTML, CSS, JavaScript and browser APIs
-- [WHATWG HTML Standard](https://html.spec.whatwg.org/) — web platform semantics
-- [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) and [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) — accessibility requirements and patterns
-- [web.dev](https://web.dev/) — frontend performance and engineering
-- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — defensive engineering
-- [React](https://react.dev/), [Tailwind CSS](https://tailwindcss.com/docs), [GSAP](https://gsap.com/docs/v3/) and [Motion](https://motion.dev/docs/react) — optional framework references
+- [MDN Web Docs](https://developer.mozilla.org/): HTML, CSS, JavaScript and browser APIs
+- [WHATWG HTML Standard](https://html.spec.whatwg.org/): web platform semantics
+- [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) and [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/): accessibility requirements and patterns
+- [web.dev](https://web.dev/): frontend performance and engineering
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/): defensive engineering
+- [React](https://react.dev/), [Tailwind CSS](https://tailwindcss.com/docs), [GSAP](https://gsap.com/docs/v3/) and [Motion](https://motion.dev/docs/react): optional framework references
 
 **Repository:** [ASHQEELA/frontend_atlas](https://github.com/ASHQEELA/frontend_atlas)  
 **Live project:** [Frontend Atlas](https://frontendatlas-eight.vercel.app/)
@@ -472,7 +472,7 @@ Frontend Atlas draws on established web platform documentation and design/engine
 ---
 
 <div align="center">
-  <strong>Frontend Atlas — purpose, design, implementation and verification.</strong>
+  <strong>Frontend Atlas: purpose, design, implementation and verification.</strong>
   <br />
   <a href="https://frontendatlas-eight.vercel.app/">Explore the Atlas</a>
 </div>

@@ -69,7 +69,7 @@ try:
   ids=page.evaluate('ATLAS_COMPONENTS.map(x=>x.id)');rendered=0
   for id in ids:
    go(id)
-   expected=page.evaluate('(id)=>ATLAS_COMPONENTS.find(x=>x.id===id).name+" — Frontend Atlas demo"',id)
+   expected=page.evaluate('(id)=>ATLAS_COMPONENTS.find(x=>x.id===id).name+", Frontend Atlas demo"',id)
    frame().locator('head title').wait_for(state='attached'); frame().locator('body').wait_for(state='attached')
    # Wait for srcdoc navigation to finish even when successive frames reuse the same selectors.
    for attempt in range(60):

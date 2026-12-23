@@ -1,4 +1,4 @@
-# v6.3 — Interactive Architecture Visualizer
+# v6.3: Interactive Architecture Visualizer
 
 ## Scope
 This cumulative edition starts from the v6.2 ZIP. It adds `architecture.html`, 15 interactive lab companions for the existing curriculum, and links from the associated module and individual lesson pages. The 33 existing individual lessons, 22 modules, 120 component patterns, 60 motion techniques and other v6.2 tools remain in the distribution. This phase adds companions rather than separate new standalone lesson documents.

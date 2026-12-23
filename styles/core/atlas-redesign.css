@@ -322,3 +322,29 @@ progress{accent-color:var(--primary)}
 :root .cl-code pre,:root .guide-detail pre,:root .ds-code,:root .pg-console pre,:root .cl-docs pre,:root .vb-bottom pre,:root .studio-main pre,:root .pg-frameworks pre,:root .pg-code-panel textarea{background:#1F1A14;color:#EDE6D6}
 :root .cl-code pre *,:root .guide-detail pre *{color:inherit}
 :root .learn-main button[aria-pressed=true]{background:var(--surface-selected);color:var(--text);border-color:var(--primary)}
+
+/* Consistency layer: one page gutter, one button, one panel radius, one heading scale. */
+:root{--page-gutter:clamp(16px,4vw,51px)}
+:root main:is(.learn-main,.cl-main,.vb-main,.studio-main,.qi-main){width:auto;max-width:1280px;margin-inline:auto;padding-inline:var(--page-gutter);box-sizing:border-box}
+:root main:is(.pg-main,.vb-main,.studio-main){max-width:1440px}
+:root main:is(.learn-main,.cl-main,.vb-main,.studio-main,.qi-main) h1{font-size:var(--text-h1);line-height:1.12;margin:0 0 18px}
+:root .learn-main h3,:root .cl-main h3,:root .qi-main h3{font-size:var(--text-h3);line-height:1.3}
+
+/* Buttons: same shape, height, size and weight everywhere in page content. */
+:root main :is(button,a.cl-button,a.button,.atlas-control,.atlas-primary,.btn-primary,.btn-quiet,.ds-primary,.exp-filter):not(.flow-list *,.ch-list *,.cl-tile-bottom *,.vb-block,.vb-layer,.ds-swatch,.filter-chip,.cl-quiet,.finder-btn,.nav-backdrop,.reset-checklist,.state-button,[role=tab],[role=switch],dialog *,.palette *,[class*=studio-] *,[class*=vb-] *){
+  border-radius:var(--radius-sm);min-height:44px;padding:8px 16px;font-family:var(--font-sans);font-size:1rem;font-weight:600;line-height:1.2;box-sizing:border-box}
+:root main :is(.exp-filter,.filter-chip){border-radius:999px;min-height:44px}
+:root .cl-tile-bottom button{font-size:.8125rem;min-height:36px;border-radius:var(--radius-sm)}
+
+/* Panels: one radius. Form controls: one radius. */
+:root :is(.academy-note,.v62-flow,.lesson-toc,.cl-card,.qi-section,.goal-card,.hub-progress,.tbl-wrap,.exp-card,.system-panel,.pg-workspace,.vb-workspace,.rv-stat){border-radius:var(--radius-md)}
+:root :is(.learn-main,.cl-main,.qi-main) fieldset{border-radius:var(--radius-md)}
+:root main :is(textarea,select,input:not([type=checkbox],[type=radio],[type=range],[type=file],[type=color])){border-radius:var(--radius-sm)}
+@media (max-width:520px){:root main :is(button,a.cl-button,.btn-primary,.btn-quiet){max-width:100%}}
+:root main :is(a,button).cl-button.cl-button{font-size:1rem!important;font-weight:600;min-height:44px;border-radius:var(--radius-sm);padding:8px 16px}
+:root .shell-header{padding-inline:max(var(--page-gutter),calc((100% - 1280px)/2 + var(--page-gutter)))}
+:root .atlas-foot{max-width:1280px;padding-inline:var(--page-gutter);box-sizing:border-box}
+:root .site-footer .atlas-foot-line{max-width:1280px;margin-inline:auto}
+:root .crumbs{margin:0 0 var(--space-3)}
+:root .crumbs+.eyebrow{margin-top:0}
+:root .phase3-banner :is(.button-dark,.btn-primary),:root .layout-tile :is(.button-dark,.btn-primary){color:var(--text-on-primary)}

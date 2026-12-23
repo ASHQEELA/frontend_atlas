@@ -1,4 +1,4 @@
-# Edition 05 — Visual website builder
+# Edition 05: Visual website builder
 
 ## Release scope
 A cumulative release of the static Frontend Atlas. All previous pages and storage keys are retained. Open `builder.html` using the main navigation, component library, playground, or global atlas search.
@@ -30,4 +30,4 @@ py tests/builder_test.py
 In the authoring environment normal localhost HTTP navigation was blocked by Chromium administrative policy. Final runs used `ATLAS_ISOLATED=1` (PowerShell: `$env:ATLAS_ISOLATED='1'`), with inline documents and explicit storage, download, clipboard and handoff fixtures. The drag tests dispatch HTML5 drag events with a DataTransfer object; real pointer/touch drag behavior is not certified. Responsive viewport checks use actual iframe dimensions. Final results: 33 main checks, 44 component checks, 46 playground checks, 49 builder checks, 172 total. One parallel playground run hit a transient viewport assertion; a subsequent standalone run passed. Native pointer automation also initially failed with a scrolled layout; event-level tests pass and real-device drag testing is still recommended. See `tests/phase5-regression-*.txt` and `tests/builder-results.txt`. No public deployment or full browser integration/WCAG audit performed.
 
 ## Next phase
-Edition 06: design system generator — accessible color palettes, typography and spacing scales, border/radius/shadow tokens, live preview and CSS/JSON token export, with a handoff to builder and playground.
+Edition 06: design system generator, accessible color palettes, typography and spacing scales, border/radius/shadow tokens, live preview and CSS/JSON token export, with a handoff to builder and playground.

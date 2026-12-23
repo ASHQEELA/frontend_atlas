@@ -1,4 +1,4 @@
-# Frontend Atlas — Edition 06.5
+# Frontend Atlas: Edition 06.5
 
 An illustrated, interactive encyclopedia of modern frontend design and engineering. Learn how web interfaces are structured, study common patterns, experiment with real controls, and review a project against a practical QA checklist.
 
@@ -14,7 +14,7 @@ An illustrated, interactive encyclopedia of modern frontend design and engineeri
 - Mobile navigation, keyboard focus, reduced-motion handling, improved reading sizes and responsive layouts.
 - Reference links to MDN, W3C, web.dev, OWASP and Playwright.
 
-## Edition 04 — Live Code Playground
+## Edition 04: Live Code Playground
 
 - Open `playground.html` from the main navigation or choose **Edit in playground** on any component detail.
 - Edit HTML, CSS and JavaScript with manual/automatic preview, console diagnostics, responsive viewport presets and focus mode.
@@ -75,7 +75,7 @@ The suite starts an ephemeral local HTTP server. It uses installed Chromium if a
 
 The site does not require an account, API key, server or database. Saved guides, checklist marks and quiz best scores are stored in local storage under `atlas.v2.*` on the current browser origin. Clearing site data removes them. If local storage is unavailable, the current page still works without persistence. The sample form simulates submission and never sends an email or network request. Snippets are teaching examples, not complete backend integrations. Optional Google Fonts requests require an internet connection; system fonts are used as fallback.
 
-## Edition 03 — Component encyclopedia
+## Edition 03: Component encyclopedia
 
 Open **120 components** from the main atlas header, or visit `http://localhost:8000/components.html`.
 
@@ -124,7 +124,7 @@ Phase 4 is now implemented; see the Edition 04 section and `PHASE4.md`.
 
 With Playwright and Chromium installed as above, run `py tests/playground_test.py` in addition to the existing two suites. In restricted environments use `$env:ATLAS_ISOLATED = "1"`. Actual results: 46 new checks + 77 regression checks = 123 passed in isolated Chromium. Normal HTTP navigation was blocked in this environment. Edition 05 is now implemented; see below.
 
-## Edition 05 — Visual website builder
+## Edition 05: Visual website builder
 
 Open `http://localhost:8000/builder.html` or select **Website builder** in the navigation. Compose pages from 12 section types and four starter layouts, edit text, page colors, fonts, spacing and alignment, drag/reorder layers, duplicate/delete sections and undo/redo changes. Preview fluid, mobile, tablet or desktop layouts. Save websites locally, export HTML/CSS or editable JSON, and open generated code in the playground.
 
@@ -132,29 +132,29 @@ New files: `builder.html`, `builder.css`, `builder-data.js`, `builder.js`, `PHAS
 
 Run `py tests/builder_test.py` alongside all three earlier suites. Final isolated runs: 172 checks passed (49 builder + 123 regression checks). Native drag and normal HTTP integration have not been certified; see `PHASE5.md` for exact test limitations, workflow and scope. No public deployment or backend. Next: Edition 06 design system generator.
 
-## Edition 06 — Design system studio
+## Edition 06: Design system studio
 
 Open `http://localhost:8000/design-system.html`. Generate 11 brand shades and two independent semantic themes; customize nine typography steps, thirteen spacing steps, radius, border, elevation and content width; inspect interactive previews and seven contrast pairs per mode. Export CSS custom properties, Atlas token JSON, Tailwind v3 configuration and editable project JSON. Save up to 20 systems locally, apply the active six-setting theme to a website in the builder, or open the full token-powered sample in the playground. All existing features are retained.
 
 See [PHASE6.md](PHASE6.md) for setup, detailed integration behavior and test limitations. Final checks: 18 Node engine + 47 isolated browser + 172 isolated regression = 237 checks passed. Normal HTTP browser navigation remains blocked in this environment. The builder handoff maps its existing six theme settings only; the playground receives the full dual-theme token CSS. No new runtime dependencies, backend or deployment. Next: Edition 07 frontend quality inspector.
 
-## v6.1 — Curriculum & Motion expansion
+## v6.1: Curriculum & Motion expansion
 
 This cumulative update adds `curriculum.html`, 22 static module overview pages, role-based learning paths, glossary, specialist topic catalogue and `motion.html` with all 40 motion patterns from the supplied blueprint. No backend is needed. See [BLUEPRINT-IMPLEMENTATION.md](BLUEPRINT-IMPLEMENTATION.md) for coverage, test evidence, limitations and the remaining content backlog. The previous v7 quality inspector remains a future phase.
 
-## v6.2 — Curriculum expansion
+## v6.2: Curriculum expansion
 
 See [PHASE6.2.md](PHASE6.2.md) for current coverage, testing and limitations (earlier sections describe historical releases). New routes: `lessons.html` (33 authored lessons), `principles.html` (39 reference entries), `design-review.html` (20 rules), `security.html` (20 defensive topics), `security-labs.html` (8 scenario exercises with optional offline Python models), and the expanded `motion.html` (60 techniques). Run `py -m http.server 8000` in this directory, then open `http://localhost:8000/lessons.html`. No backend or runtime dependencies. Test instructions and actual results are in PHASE6.2.md.
 
-## v6.3 — Architecture Lab
+## v6.3: Architecture Lab
 
 Open `http://localhost:8000/architecture.html` after running the static server. Explore 15 interactive architecture companions with visual models, walkthroughs, scenarios, exercises, quizzes and local completion tracking. The homepage Ctrl+K search includes labs. See [PHASE6.3.md](PHASE6.3.md) for exact scope, generation instructions, actual test results and limitations. 156 isolated architecture checks and one targeted global search check passed. The full main-site regression attempt timed out; earlier logs remain historical. No backend or new runtime dependencies.
 
-## v6.4 — Motion Engineering Studio
+## v6.4: Motion Engineering Studio
 
 Open `motion-studio.html` for timeline editing, cubic Bézier curves, spring physics, scroll motion, Canvas particles, frame timing and vector playback. Framework snippets are reference integrations; no dependencies are needed to run native labs. See [PHASE6.4.md](PHASE6.4.md) for implementation decisions, tests and remaining work.
 
 
-## v6.5 — Component documentation and usability
+## v6.5: Component documentation and usability
 
 Open `start.html` for role-based starting points, cross-catalogue search, a tool directory and local learning progress. All 120 component records have pattern-specific anatomy, variants, states, and design guidance. Eight components include React/Tailwind reference snippets. The component inspector has theme, density and accent controls; standalone exports match these settings. Eight new specialist lessons bring the individual lesson count to 41. Shared grouped navigation and section links improve wayfinding. See [PHASE6.5.md](PHASE6.5.md) for scope, test results and limitations. No additional website runtime dependencies are required.

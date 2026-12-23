@@ -1,4 +1,4 @@
-# Frontend Atlas — Audit and improvement roadmap
+# Frontend Atlas: Audit and improvement roadmap
 
 ## Original site review
 
@@ -44,6 +44,6 @@ Implemented the live code playground with 123 templates, editor tabs, sandboxed 
 
 Implemented the visual page builder: 12 section types, four starter layouts, editable content and style settings, drag/drop and button-based reordering, 80-step history, responsive previews, local projects, HTML/CSS/JSON export and one-way playground handoff. This is a section-based single-page tool, not a full freeform design editor or hosted CMS. See `PHASE5.md`. Prioritize Edition 06 design system generator (shared design tokens and contrast validation), then Edition 07 quality inspector. Continue real browser, pointer/touch and accessibility testing before claiming production readiness.
 
-## Edition 06 — implemented
+## Edition 06: implemented
 
 Design system studio with editable light/dark roles, deterministic 11-shade palette generation, typography/spacing/shape tokens, WCAG color-pair checks, preview, export and local project management. Builder handoff applies six supported theme properties; full tokens are available in the playground and exports. See `PHASE6.md`. Next: Edition 07 frontend quality inspector: local HTML analysis, accessibility heuristics, semantic/SEO checks, responsive preview, evidence-linked findings and exportable QA reports. Avoid presenting simulated scores as Lighthouse results; real performance metrics require a browser running a real page. Later: full builder token mapping, perceptual palette generation, DTCG interoperability, accessibility automation, real-browser integration CI.

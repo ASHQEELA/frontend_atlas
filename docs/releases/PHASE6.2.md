@@ -1,4 +1,4 @@
-# Frontend Atlas v6.2 — Detailed curriculum and master references
+# Frontend Atlas v6.2: Detailed curriculum and master references
 
 Built cumulatively on the v6.1 ZIP. Static HTML/CSS/JS, no runtime installation or backend. Run `py -m http.server 8000` from this folder and visit `/lessons.html`, `/curriculum.html`, `/motion.html`, `/principles.html`, `/design-review.html`, `/security.html` or `/security-labs.html`.
 

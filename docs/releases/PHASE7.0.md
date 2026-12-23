@@ -1,4 +1,4 @@
-# Frontend Atlas v7.0 — Frontend Quality Inspector
+# Frontend Atlas v7.0: Frontend Quality Inspector
 
 Base: the supplied v6.5.1 refactored archive. This release extends the existing feature-based architecture and retains previous page IDs, content, redirects and local storage keys.
 

@@ -1,4 +1,4 @@
-# Curriculum and Motion expansion — v6.1
+# Curriculum and Motion expansion: v6.1
 
 This cumulative upgrade is based on `docs/Frontend_Atlas_Curriculum_Blueprint_v2_Motion_Playground.docx` and preserves the v6.0 runtime, 120 components, code playground, builder, and design studio. It is an incremental implementation of the blueprint, not a claim that all proposed lessons or acceptance criteria are complete. No backend or cloud account system was added.
 

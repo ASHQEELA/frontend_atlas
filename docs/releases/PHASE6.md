@@ -1,4 +1,4 @@
-# Edition 06 — Design System Studio
+# Edition 06: Design System Studio
 
 ## Run
 
@@ -27,7 +27,7 @@ From this folder run `py -m http.server 8000` (Windows) or `python3 -m http.serv
 
 ## Validation
 
-`node tests/design_engine_test.cjs` — 18 checks passed.
+`node tests/design_engine_test.cjs`, 18 checks passed.
 
 Install test-only dependencies: `py -m pip install playwright` then `py -m playwright install chromium`. Run `py tests/design_system_test.py`, `py tests/browser_test.py`, `py tests/component_test.py`, `py tests/playground_test.py`, and `py tests/builder_test.py`. On Windows use `$env:ATLAS_ISOLATED='1'` for the isolated fallback; on Linux/macOS prefix the commands with `ATLAS_ISOLATED=1`. `CHROMIUM_PATH` can point to an installed browser.
 

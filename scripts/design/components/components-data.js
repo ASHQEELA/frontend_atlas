@@ -1540,7 +1540,7 @@ window.ATLAS_COMPONENTS = [
     "accessibility": "Use blockquote and readable attribution.",
     "mistake": "Do not invent endorsements for real products.",
     "qa": "Check attribution and long quotation wrapping.",
-    "html": "<figure class=\"panel\"><blockquote>“A clear interface makes a complex task easier.”</blockquote><figcaption>— Fictional sample reviewer</figcaption></figure>",
+    "html": "<figure class=\"panel\"><blockquote>“A clear interface makes a complex task easier.”</blockquote><figcaption>Fictional sample reviewer</figcaption></figure>",
     "guide": {
       "parts": [
         "Quote",

@@ -1,4 +1,4 @@
-# Frontend Atlas v8.0 — Advanced Learning Management
+# Frontend Atlas v8.0: Advanced Learning Management
 
 ## What changed
 

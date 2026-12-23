@@ -1,4 +1,4 @@
-# Frontend Atlas v6.5 — Advanced component documentation and usability
+# Frontend Atlas v6.5: Advanced component documentation and usability
 
 ## Run
 

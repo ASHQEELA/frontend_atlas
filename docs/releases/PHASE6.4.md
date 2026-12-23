@@ -1,4 +1,4 @@
-# Frontend Atlas v6.4 — Motion Engineering & targeted refactor
+# Frontend Atlas v6.4: Motion Engineering & targeted refactor
 
 ## Delivered
 - Eight studio learning sections, seven native interactive demonstrations and a framework reference section. Six practical projects. Original 60 motion patterns remain at their original links.

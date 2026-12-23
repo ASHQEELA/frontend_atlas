@@ -413,31 +413,31 @@
  "refs": [
   {
    "id": "R1",
-   "title": "MDN — JavaScript execution model",
+   "title": "MDN, JavaScript execution model",
    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
    "use": "Call stack, jobs, event loop and run-to-completion."
   },
   {
    "id": "R2",
-   "title": "MDN — Web Workers API",
+   "title": "MDN, Web Workers API",
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API",
    "use": "Workers, message passing and off-main-thread computation."
   },
   {
    "id": "R3",
-   "title": "web.dev — Rendering performance",
+   "title": "web.dev, Rendering performance",
    "url": "https://web.dev/articles/rendering-performance",
    "use": "JavaScript, style, layout, paint and composite pipeline."
   },
   {
    "id": "R4",
-   "title": "web.dev — Understand the critical path",
+   "title": "web.dev, Understand the critical path",
    "url": "https://web.dev/learn/performance/understanding-the-critical-path",
    "use": "Render-blocking resources and initial rendering."
   },
   {
    "id": "R5",
-   "title": "Chrome DevTools — Rendering performance",
+   "title": "Chrome DevTools, Rendering performance",
    "url": "https://developer.chrome.com/docs/devtools/rendering/performance",
    "use": "Frame stats, scrolling issues and Core Web Vitals tooling."
   },
@@ -449,61 +449,61 @@
   },
   {
    "id": "R7",
-   "title": "React — Managing state",
+   "title": "React, Managing state",
    "url": "https://react.dev/learn/managing-state",
    "use": "State structure, sharing and scaling application state."
   },
   {
    "id": "R8",
-   "title": "React — Scaling up with reducer and context",
+   "title": "React, Scaling up with reducer and context",
    "url": "https://react.dev/learn/scaling-up-with-reducer-and-context",
    "use": "Complex state logic and context distribution."
   },
   {
    "id": "R9",
-   "title": "TanStack Query — Query invalidation",
+   "title": "TanStack Query, Query invalidation",
    "url": "https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation",
    "use": "Cache staleness, invalidation and refetching."
   },
   {
    "id": "R10",
-   "title": "TanStack Query — Optimistic updates",
+   "title": "TanStack Query, Optimistic updates",
    "url": "https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates",
    "use": "Optimistic UI patterns and mutation lifecycle."
   },
   {
    "id": "R11",
-   "title": "Vite — Dependency pre-bundling",
+   "title": "Vite, Dependency pre-bundling",
    "url": "https://vite.dev/guide/dep-pre-bundling",
    "use": "Development dependency optimization and linked dependencies."
   },
   {
    "id": "R12",
-   "title": "Vite — Building for production",
+   "title": "Vite, Building for production",
    "url": "https://vite.dev/guide/build.html",
    "use": "Chunking strategy and dynamic import load-error handling."
   },
   {
    "id": "R13",
-   "title": "Playwright — Network",
+   "title": "Playwright, Network",
    "url": "https://playwright.dev/docs/network",
    "use": "Network mocking, interception and WebSocket testing."
   },
   {
    "id": "R14",
-   "title": "Playwright — Accessibility testing",
+   "title": "Playwright, Accessibility testing",
    "url": "https://playwright.dev/docs/accessibility-testing",
    "use": "Automated checks and the need for manual accessibility assessment."
   },
   {
    "id": "R15",
-   "title": "Playwright — Projects",
+   "title": "Playwright, Projects",
    "url": "https://playwright.dev/docs/test-projects",
    "use": "Cross-browser and device project configuration."
   },
   {
    "id": "R16",
-   "title": "Playwright — Trace Viewer",
+   "title": "Playwright, Trace Viewer",
    "url": "https://playwright.dev/docs/trace-viewer-intro",
    "use": "Action-by-action diagnosis of test runs."
   },
@@ -515,25 +515,25 @@
   },
   {
    "id": "R18",
-   "title": "W3C — WCAG 2.2",
+   "title": "W3C, WCAG 2.2",
    "url": "https://www.w3.org/TR/WCAG22/",
    "use": "Normative accessibility success criteria."
   },
   {
    "id": "R19",
-   "title": "W3C WAI — ARIA Authoring Practices Guide",
+   "title": "W3C WAI, ARIA Authoring Practices Guide",
    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/",
    "use": "Established keyboard and widget interaction patterns."
   },
   {
    "id": "R20",
-   "title": "OWASP — Web Frontend Security Cheat Sheet",
+   "title": "OWASP, Web Frontend Security Cheat Sheet",
    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Web_Frontend_Security_Cheat_Sheet.html",
    "use": "Treat client, API and browser data as untrusted; server-side security boundaries."
   },
   {
    "id": "R21",
-   "title": "OWASP — Application Security Verification Standard",
+   "title": "OWASP, Application Security Verification Standard",
    "url": "https://owasp.org/www-project-application-security-verification-standard/",
    "use": "Verifiable application security requirements."
   },
@@ -545,43 +545,43 @@
   },
   {
    "id": "R23",
-   "title": "MDN — Service Worker API",
+   "title": "MDN, Service Worker API",
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
    "use": "Service worker lifecycle and offline request handling."
   },
   {
    "id": "R24",
-   "title": "MDN — IndexedDB API",
+   "title": "MDN, IndexedDB API",
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API",
    "use": "Structured transactional browser storage."
   },
   {
    "id": "R25",
-   "title": "MDN — View Transition API",
+   "title": "MDN, View Transition API",
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
    "use": "Document and same-document view transitions; check support."
   },
   {
    "id": "R26",
-   "title": "MDN — WebGPU API",
+   "title": "MDN, WebGPU API",
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API",
    "use": "GPU compute and rendering; limited availability requires fallback."
   },
   {
    "id": "R27",
-   "title": "IETF RFC 9700 — OAuth 2.0 Security Best Current Practice",
+   "title": "IETF RFC 9700, OAuth 2.0 Security Best Current Practice",
    "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
    "use": "Current OAuth security guidance including PKCE and redirect handling."
   },
   {
    "id": "R28",
-   "title": "IETF RFC 10017 — OAuth 2.0 for Browser-Based Applications",
+   "title": "IETF RFC 10017, OAuth 2.0 for Browser-Based Applications",
    "url": "https://www.rfc-editor.org/rfc/rfc10017.html",
    "use": "Browser-app OAuth threat models and architecture guidance."
   },
   {
    "id": "R29",
-   "title": "AI SDK — Streaming foundations",
+   "title": "AI SDK, Streaming foundations",
    "url": "https://ai-sdk.dev/docs/foundations/streaming",
    "use": "Streaming UI trade-offs and progressive response delivery."
   }

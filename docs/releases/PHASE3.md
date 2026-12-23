@@ -1,4 +1,4 @@
-# Phase 3 release — December 12, 2026
+# Phase 3 release: December 12, 2026
 
 ## Delivered
 
