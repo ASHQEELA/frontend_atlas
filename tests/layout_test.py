@@ -17,8 +17,8 @@ class Layout(unittest.TestCase):
         for old,new in MAP.items():self.assertTrue((ROOT/new).is_file(),old)
         self.assertEqual(len(set(MAP.values())),len(MAP))
     def test_page_count_and_root(self):
-        self.assertEqual(len(list(ROOT.glob('*.html'))),1)
-        self.assertEqual(len(list(ROOT.rglob('*.html'))),124)
+        self.assertEqual(len(list(ROOT.glob('*.html'))),2)
+        self.assertEqual(len(list(ROOT.rglob('*.html'))),125)
         self.assertEqual(len(list((ROOT/'pages/learn/lessons').glob('*.html'))),45)
         self.assertEqual(len(list((ROOT/'pages/learn/modules').glob('*.html'))),22)
     def test_internal_paths(self):

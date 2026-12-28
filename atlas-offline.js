@@ -168,6 +168,7 @@ const FILES=[
   "scripts/design/tokens/design-system.js",
   "scripts/home/guides.js",
   "scripts/home/hub.js",
+  "scripts/home/reference-tabs.js",
   "scripts/home/script.js",
   "scripts/learn/academy-data.js",
   "scripts/learn/academy-engine.js",

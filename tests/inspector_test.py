@@ -55,6 +55,6 @@ with sync_playwright() as pw:
  for path,button in [('pages/build/builder.html','#vb-inspect-quality'),('pages/build/playground.html','#inspect-quality')]:
   load(path);page.locator(button).click();p=page.evaluate('JSON.parse(__session["atlas.v7.inspector"])');ok('Transfer sender '+path,p['version']==1 and bool(p['html']) and 'css' in p and 'js' in p)
  load('pages/start.html');page.locator('#hub-query').fill('Quality inspector');ok('Start hub search',page.locator('#hub-results').get_by_role('link',name='Quality inspector').count()==1)
- load('index.html');page.locator('#globalSearchTrigger').click();page.locator('#globalQuery').fill('quality inspector');ok('Global search',page.locator('.search-result').filter(has_text='Frontend Quality Inspector').count()==1)
+ load('reference.html');page.locator('#globalSearchTrigger').click();page.locator('#globalQuery').fill('quality inspector');ok('Global search',page.locator('.search-result').filter(has_text='Frontend Quality Inspector').count()==1)
  ok('No uncaught browser errors',not errors);b.close()
 print(f'{n} checks passed.')

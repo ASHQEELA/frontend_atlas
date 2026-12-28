@@ -39,6 +39,7 @@
       ['pages/learn/browser-support.html', 'Browser support', 'Baseline status'],
       ['pages/whats-new.html', "What's new", 'Release notes'] ] },
     { id: 'design', label: 'Design', icon: 'design', home: 'pages/design/components.html', items: [
+      ['reference.html', 'Reference', '15 topics, one at a time'],
       ['pages/design/components.html', 'Component library', '120 patterns with code'],
       ['pages/design/principles.html', 'UX principles', 'Laws and heuristics'],
       ['pages/design/design-review.html', 'Design review', '20 review rules'],
