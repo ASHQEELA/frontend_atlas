@@ -7,7 +7,7 @@ import build_more_pages as more  # noqa: E402
 
 
 def support():
-    body = '''<p class="eyebrow">LEARN / REFERENCE</p><h1>Browser support</h1>
+    body = '''<h1>Browser support</h1>
 <p class="learn-lead">Baseline tells you when a web feature works in all major browsers. Newly available means every core browser supports it. Widely available means it has done so for 30 months.</p>
 <div class="note-box"><p>Statuses were checked on 17 December 2026. Features marked "Date rule" use the 30 month rule from the date they became newly available. Confirm on <a href="https://webstatus.dev/">Web Platform Status</a> before you ship.</p></div>
 <div class="filters" id="bs-status" role="group" aria-label="Filter by status"><button type="button" aria-pressed="true" data-v="all">All</button><button type="button" aria-pressed="false" data-v="widely">Widely available</button><button type="button" aria-pressed="false" data-v="newly">Newly available</button><button type="button" aria-pressed="false" data-v="limited">Limited</button></div>
@@ -19,15 +19,14 @@ def support():
 
 
 def challenges():
-    body = '''<p class="eyebrow">BUILD / PRACTICE</p><h1>Challenges</h1>
+    body = '''<h1>Challenges</h1>
 <p class="learn-lead">Fix real markup and styles. Each challenge runs automated checks in a sandboxed preview. Your progress stays in this browser.</p>
 <div class="ch-top"><p id="ch-count" role="status"></p><progress id="ch-bar" value="0" max="20" aria-label="Challenges solved"></progress><button type="button" class="btn-quiet" id="ch-reset-all">Clear progress</button></div>
 <div class="filters" id="ch-levels" role="group" aria-label="Filter by level"></div>
 <div class="ch-layout">
   <nav aria-label="Challenges"><ol id="ch-list" class="ch-list"></ol></nav>
   <section class="ch-work" aria-labelledby="ch-title">
-    <p class="eyebrow" id="ch-level"></p>
-    <h2 id="ch-title"></h2>
+    <p class="ctx-label" id="ch-level"></p><h2 id="ch-title"></h2>
     <p id="ch-goal"></p>
     <p class="ch-why"><strong>Why it matters.</strong> <span id="ch-why"></span></p>
     <label for="ch-code" class="ch-lab">Your code (HTML, CSS and JavaScript)</label>
@@ -38,7 +37,7 @@ def challenges():
     <p id="ch-summary" class="ch-summary" role="status"></p>
     <ul id="ch-results" class="ch-results"></ul>
     <p id="ch-note" class="ch-notep"></p>
-    <details id="ch-sol-wrap" class="ch-sol" hidden><summary>Solution</summary><pre><code id="ch-sol"></code></pre><button type="button" class="btn-quiet" id="ch-usesol">Load solution and run</button></details>
+    <details id="ch-sol-wrap" class="ch-sol" hidden><summary>Solution</summary><pre tabindex="0"><code id="ch-sol"></code></pre><button type="button" class="btn-quiet" id="ch-usesol">Load solution and run</button></details>
     <h3>Preview</h3>
     <div id="ch-preview" class="ch-preview"></div>
   </section>
@@ -48,10 +47,10 @@ def challenges():
 
 
 def review():
-    body = '''<p class="eyebrow">LEARN / PRACTICE</p><h1>Review queue</h1>
+    body = '''<h1>Review queue</h1>
 <p class="learn-lead">Short daily review brings back what you studied. Questions you miss return tomorrow. Questions you answer correctly return after 3, 7, 14 and 30 days.</p>
 <section id="rv-intro" aria-label="Today"><div id="rv-stats" class="rv-stats"></div><p id="rv-empty" class="note-box" hidden></p><div class="ch-actions"><button type="button" class="btn-primary" id="rv-start">Start today's review</button><button type="button" class="btn-quiet" id="rv-reset">Clear schedule</button></div><p class="ch-notep">Up to 10 new questions appear each day. Your schedule stays in this browser.</p></section>
-<section id="rv-session" class="rv-card" hidden aria-label="Review session"><p id="rv-progress" role="status"></p><p class="eyebrow" id="rv-mod"></p><fieldset class="rv-fs"><legend id="rv-prompt"></legend><div id="rv-options" class="rv-options"></div></fieldset><div class="ch-actions"><button type="button" class="btn-primary" id="rv-check" disabled>Check answer</button><button type="button" class="btn-primary" id="rv-next" hidden>Next question</button></div><div id="rv-feedback" class="rv-feedback" role="status" hidden></div></section>
+<section id="rv-session" class="rv-card" hidden aria-label="Review session"><p id="rv-progress" role="status"></p><p class="ctx-label" id="rv-mod"></p><fieldset class="rv-fs"><legend id="rv-prompt"></legend><div id="rv-options" class="rv-options"></div></fieldset><div class="ch-actions"><button type="button" class="btn-primary" id="rv-check" disabled>Check answer</button><button type="button" class="btn-primary" id="rv-next" hidden>Next question</button></div><div id="rv-feedback" class="rv-feedback" role="status" hidden></div></section>
 <section id="rv-done" class="rv-card" hidden aria-label="Session complete"><h2>Session complete</h2><p id="rv-done-text"></p><button type="button" class="btn-primary" id="rv-done-btn">Back to overview</button></section>
 <noscript><p>The review queue needs JavaScript.</p></noscript>'''
     return page('pages/learn/review.html', 'Review queue', body, scripts=['scripts/learn/review.js'], data_scripts=['scripts/learn/academy-data.js', 'scripts/learn/question-bank.js'])
@@ -59,7 +58,7 @@ def review():
 
 def law():
     btns = lambda items: ''.join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-v="{v}">{t}</button>' for i, (v, t) in enumerate(items))
-    body = f'''<p class="eyebrow">QUALITY / ACCESSIBILITY LAW</p><h1>Accessibility law and standards</h1>
+    body = f'''<h1>Accessibility law and standards</h1>
 <p class="learn-lead">Learn what the European Accessibility Act asks for, check your site against every WCAG 2.2 A and AA criterion, and write the documents your team needs.</p>
 <div class="note-box"><p>This page is education and not legal advice. Ask a qualified lawyer how the law applies to your product and market.</p></div>
 <nav class="academy-jump" aria-label="On this page"><a href="#timeline">Timeline</a><a href="#criteria">WCAG 2.2 criteria</a><a href="#statement">Statement generator</a><a href="#report">Conformance report</a></nav>

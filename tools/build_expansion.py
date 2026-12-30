@@ -165,8 +165,7 @@ def module_page(m):
     pn += f'<a href="{prev["slug"]}.html" rel="prev">&larr; {prev["id"]} {esc(clean(prev["title"]))}</a>' if prev else '<span></span>'
     pn += f'<a href="{nxt["slug"]}.html" rel="next">{nxt["id"]} {esc(clean(nxt["title"]))} &rarr;</a>' if nxt else '<span></span>'
     pn += '</nav>'
-    body = f'''{nav_crumb(esc(m["id"]))}<p class="eyebrow">ENGINEERING TRACK {m["track"]} / {esc(clean(TRACKS[m["track"]]).upper())}</p>
-<h1>{m["id"]}. {esc(clean(m["title"]))}</h1>
+    body = f'''{nav_crumb(esc(m["id"]))}<h1>{m["id"]}. {esc(clean(m["title"]))}</h1>
 <ul class="exp-meta"><li><strong>Priority:</strong> {m["prio"]} ({PRIO_TEXT[m["prio"]]})</li><li><strong>Lessons:</strong> {len(m["lessons"])}</li><li><strong>Content status:</strong> outline, lab and outcome ready</li><li><strong>Source snapshot:</strong> {REVIEWED}</li></ul>
 <p class="learn-lead">{esc(clean(m["why"]))}</p>
 <div class="exp-progress" role="group" aria-label="Module progress"><progress id="mod-bar" value="0" max="{len(m["lessons"])}" aria-label="Lessons studied"></progress> <span id="mod-count" role="status">0 of {len(m["lessons"])} studied</span></div>
@@ -199,7 +198,7 @@ def hub():
     tools = ''.join(f'<li><a href="labs.html#{s}"><strong>{esc(n)}</strong></a> <span class="exp-fine">({link(mid)})</span><br>{esc(a)} Teaches: {esc(b)}</li>' for s, n, mid, a, b in TOOLS)
     refs = ''.join(f'<tr><th scope="row">{r["id"]}</th><td><a href="{esc(r["url"])}" rel="noopener">{esc(clean(r["title"]))}</a></td><td>{esc(clean(r["use"]))}</td></tr>' for r in SRC['refs'])
     prio = ''.join(f'<tr><th scope="row">{p} {PRIO_TEXT[p]}</th><td>{", ".join(link(k) for k in PRIORITY if PRIORITY[k] == p)}</td></tr>' for p in ('P0', 'P1', 'P2'))
-    body = f'''<p class="eyebrow">LEARN / ENGINEERING TRACK</p><h1>Engineering track</h1>
+    body = f'''<h1>Engineering track</h1>
 <p class="learn-lead">The core curriculum teaches the interface. This track teaches the engineering behind it: how code runs, how apps hold state and handle failure, how you ship, test, secure and observe them, and how you use modern browser capabilities with safe fallbacks.</p>
 <ul class="exp-stats"><li><strong>{len(MODS)}</strong> modules</li><li><strong>{TOTAL}</strong> lessons</li><li><strong>{len(TRACKS)}</strong> tracks</li><li><strong>{len(TOOLS)}</strong> labs</li><li><strong>{len(CAPSTONES)}</strong> capstones</li></ul>
 <div class="exp-progress" role="group" aria-label="Overall progress"><progress id="all-bar" value="0" max="{TOTAL}" aria-label="All lessons studied"></progress> <span id="all-count" role="status">0 of {TOTAL} lessons studied</span></div>
@@ -228,7 +227,7 @@ def labs():
         secs += (f'<section class="exp-tool" id="lab-{s}" aria-labelledby="h-{s}" hidden><h2 id="h-{s}">{esc(n)}</h2>'
                  f'<p class="exp-fine">Module {link(mid, mid + " " + clean(M[mid]["title"]))}. You work with: {esc(a)} You learn: {esc(b)}</p>'
                  f'<div class="exp-stage" data-stage="{s}"><noscript><p>This lab needs JavaScript. Read the module page for the same ideas.</p></noscript></div></section>')
-    body = f'''{nav_crumb('Labs')}<p class="eyebrow">LEARN / ENGINEERING LABS</p><h1>Engineering labs</h1>
+    body = f'''{nav_crumb('Labs')}<h1>Engineering labs</h1>
 <p class="learn-lead">Ten small experiments. Change one thing, watch the result, then finish the task. Every lab has a Reset button and works with a keyboard. Nothing leaves your browser.</p>
 <nav class="exp-tabs" aria-label="Labs">{tabs}</nav>{secs}'''
     return page(f'{BASE}labs.html', 'Engineering labs', body, scripts=['scripts/learn/expansion/labs.js'])

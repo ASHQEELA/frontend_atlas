@@ -52,7 +52,7 @@ def labs():
         toc += f'<li><a href="#{i}">{esc(title)}</a></li>'
         fl = ''.join(f'<h4>{esc(n)}</h4>' + code(f'{i}-{j}', c) for j, (n, c) in enumerate(files))
         secs += f'''<article class="lab" id="{i}"><h2>{k}. {esc(title)}</h2><p>{esc(goal)}</p><h3>Install</h3>{code(i + '-cmd', chr(10).join(cmds))}<h3>Files</h3>{fl}<h3>You are done when</h3><ul>{''.join(f'<li>{esc(d)}</li>' for d in done)}</ul><p class="note-box"><strong>Common failure.</strong> {esc(fail)}</p></article>'''
-    body = f'''<p class="eyebrow">QUALITY / TESTING LABS</p><h1>Testing and tooling labs</h1>
+    body = f'''<h1>Testing and tooling labs</h1>
 <p class="learn-lead">Six short labs that put a safety net under your interface. Each lab has install commands, working files and a finish line. Copy the files into a project to try them.</p>
 <div class="note-box"><p>Tool versions change. Check each tool's documentation for the current install steps before you copy these files into a project.</p></div>
 <h2>Labs</h2><ol class="lab-toc">{toc}</ol>{secs}
@@ -80,7 +80,7 @@ def ai_review():
     rows = ''.join(f'<tr><th scope="row">{esc(n)}</th><td>{esc(w)}</td><td><code>{esc(b)}</code></td><td><code>{esc(g)}</code></td><td>{esc(y)}</td></tr>' for n, w, b, g, y in PATTERNS)
     steps = ['Run it. Look at the page at 320 px and 1280 px.', 'Press Tab through the whole page. Check that focus is visible and the order makes sense.', 'Turn the CSS off in your head: is the HTML a real outline with headings and landmarks?', 'Use the audit tool below on the source.', 'Zoom to 200 percent and turn on dark mode.', 'Open the Network panel. Check for unexpected packages, scripts and requests.', 'Read every string. Replace placeholder and vague text.', 'Run axe and a keyboard test. Fix what they find, then retest.', 'Ask the model to explain each ARIA attribute it added. Remove any you cannot justify.', 'Commit only code you understand.']
     prompts = ['Use native elements first. Do not use div for buttons or links.', 'Label every form control with a visible label and set autocomplete.', 'Use CSS variables from the tokens I paste. No hard-coded colours.', 'Meet WCAG 2.2 AA. List the success criteria you checked.', 'Add :focus-visible styles and a prefers-reduced-motion rule.', 'Use realistic content in English for a Dhaka audience. No lorem ipsum.']
-    body = f'''<p class="eyebrow">QUALITY / AI-GENERATED UI</p><h1>Review AI-generated UI</h1>
+    body = f'''<h1>Review AI-generated UI</h1>
 <p class="learn-lead">AI writes interface code fast and gets common details wrong. Use this routine to catch them before they ship.</p>
 <h2>Why this matters</h2>
 <ul class="plain-list"><li>The Stack Overflow 2025 survey found 80 percent of developers use AI tools.</li><li>Trust in AI output fell from 40 percent to 29 percent.</li><li>66 percent say they spend more time fixing code that is almost right.</li></ul>
@@ -122,15 +122,15 @@ NEW = [
 
 def whats_new():
     items = ''.join(f'<section class="wn"><h2>{esc(v)} <small>{esc(d)}</small></h2><ul class="plain-list">{"".join(f"<li>{esc(x)}</li>" for x in L)}</ul></section>' for d, v, L in NEW)
-    body = f'''<p class="eyebrow">RELEASE NOTES</p><h1>What's new</h1><p class="learn-lead">Every change to Frontend Atlas, newest first.</p>{items}<p><a href="https://github.com/ASHQEELA/frontend_atlas/issues/new" rel="noopener">Report a problem or suggest a topic</a></p>'''
+    body = f'''<h1>What's new</h1><p class="learn-lead">Every change to Frontend Atlas, newest first.</p>{items}<p><a href="https://github.com/ASHQEELA/frontend_atlas/issues/new" rel="noopener">Report a problem or suggest a topic</a></p>'''
     return page('pages/whats-new.html', "What's new", body)
 
 
 def certificate():
-    body = '''<p class="eyebrow">YOUR RECORD</p><h1>Self-study certificate</h1>
+    body = '''<h1>Self-study certificate</h1>
 <p class="learn-lead">Print a record of what you completed on Frontend Atlas. Your progress is read from this browser.</p>
 <div class="note-box"><p>This is a self-study record that you produce yourself. It is not accredited and no institution has verified it.</p></div>
 <div class="no-print"><label for="cf-name" class="ch-lab">Your name</label><input id="cf-name" autocomplete="name" maxlength="80" class="cf-input"><div class="ch-actions"><button type="button" class="btn-primary" id="cf-print">Print or save as PDF</button></div><p id="cf-msg" role="status"></p></div>
-<section id="cf" class="cf" aria-label="Certificate preview"><p class="eyebrow">FRONTEND ATLAS</p><h2>Certificate of self-study</h2><p>This record shows that</p><p class="cf-name" id="cf-n">Your name</p><p>completed the following activities on Frontend Atlas.</p><ul class="cf-list" id="cf-list"></ul><p class="cf-date" id="cf-date"></p><p class="cf-fine">Self-study record created in the learner's own browser. Not accredited. Not verified by any institution.</p></section>
+<section id="cf" class="cf" aria-label="Certificate preview"><h2>Certificate of self-study</h2><p>This record shows that</p><p class="cf-name" id="cf-n">Your name</p><p>completed the following activities on Frontend Atlas.</p><ul class="cf-list" id="cf-list"></ul><p class="cf-date" id="cf-date"></p><p class="cf-fine">Self-study record created in the learner's own browser. Not accredited. Not verified by any institution.</p></section>
 <noscript><p>The certificate needs JavaScript to read your progress.</p></noscript>'''
     return page('pages/certificate.html', 'Self-study certificate', body, scripts=['scripts/core/certificate.js'])

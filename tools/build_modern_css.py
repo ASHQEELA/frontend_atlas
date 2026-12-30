@@ -256,7 +256,7 @@ def lesson_page(i, d):
     demo_src = d['demo'].strip()
     q = d['quiz']
     opts = ''.join(f'<li><label><input type="radio" name="q" value="{k}"> {esc(o)}</label></li>' for k, o in enumerate(q['o']))
-    body = f'''<p class="eyebrow">MODERN CSS / LESSON {i + 1} OF {n} / {d['minutes']} MIN</p><h1>{esc(d['title'])}</h1>
+    body = f'''<h1>{esc(d['title'])}</h1>
 <p class="learn-lead">{esc(d['lead'])}</p>
 <div class="bl-row">{chips}</div>
 <p><a href="index.html">&larr; Modern CSS track</a> · <a href="../browser-support.html">Browser support</a></p>
@@ -264,7 +264,7 @@ def lesson_page(i, d):
 <div class="v62-reading feat-article">
 <section><h2>What it solves</h2><p>{esc(d['solves'])}</p></section>
 <section><h2>Live demo</h2><iframe class="demo-frame" title="Live demo: {esc(d['title'])}" loading="lazy" sandbox="allow-scripts" srcdoc="{srcdoc(demo_src)}"></iframe>
-<details class="code-block"><summary>View and copy the source</summary><pre><code id="src">{esc(demo_src)}</code></pre><button type="button" data-copy="src">Copy source</button> <span role="status" class="copy-status"></span></details></section>
+<details class="code-block"><summary>View and copy the source</summary><pre tabindex="0"><code id="src">{esc(demo_src)}</code></pre><button type="button" data-copy="src">Copy source</button> <span role="status" class="copy-status"></span></details></section>
 <section><h2>How it works</h2><ol>{''.join(f'<li>{esc(x)}</li>' for x in d['how'])}</ol></section>
 <section><h2>Fallback and support</h2><p>{esc(d['fallback'])}</p></section>
 <section><h2>Common mistakes</h2><ul>{''.join(f'<li>{esc(x)}</li>' for x in d['mistakes'])}</ul></section>
@@ -281,7 +281,7 @@ def index_page():
         f'<li class="track-card"><a href="css-{d["slug"]}.html"><span class="num">{i + 1:02d}</span><h3>{esc(d["title"])}</h3><p>{esc(d["lead"])}</p>'
         f'<div class="bl-row">{"".join(f"<span data-baseline=\"{b}\" data-compact></span>" for b in d["baseline"][:1])}</div>'
         f'<span class="done" data-done="{d["slug"]}" hidden>Studied</span></a></li>' for i, d in enumerate(L))
-    body = f'''<p class="eyebrow">MODERN CSS / {len(L)} LESSONS</p><h1>Modern CSS, one feature at a time</h1>
+    body = f'''<h1>Modern CSS, one feature at a time</h1>
 <p class="learn-lead">Each lesson has a live demo, copy-ready source, a fallback plan and a support badge. Roughly 10 minutes each.</p>
 <p id="track-progress" role="status"></p>
 <ol class="track-grid">{cards}</ol>

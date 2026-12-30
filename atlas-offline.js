@@ -1,11 +1,9 @@
 /* Frontend Atlas opt-in static offline pack. No API requests or user data cached. */
 const PREFIX='frontend-atlas-offline-', CACHE=PREFIX+'9.0.0';
 const FILES=[
-  "assets/fonts/dm-mono-latin-400-normal.woff2",
-  "assets/fonts/dm-mono-latin-500-normal.woff2",
-  "assets/fonts/fraunces-latin-wght-italic.woff2",
-  "assets/fonts/fraunces-latin-wght-normal.woff2",
-  "assets/fonts/source-sans-3-latin-wght-normal.woff2",
+  "assets/fonts/ibm-plex-mono-latin-400-normal.woff2",
+  "assets/fonts/ibm-plex-mono-latin-500-normal.woff2",
+  "assets/fonts/ibm-plex-sans-latin-wght-normal.woff2",
   "assets/icons/favicon.svg",
   "data/architecture.json",
   "data/curriculum.json",
